@@ -153,7 +153,7 @@ def test_notas_no_toca_lo_que_no_es_suyo():
     vieja_mia = os.path.join(conc, "Vieja (def456).md")
     for p, text in [(mia_mismo_nombre, "# mi nota\nescrita por mi\n"), (suya, "# personal\n"),
                     (de_otra_pc, '---\ngenerado_por: "stonewave"\nequipo: "otra-pc"\n---\n# x\n'),
-                    (vieja_mia, f'---\ngenerado_por: "stonewave"\nequipo: {json.dumps(notes.this_host())}\n---\n# y\n')]:
+                    (vieja_mia, f'---\nnamespace: "default"\ngenerado_por: "stonewave"\nequipo: {json.dumps(notes.this_host())}\n---\n# y\n')]:
         with open(p, "w", encoding="utf-8") as f:
             f.write(text)
     res = e.export_notes(base_dir=base)
@@ -172,6 +172,28 @@ def test_notas_varias_computadoras_comparten_carpeta_sin_borrarse_entre_si():
     assert notes.write_notes(data, base, host="PC-B")["written"] == 5  # el mismo texto es el mismo archivo: B lo toma
     assert notes.write_notes(EMPTY, base, host="PC-A")["deleted"] == 0  # y ahora A ya no es la dueña
     assert notes.write_notes(EMPTY, base, host="PC-B")["deleted"] == 5
+
+
+def test_notas_namespaces_no_se_borran_ni_pisan():
+    from pathlib import Path
+    e = dos_conclusiones()
+    base = Path(tempfile.mkdtemp())
+    data = e.notes_data()
+    other = dict(data, namespace="stoneagent")
+    assert notes.write_notes(data, base, host="PC-A")["written"] == 5
+    before = {p: p.read_bytes() for p in base.rglob("*.md")}
+    assert notes.write_notes(other, base, host="PC-A")["written"] == 5
+    assert len(list(base.rglob("*.md"))) == 10
+    assert all(p.read_bytes() == content for p, content in before.items())
+    all_links_resolve(base)
+    unknown = base / "conclusiones" / "legacy.md"
+    unknown.write_text('---\ngenerado_por: "stonewave"\nequipo: "PC-A"\n---\n# unknown\n', encoding="utf-8")
+    assert notes.write_notes(dict(EMPTY, namespace="stoneagent"), base, host="PC-A")["deleted"] == 5
+    assert all(p.read_bytes() == content for p, content in before.items())
+    assert unknown.exists()
+    assert notes.write_notes(EMPTY, base, host="PC-A")["deleted"] == 5
+    assert list(base.rglob("*.md")) == [unknown]
+    e.close()
 
 
 def test_notas_nombres_seguros_estables_y_wikilinks_validos():

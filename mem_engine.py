@@ -229,6 +229,11 @@ class StoneWaveEngine:
             arch_cols = [c[1] for c in cursor.execute("PRAGMA table_info(archived_facts)").fetchall()]
             if "reason" not in arch_cols:
                 cursor.execute("ALTER TABLE archived_facts ADD COLUMN reason TEXT")
+            # Las filas antiguas carecen de estos datos: NULL significa origen desconocido.
+            for column, kind in (("original_fact_id", "INTEGER"), ("created_at", "REAL"),
+                                 ("source", "TEXT")):
+                if column not in arch_cols:
+                    cursor.execute(f"ALTER TABLE archived_facts ADD COLUMN {column} {kind}")
             if "pinned" not in cols:
                 cursor.execute("ALTER TABLE facts ADD COLUMN pinned INTEGER DEFAULT 0")
             if "created_at" not in cols:
@@ -654,14 +659,20 @@ class StoneWaveEngine:
         arch = self._rank(arch_waves, namespace, "archived_facts", use_links=False)
         if arch and (arch[0][0] > best_active or past):
             sim, aid, aenergy, content = arch[0]
-            new_energy = min(1.0, float(aenergy or 0.5) + 0.2)
             with sqlite3.connect(self.db_path) as conn:
+                conn.execute("BEGIN IMMEDIATE")
                 cur = conn.cursor()
-                emb = cur.execute("SELECT embedding FROM archived_facts WHERE id=?", (aid,)).fetchone()[0]
-                cur.execute("INSERT INTO facts (namespace, content, energy, embedding, last_used, pinned) VALUES (?, ?, ?, ?, ?, 0)",
-                            (namespace, content, new_energy, emb, time.time()))
+                row = cur.execute("SELECT content, energy, embedding, original_fact_id, created_at, source FROM archived_facts "
+                                  "WHERE id=? AND namespace=? AND COALESCE(reason, '') != 'contradiccion'", (aid, namespace)).fetchone()
+                if row is None:
+                    return active or "No related memories found."
+                content, energy, emb, original_id, created_at, source = row
+                new_energy = min(1.0, float(energy if energy is not None else 0.5) + 0.2)
+                cur.execute("INSERT INTO facts (id, namespace, content, energy, embedding, last_used, pinned, created_at, source) "
+                            "VALUES (?, ?, ?, ?, ?, ?, 0, ?, ?)",
+                            (original_id, namespace, content, new_energy, emb, time.time(), created_at, source))
                 new_id = cur.lastrowid
-                cur.execute("DELETE FROM archived_facts WHERE id=?", (aid,))
+                cur.execute("DELETE FROM archived_facts WHERE id=? AND namespace=?", (aid, namespace))
                 conn.commit()
             return [(sim, new_id, new_energy, content)]
         if active:
@@ -684,7 +695,9 @@ class StoneWaveEngine:
                     continue
                 new_energy = float(energy if energy is not None else 0.5) * (rate ** days)
                 if new_energy < floor:
-                    cursor.execute("INSERT INTO archived_facts (namespace, content, energy, embedding, reason) VALUES (?, ?, ?, ?, 'desuso')", (namespace, content, new_energy, emb))
+                    cursor.execute("INSERT INTO archived_facts (namespace, content, energy, embedding, reason, original_fact_id, created_at, source) "
+                                   "SELECT namespace, content, ?, embedding, 'desuso', id, created_at, source FROM facts WHERE id=? AND namespace=?",
+                                   (new_energy, fid, namespace))
                     cursor.execute("DELETE FROM facts WHERE id=?", (fid,))
                     cursor.execute("DELETE FROM fact_topics WHERE fact_id=?", (fid,))
                     cursor.execute("DELETE FROM links WHERE fact_a=? OR fact_b=?", (fid, fid))
@@ -832,9 +845,14 @@ class StoneWaveEngine:
         ids, sims = self._sims(vec, namespace)
         twins = [i for i, _s in self._top(ids, sims, 3, DUPLICATE_SIM) if i != fid]
         with sqlite3.connect(self.db_path) as conn:
-            old = conn.execute("SELECT energy, embedding FROM facts WHERE id=?", (fid,)).fetchone()
-            if old and self._norm_text(row[0]) != self._norm_text(new_content):  # el texto viejo queda en la papelera como 'reemplazado'
-                self._to_trash(conn, namespace, row[0], old[0], old[1], "reemplazado", fid)
+            conn.execute("BEGIN IMMEDIATE")
+            old = conn.execute("SELECT energy, embedding, content FROM facts WHERE id=? AND namespace=?", (fid, namespace)).fetchone()
+            if old is None or old[2] != row[0]:
+                return {"status": "error", "message": "El recuerdo cambio durante la edicion; consultalo de nuevo."}
+            if old[2] != new_content:
+                self._invalidate_conclusions(conn, fid, namespace)
+            if self._norm_text(old[2]) != self._norm_text(new_content):  # conserva la version anterior
+                self._to_trash(conn, namespace, old[2], old[0], old[1], "reemplazado", fid)
             conn.execute("UPDATE facts SET content=?, embedding=?, last_used=?, reasoned=0 WHERE id=?", (new_content, json.dumps(vec), time.time(), fid))
             conn.execute("DELETE FROM fact_topics WHERE fact_id=?", (fid,))  # el sueño lo vuelve a clasificar
             conn.execute("DELETE FROM links WHERE fact_a=? OR fact_b=?", (fid, fid))  # y a enlazar
@@ -1138,7 +1156,8 @@ class StoneWaveEngine:
             for fid in archive:
                 row = cur.execute("SELECT namespace, content, energy, embedding FROM facts WHERE id=?", (fid,)).fetchone()
                 if row:
-                    cur.execute("INSERT INTO archived_facts (namespace, content, energy, embedding, reason) VALUES (?, ?, ?, ?, 'contradiccion')", row)
+                    cur.execute("INSERT INTO archived_facts (namespace, content, energy, embedding, reason, original_fact_id, created_at, source) "
+                                "SELECT namespace, content, energy, embedding, 'contradiccion', id, created_at, source FROM facts WHERE id=?", (fid,))
                     cur.execute("DELETE FROM facts WHERE id=?", (fid,))
                     cur.execute("DELETE FROM fact_topics WHERE fact_id=?", (fid,))
             cur.execute("DELETE FROM links WHERE fact_a IN (SELECT id FROM facts WHERE namespace=?) OR fact_b IN (SELECT id FROM facts WHERE namespace=?)", (namespace, namespace))
@@ -1372,6 +1391,25 @@ class StoneWaveEngine:
                 conn.commit()
         self._sync_version()
         return confirmed, dropped
+
+    def _invalidate_conclusions(self, conn, fid, namespace):
+        """Retira deducciones dependientes de evidencia editada y sus descendientes.
+
+        Conserva el historial como no vigente. Los recuerdos de origen que sigan
+        activos quedan pendientes para que el sueno vuelva a razonar con evidencia actual.
+        No reutiliza el estado confirmado anterior.
+        """
+        affected = [r[0] for r in conn.execute(
+            "WITH RECURSIVE affected(id) AS ("
+            "SELECT c.id FROM conclusions c JOIN conclusion_sources s ON s.conclusion_id=c.id "
+            "WHERE s.fact_id=? AND c.namespace=? UNION "
+            "SELECT p.child_id FROM conclusion_parents p JOIN affected a ON p.parent_id=a.id "
+            "JOIN conclusions c ON c.id=p.child_id WHERE c.namespace=?) SELECT id FROM affected ORDER BY id DESC",
+            (fid, namespace, namespace))]
+        for cid in affected:
+            conn.execute("UPDATE facts SET reasoned=0 WHERE namespace=? AND id IN "
+                         "(SELECT fact_id FROM conclusion_sources WHERE conclusion_id=?)", (namespace, cid))
+            self._retire_conclusion(conn, cid, "fuente_modificada")
 
     def _retire_conclusion(self, conn, cid, reason, replaced_by=None):
         """Quita una conclusion de las vivas y la pasa al HISTORIAL (tabla conclusion_history) con el motivo: 'caducada', 'contradicha',

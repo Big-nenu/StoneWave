@@ -85,12 +85,13 @@ def _state(status):
 
 
 _REASONS = {"caducada": "caducada", "contradicha": "contradicha", "reemplazada": "reemplazada", "excedente": "descartada por el tope",
-            "sin_origen": "sin recuerdos de origen"}
+            "sin_origen": "sin recuerdos de origen", "fuente_modificada": "evidencia modificada"}
 _HOW = {"caducada": "caducó: ningún recuerdo nuevo la respaldó y perdió su energía",
         "contradicha": "se descartó porque recuerdos nuevos la contradijeron",
         "reemplazada": "la reemplazó una conclusión nueva que la contradice",
         "excedente": "salió por el tope de hipótesis guardadas",
-        "sin_origen": "se descartó porque ya no existen los recuerdos de donde salió"}
+        "sin_origen": "se descartó porque ya no existen los recuerdos de donde salió",
+        "fuente_modificada": "se retiró porque cambió su evidencia de origen"}
 
 
 def _item_state(item):
@@ -165,8 +166,11 @@ def render_history(h, memories, names, host, namespace, pick):
     out += (f"**Qué pasó:** {_HOW.get(h['reason'], h['reason'])} el {_date(h.get('ended'))} "
             f"(era {_state_label(h['status'])}, energía {h['energy']:.2f}; {h['support']} respaldo(s), {h['against']} en contra)\n\n")
     out += "## Venía de\n"
-    srcs = [f for f in h["sources"] if f in memories]
-    out += "\n".join(f"- {link(names[('m', f)], memories[f]['content'])}" for f in srcs) if srcs else "_Sin recuerdos de origen._"
+    if h["reason"] == "fuente_modificada":
+        out += "_La evidencia pudo cambiar. Los IDs históricos no representan necesariamente el texto original._"
+    else:
+        srcs = [f for f in h["sources"] if f in memories]
+        out += "\n".join(f"- {link(names[('m', f)], memories[f]['content'])}" for f in srcs) if srcs else "_Sin recuerdos de origen._"
     for title, keys in (("Reemplazada por", [h["replaced_by"]] if h.get("replaced_by") else []), ("Derivaba de", h.get("parent_refs", []))):
         items = pick(keys)
         if items:
@@ -219,6 +223,20 @@ def _is_generated(text):
     return bool(_MARK.search(text[:1500]))
 
 
+def _namespace(text):
+    """Read only the generated front matter, never a marker in the note body."""
+    front = _FRONT.match(text.replace("\r\n", "\n"))
+    if not front:
+        return None
+    matches = re.findall(r'^namespace:\s*(".*")\s*$', front.group(0), re.M)
+    if len(matches) != 1:
+        return None
+    try:
+        return json.loads(matches[0])
+    except ValueError:
+        return None
+
+
 def _owner(text):
     m = _HOST.search(text[:1500])
     try:
@@ -247,18 +265,24 @@ def write_notes(data, base_dir, host=None):
     if data.get("history"):
         hist_dir.mkdir(parents=True, exist_ok=True)
 
+    namespace = data["namespace"]
+    def scoped_name(kind, content):
+        # Preserve default names and existing Graph View layout. Other namespaces
+        # use an independent filename fingerprint, including their links.
+        return note_name(kind if namespace == "default" else f"{kind}|namespace:{namespace}", content)
+
     concs = {}
     for c in data["conclusions"]:
-        concs.setdefault(note_name("conclusion", c["content"]), c)  # dos conclusiones con el mismo texto serian la misma nota
+        concs.setdefault(scoped_name("conclusion", c["content"]), c)  # dos conclusiones con el mismo texto serian la misma nota
     by_id = {c["id"]: c for c in concs.values()}
     hist = {}
     for h in data.get("history", []):  # el mismo texto puede caducar mas de una vez: la fecha entra en la huella
-        hist.setdefault(note_name(f"historial{int(h.get('ended') or 0)}", h["content"]), h)
+        hist.setdefault(scoped_name(f"historial{int(h.get('ended') or 0)}", h["content"]), h)
     memories = data["facts"]
-    used = sorted({f for c in list(by_id.values()) + list(hist.values()) for f in c["sources"] if f in memories})
+    used = sorted({f for c in list(by_id.values()) + [h for h in hist.values() if h["reason"] != "fuente_modificada"] for f in c["sources"] if f in memories})
     names = {("c", c["id"]): n for n, c in concs.items()}
     names.update({("h", h["id"]): n for n, h in hist.items()})
-    names.update({("m", f): note_name("recuerdo", memories[f]["content"]) for f in used})
+    names.update({("m", f): scoped_name("recuerdo", memories[f]["content"]) for f in used})
 
     using = {}
     for c in by_id.values():
@@ -266,6 +290,8 @@ def write_notes(data, base_dir, host=None):
             if f in memories:
                 using.setdefault(f, []).append(c)
     for h in hist.values():
+        if h["reason"] == "fuente_modificada":
+            continue
         for f in h["sources"]:
             if f in memories:
                 using.setdefault(f, []).append({**h, "_key": ("h", h["id"])})
@@ -294,7 +320,7 @@ def write_notes(data, base_dir, host=None):
     for path, text in wanted.items():
         existed = path.exists()
         old = _read(path) if existed else None
-        if old is not None and not _is_generated(old):
+        if existed and (old is None or not _is_generated(old) or _namespace(old) != namespace):
             res["skipped"].append(path.name)  # una nota tuya con ese nombre: no se toca
         elif old == text:
             res["unchanged"] += 1
@@ -308,7 +334,7 @@ def write_notes(data, base_dir, host=None):
             if path in wanted:
                 continue
             old = _read(path)
-            if old is not None and _is_generated(old) and _owner(old) == host:  # solo lo que escribio este equipo y ya no corresponde
+            if old is not None and _is_generated(old) and _owner(old) == host and _namespace(old) == namespace:  # solo lo que escribio este equipo y ya no corresponde
                 path.unlink()
                 res["deleted"] += 1
     return res

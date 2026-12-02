@@ -15,7 +15,7 @@ from test_engine import make_engine
 import doctor
 import mem_engine as me
 
-ALL_MODELS = [me.EMBEDDING_MODEL, me.LLM_MODEL, me.SYNTHESIS_MODEL]
+ALL_MODELS = list(dict.fromkeys([me.EMBEDDING_MODEL, me.LLM_MODEL, me.SYNTHESIS_MODEL, me.CONCLUSION_MODEL]))
 
 
 class FakeResp:
@@ -161,7 +161,12 @@ def test_modelo_generativo_instalado_pero_sin_respuesta_es_aviso():
 
 def test_sano_muestra_el_modelo_de_conclusiones():
     rc, out = run(healthy_db(), FakeRequests())
-    assert rc == 0 and f"Reflexion y conclusiones: {me.SYNTHESIS_MODEL} responde" in out, out
+    assert rc == 0, out
+    if me.SYNTHESIS_MODEL == me.CONCLUSION_MODEL:
+        assert f"Reflexion y conclusiones: {me.SYNTHESIS_MODEL} responde" in out, out
+    else:
+        assert f"Reflexion: {me.SYNTHESIS_MODEL} responde" in out, out
+        assert f"Conclusiones: {me.CONCLUSION_MODEL} responde" in out, out
     assert "Conclusiones del sueno: activadas" in out, out
 
 

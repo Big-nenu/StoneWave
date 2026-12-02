@@ -85,6 +85,39 @@ def test_sotano_resucita():
     assert len(rows(e.db_path, "SELECT * FROM facts")) == 2
 
 
+def test_sotano_preserva_id_fecha_y_fuente():
+    e = make_engine()
+    text = "Fixture blue copper project"
+    e.inject(text, namespace="project", source="fixture-source", created_at=1000000000)
+    before = rows(e.db_path, "SELECT id, created_at, source FROM facts WHERE namespace='project'")[0]
+    age(e.db_path, 200)
+    assert e.decay("project") == 1
+    assert rows(e.db_path, "SELECT original_fact_id, created_at, source FROM archived_facts") == [before]
+    result = e.query(text, namespace="project")
+    assert isinstance(result, list) and result[0][1] == before[0], result
+    assert rows(e.db_path, "SELECT id, created_at, source FROM facts WHERE namespace='project'") == [before]
+    assert not rows(e.db_path, "SELECT id FROM archived_facts")
+    e.close()
+
+
+def test_sotano_legacy_no_inventa_metadatos():
+    db = os.path.join(tempfile.mkdtemp(), "legacy.db")
+    with sqlite3.connect(db) as c:
+        c.execute("CREATE TABLE archived_facts (id INTEGER PRIMARY KEY AUTOINCREMENT, namespace TEXT, content TEXT, energy REAL, embedding TEXT, reason TEXT)")
+        text = "Fixture old archive telescope"
+        c.execute("INSERT INTO archived_facts(namespace,content,energy,embedding,reason) VALUES ('default',?,?,?,'desuso')", (text, 0.1, json.dumps(fake_embedding(text))))
+        # Avoid a real embedding migration in this synthetic legacy fixture.
+        from llm import Embedder
+        c.execute("CREATE TABLE meta (key TEXT PRIMARY KEY,value TEXT)")
+        c.execute("INSERT INTO meta VALUES ('embed_scheme',?)", (Embedder().scheme,))
+    e = make_engine(db)
+    assert rows(db, "SELECT original_fact_id,created_at,source FROM archived_facts") == [(None,None,None)]
+    result = e.query(text)
+    assert isinstance(result,list) and result[0][3] == text, result
+    assert rows(db, "SELECT created_at,source FROM facts") == [(None,None)]
+    e.close()
+
+
 def test_sueno_contradiccion_archiva_el_viejo():
     e = make_engine(verdict="CONTRADICTORIO")
     e.inject("mi perro pequeño juega en el jardín todas las tardes")

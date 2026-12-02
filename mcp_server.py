@@ -160,7 +160,8 @@ def conclusion_history(limit: int = 10, namespace: str | None = None) -> str:
     if not hist:
         return "El historial de conclusiones está vacío."
     why = {"caducada": "caducó sin respaldo nuevo", "contradicha": "la contradijeron recuerdos nuevos", "reemplazada": "la reemplazó otra",
-           "excedente": "salió por el tope de hipótesis", "sin_origen": "ya no existen sus recuerdos de origen"}
+           "excedente": "salió por el tope de hipótesis", "sin_origen": "ya no existen sus recuerdos de origen",
+           "fuente_modificada": "cambio su evidencia de origen"}
     out = []
     for h in hist[:max(1, limit)]:
         extra = f"; ahora: {live[h['replaced_by']]}" if h["replaced_by"] in live else ""

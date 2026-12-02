@@ -649,6 +649,15 @@ archive/v0.1/    # prototipos y scripts de la primera version (historial, sin ma
 
 **Límites conocidos:** las contradicciones ya no se detectan al guardar sino en el sueño, así que entre un guardado y el siguiente sueño pueden coexistir dos datos que se contradicen. Los umbrales se calibraron con 12 recuerdos y pueden necesitar ajuste con una memoria grande.
 
+## Integridad de recuerdos, conclusiones y notas (2 de diciembre de 2026)
+
+- **Sótano:** al archivar un recuerdo nuevo, por desuso o contradicción, se conserva `original_fact_id`, `created_at` y `source`. Cuando se recupera por desuso vuelve con el ID original, dentro de la misma base SQLite. La migración añade columnas a bases existentes; los registros archivados antiguos no tienen metadatos recuperables y quedan con `NULL` (al volver reciben un ID nuevo). La resurrección relee la fila dentro de una transacción. Las contradicciones siguen sin resucitar solas. No es todavía una identidad global entre equipos ni una migración completa de la papelera.
+- **Evidencia editada:** `update_memory` vuelve a comprobar que el texto no cambió durante el cálculo del embedding. Si se modifica, las conclusiones dependientes, incluidas sus derivadas vivas, pasan al historial con motivo `fuente_modificada`. Sus fuentes activas quedan pendientes de razonar. Las notas de ese historial no presentan el texto actualizado como si fuera la evidencia antigua. Aún no se guardan versiones inmutables de toda la evidencia, ni se invalidan aquí las conclusiones ante todas las demás transiciones (p. ej. olvidar, contradicción y cambios hechos por otro proceso durante un sueño). Los textos previos ya perdidos no se reconstruyen.
+- **Obsidian y namespaces:** se mantiene la estructura de carpetas y los nombres de `default`. Para otras etiquetas, la huella del nombre incluye el namespace y se conserva en los wikilinks. Al escribir, una nota de otra etiqueta o de procedencia desconocida se respeta; al limpiar, se exige el mismo namespace y equipo. Las notas antiguas sin namespace explícito no se eliminan automáticamente. Se mantiene el comportamiento previo de compartir una nota del mismo namespace entre equipos. No se migra la bóveda real durante las pruebas.
+- **Pruebas:** se comprobaron archivado y resurrección con metadatos, migración de filas antiguas, invalidación de conclusiones y descendientes, y exportaciones con el mismo texto en dos namespaces. `test_doctor.py` admite modelos generativos distintos. Las pruebas usan bases y carpetas temporales y modelos simulados.
+
+**Pendientes de integridad:** la sincronización JSONL sigue siendo una unión de recuerdos activos, no un registro de modificaciones o eliminaciones; puede recuperar recuerdos olvidados. La reflexión manual aún puede introducir una intuición como recuerdo. No se ha incorporado memoria episódica ni continuidad automática de conversaciones.
+
 ## Para contribuir
 
 **Regla de documentación:** cualquier cambio de arquitectura, función nueva o script agregado se documenta en este README, en su sección correspondiente, **en el mismo commit**. Si no está en el README, no está terminado.

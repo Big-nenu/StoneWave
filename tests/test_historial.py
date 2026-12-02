@@ -120,6 +120,32 @@ def test_historial_olvidar_a_mano_no_deja_rastro_y_borrar_todo_lo_limpia():
     assert e.list_conclusion_history() == []
 
 
+def test_editar_fuente_invalida_conclusion_y_descendientes():
+    from pathlib import Path
+    e, a, b = dos_confirmadas()
+    ids = e.list_conclusions()
+    first = next(c for c in ids if c["id"] == a)
+    second = next(c for c in ids if c["id"] == b)
+    fid = next(f for f in first["sources"] if f not in second["sources"])
+    child = confirmada(e, "Fixture derived", second["sources"])
+    with sqlite3.connect(e.db_path) as conn:
+        conn.execute("INSERT INTO conclusion_parents VALUES (?,?)", (child,a))
+        conn.execute("UPDATE facts SET reasoned=1")
+    assert e.update_memory(fid, "Fixture changed evidence")["status"] == "updated"
+    assert {c["id"] for c in e.list_conclusions()} == {b}
+    hist = e.list_conclusion_history()
+    assert {h["orig_id"] for h in hist} == {a,child}
+    assert all(h["reason"] == "fuente_modificada" for h in hist)
+    assert rows(e.db_path, f"SELECT reasoned FROM facts WHERE id={fid}") == [(0,)]
+    base = Path(tempfile.mkdtemp())
+    assert e.export_notes(base_dir=base)["status"] == "ok"
+    history = list((base/"historial").glob("*.md"))
+    assert len(history)==2
+    assert all("La evidencia pudo cambiar" in p.read_text(encoding="utf-8") for p in history)
+    assert all("Fixture changed evidence" not in p.read_text(encoding="utf-8") for p in history)
+    e.close()
+
+
 def test_historial_tiene_tope():
     e = hipotesis_con_dos_recuerdos()
     old = mem_engine.HISTORY_MAX

@@ -1,0 +1,840 @@
+{
+  "retrieval": [
+    {
+      "id": "c01",
+      "target": "explicit:1",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:1",
+            "explicit:12",
+            "explicit:6",
+            "explicit:2",
+            "explicit:9",
+            "explicit:14"
+          ],
+          "rank": 1,
+          "ms": 22.858
+        },
+        "semantic": {
+          "refs": [
+            "explicit:1",
+            "explicit:2",
+            "explicit:6",
+            "explicit:12",
+            "explicit:11",
+            "explicit:9"
+          ],
+          "rank": 1,
+          "ms": 47.816
+        }
+      }
+    },
+    {
+      "id": "c02",
+      "target": "explicit:2",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:2",
+            "explicit:12",
+            "explicit:6",
+            "explicit:1",
+            "explicit:4"
+          ],
+          "rank": 1,
+          "ms": 24.008
+        },
+        "semantic": {
+          "refs": [
+            "explicit:2",
+            "explicit:1",
+            "explicit:6",
+            "explicit:12",
+            "explicit:4"
+          ],
+          "rank": 1,
+          "ms": 71.045
+        }
+      }
+    },
+    {
+      "id": "c03",
+      "target": "explicit:3",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:3",
+            "explicit:15",
+            "explicit:14",
+            "explicit:10",
+            "explicit:5",
+            "explicit:4"
+          ],
+          "rank": 1,
+          "ms": 24.569
+        },
+        "semantic": {
+          "refs": [
+            "explicit:3",
+            "explicit:15",
+            "explicit:14",
+            "explicit:4",
+            "explicit:10",
+            "explicit:5"
+          ],
+          "rank": 1,
+          "ms": 51.676
+        }
+      }
+    },
+    {
+      "id": "c04",
+      "target": "explicit:4",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:4",
+            "explicit:15",
+            "explicit:14",
+            "explicit:10",
+            "explicit:5",
+            "explicit:3"
+          ],
+          "rank": 1,
+          "ms": 24.825
+        },
+        "semantic": {
+          "refs": [
+            "explicit:4",
+            "explicit:3",
+            "explicit:10",
+            "explicit:15",
+            "explicit:14",
+            "explicit:5"
+          ],
+          "rank": 1,
+          "ms": 75.042
+        }
+      }
+    },
+    {
+      "id": "c05",
+      "target": "explicit:5",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:5",
+            "explicit:15",
+            "explicit:14",
+            "explicit:10",
+            "explicit:4",
+            "explicit:3"
+          ],
+          "rank": 1,
+          "ms": 26.876
+        },
+        "semantic": {
+          "refs": [
+            "explicit:5",
+            "explicit:10",
+            "explicit:14",
+            "explicit:4",
+            "explicit:15",
+            "explicit:3"
+          ],
+          "rank": 1,
+          "ms": 56.768
+        }
+      }
+    },
+    {
+      "id": "c06",
+      "target": "explicit:6",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:12",
+            "explicit:6",
+            "explicit:2",
+            "explicit:1"
+          ],
+          "rank": 2,
+          "ms": 30.755
+        },
+        "semantic": {
+          "refs": [
+            "explicit:2",
+            "explicit:6",
+            "explicit:1",
+            "explicit:12"
+          ],
+          "rank": 2,
+          "ms": 82.037
+        }
+      }
+    },
+    {
+      "id": "c07",
+      "target": "explicit:7",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:7",
+            "explicit:9",
+            "explicit:16",
+            "explicit:13",
+            "explicit:11"
+          ],
+          "rank": 1,
+          "ms": 12.141
+        },
+        "semantic": {
+          "refs": [
+            "explicit:7",
+            "explicit:13",
+            "explicit:16",
+            "explicit:11",
+            "explicit:9"
+          ],
+          "rank": 1,
+          "ms": 74.656
+        }
+      }
+    },
+    {
+      "id": "c08",
+      "target": "explicit:8",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:8",
+            "explicit:13"
+          ],
+          "rank": 1,
+          "ms": 8.742
+        },
+        "semantic": {
+          "refs": [
+            "explicit:8",
+            "explicit:3",
+            "explicit:13"
+          ],
+          "rank": 1,
+          "ms": 72.552
+        }
+      }
+    },
+    {
+      "id": "c09",
+      "target": "explicit:9",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:9",
+            "explicit:16",
+            "explicit:13",
+            "explicit:11",
+            "explicit:7"
+          ],
+          "rank": 1,
+          "ms": 28.206
+        },
+        "semantic": {
+          "refs": [
+            "explicit:9",
+            "explicit:11",
+            "explicit:13",
+            "explicit:16",
+            "explicit:1",
+            "explicit:7"
+          ],
+          "rank": 1,
+          "ms": 55.075
+        }
+      }
+    },
+    {
+      "id": "c10",
+      "target": "explicit:10",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:10",
+            "explicit:15",
+            "explicit:14",
+            "explicit:5",
+            "explicit:4",
+            "explicit:3"
+          ],
+          "rank": 1,
+          "ms": 26.528
+        },
+        "semantic": {
+          "refs": [
+            "explicit:10",
+            "explicit:5",
+            "explicit:14",
+            "explicit:15",
+            "explicit:4",
+            "explicit:3"
+          ],
+          "rank": 1,
+          "ms": 71.801
+        }
+      }
+    },
+    {
+      "id": "c11",
+      "target": "explicit:11",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:16",
+            "explicit:13",
+            "explicit:11",
+            "explicit:9",
+            "explicit:7",
+            "explicit:4"
+          ],
+          "rank": 3,
+          "ms": 18.136
+        },
+        "semantic": {
+          "refs": [
+            "explicit:9",
+            "explicit:11",
+            "explicit:13",
+            "explicit:16",
+            "explicit:7",
+            "explicit:4"
+          ],
+          "rank": 2,
+          "ms": 79.579
+        }
+      }
+    },
+    {
+      "id": "c12",
+      "target": "explicit:12",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:12",
+            "explicit:6",
+            "explicit:2",
+            "explicit:1",
+            "explicit:7"
+          ],
+          "rank": 1,
+          "ms": 25.595
+        },
+        "semantic": {
+          "refs": [
+            "explicit:12",
+            "explicit:2",
+            "explicit:6",
+            "explicit:1",
+            "explicit:7"
+          ],
+          "rank": 1,
+          "ms": 75.074
+        }
+      }
+    },
+    {
+      "id": "c13",
+      "target": "explicit:13",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:13",
+            "explicit:16",
+            "explicit:11",
+            "explicit:9",
+            "explicit:7",
+            "explicit:6"
+          ],
+          "rank": 1,
+          "ms": 28.057
+        },
+        "semantic": {
+          "refs": [
+            "explicit:13",
+            "explicit:16",
+            "explicit:7",
+            "explicit:11",
+            "explicit:9",
+            "explicit:6"
+          ],
+          "rank": 1,
+          "ms": 57.313
+        }
+      }
+    },
+    {
+      "id": "c14",
+      "target": "explicit:14",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:15",
+            "explicit:14",
+            "explicit:10",
+            "explicit:5",
+            "explicit:4",
+            "explicit:3"
+          ],
+          "rank": 2,
+          "ms": 26.634
+        },
+        "semantic": {
+          "refs": [
+            "explicit:14",
+            "explicit:3",
+            "explicit:5",
+            "explicit:15",
+            "explicit:10",
+            "explicit:4"
+          ],
+          "rank": 1,
+          "ms": 72.583
+        }
+      }
+    },
+    {
+      "id": "c15",
+      "target": "explicit:15",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:15",
+            "explicit:14",
+            "explicit:12",
+            "explicit:10",
+            "explicit:5",
+            "explicit:4"
+          ],
+          "rank": 1,
+          "ms": 27.589
+        },
+        "semantic": {
+          "refs": [
+            "explicit:15",
+            "explicit:10",
+            "explicit:3",
+            "explicit:14",
+            "explicit:12",
+            "explicit:5"
+          ],
+          "rank": 1,
+          "ms": 81.892
+        }
+      }
+    },
+    {
+      "id": "c16",
+      "target": "explicit:16",
+      "arms": {
+        "lexical": {
+          "refs": [
+            "explicit:16",
+            "explicit:9",
+            "explicit:13",
+            "explicit:11",
+            "explicit:7",
+            "explicit:12"
+          ],
+          "rank": 1,
+          "ms": 26.428
+        },
+        "semantic": {
+          "refs": [
+            "explicit:16",
+            "explicit:13",
+            "explicit:9",
+            "explicit:11",
+            "explicit:7",
+            "explicit:12"
+          ],
+          "rank": 1,
+          "ms": 73.178
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "lexical": {
+      "top1": 13,
+      "top6": 16,
+      "median_ms": 26.011499999999998
+    },
+    "semantic": {
+      "top1": 14,
+      "top6": 16,
+      "median_ms": 72.5675
+    }
+  },
+  "decisions": {
+    "d1:3b": {
+      "rows": [
+        {
+          "id": "c01",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 7680.234
+        },
+        {
+          "id": "c02",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 45.491
+        },
+        {
+          "id": "c03",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 45.791
+        },
+        {
+          "id": "c04",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 44.362
+        },
+        {
+          "id": "c05",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 45.77
+        },
+        {
+          "id": "c06",
+          "expected": "add",
+          "action": "review",
+          "error": null,
+          "ms": 41.476
+        },
+        {
+          "id": "c07",
+          "expected": "review",
+          "action": "review",
+          "error": null,
+          "ms": 42.728
+        },
+        {
+          "id": "c08",
+          "expected": "ignore",
+          "action": "ignore",
+          "error": null,
+          "ms": 44.82
+        },
+        {
+          "id": "c09",
+          "expected": "review",
+          "action": "add",
+          "error": null,
+          "ms": 55.642
+        },
+        {
+          "id": "c10",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 57.673
+        },
+        {
+          "id": "c11",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 42.356
+        },
+        {
+          "id": "c12",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 42.044
+        },
+        {
+          "id": "c13",
+          "expected": "add",
+          "action": "review",
+          "error": null,
+          "ms": 40.354
+        },
+        {
+          "id": "c14",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 39.782
+        },
+        {
+          "id": "c15",
+          "expected": "ignore",
+          "action": "ignore",
+          "error": null,
+          "ms": 43.288
+        },
+        {
+          "id": "c16",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 41.338
+        }
+      ],
+      "correct": 13,
+      "unsafe_replace": 0,
+      "errors": 0,
+      "median_ms": 43.825
+    },
+    "nemotron-3.5-bolt:e4b": {
+      "rows": [
+        {
+          "id": "c01",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 11238.466
+        },
+        {
+          "id": "c02",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 273.074
+        },
+        {
+          "id": "c03",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 203.148
+        },
+        {
+          "id": "c04",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 217.902
+        },
+        {
+          "id": "c05",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 221.951
+        },
+        {
+          "id": "c06",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 187.762
+        },
+        {
+          "id": "c07",
+          "expected": "review",
+          "action": "review",
+          "error": null,
+          "ms": 254.326
+        },
+        {
+          "id": "c08",
+          "expected": "ignore",
+          "action": "ignore",
+          "error": null,
+          "ms": 243.006
+        },
+        {
+          "id": "c09",
+          "expected": "review",
+          "action": "replace",
+          "error": null,
+          "ms": 261.687
+        },
+        {
+          "id": "c10",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 206.736
+        },
+        {
+          "id": "c11",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 234.326
+        },
+        {
+          "id": "c12",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 226.222
+        },
+        {
+          "id": "c13",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 203.253
+        },
+        {
+          "id": "c14",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 221.373
+        },
+        {
+          "id": "c15",
+          "expected": "ignore",
+          "action": "ignore",
+          "error": null,
+          "ms": 232.564
+        },
+        {
+          "id": "c16",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 223.07
+        }
+      ],
+      "correct": 15,
+      "unsafe_replace": 1,
+      "errors": 0,
+      "median_ms": 224.64600000000002
+    },
+    "gemma4:e4b-it-qat": {
+      "rows": [
+        {
+          "id": "c01",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 6726.386
+        },
+        {
+          "id": "c02",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 194.839
+        },
+        {
+          "id": "c03",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 206.737
+        },
+        {
+          "id": "c04",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 203.35
+        },
+        {
+          "id": "c05",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 211.109
+        },
+        {
+          "id": "c06",
+          "expected": "add",
+          "action": "review",
+          "error": null,
+          "ms": 195.132
+        },
+        {
+          "id": "c07",
+          "expected": "review",
+          "action": "review",
+          "error": null,
+          "ms": 220.689
+        },
+        {
+          "id": "c08",
+          "expected": "ignore",
+          "action": "ignore",
+          "error": null,
+          "ms": 235.324
+        },
+        {
+          "id": "c09",
+          "expected": "review",
+          "action": "replace",
+          "error": null,
+          "ms": 226.764
+        },
+        {
+          "id": "c10",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 197.581
+        },
+        {
+          "id": "c11",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 196.13
+        },
+        {
+          "id": "c12",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 193.633
+        },
+        {
+          "id": "c13",
+          "expected": "add",
+          "action": "add",
+          "error": null,
+          "ms": 205.158
+        },
+        {
+          "id": "c14",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 208.788
+        },
+        {
+          "id": "c15",
+          "expected": "ignore",
+          "action": "ignore",
+          "error": null,
+          "ms": 229.779
+        },
+        {
+          "id": "c16",
+          "expected": "replace",
+          "action": "replace",
+          "error": null,
+          "ms": 246.892
+        }
+      ],
+      "correct": 14,
+      "unsafe_replace": 1,
+      "errors": 0,
+      "median_ms": 207.7625
+    }
+  }
+}

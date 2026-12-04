@@ -116,11 +116,13 @@ class Generator:
     def __init__(self, model=None):
         self.model = model or SYNTHESIS_MODEL
 
-    def generate(self, prompt, timeout=30, model=None):
+    def generate(self, prompt, timeout=30, model=None, format_schema=None):
         """Texto que responde el modelo (puede ser ''), o None si no responde. 'model' cambia el modelo solo en esta llamada."""
         try:
-            r = requests.post(OLLAMA_GEN_URL, json={"model": model or self.model, "prompt": prompt, "stream": False, "think": False},
-                              timeout=timeout)
+            payload = {"model": model or self.model, "prompt": prompt, "stream": False, "think": False}
+            if format_schema is not None:
+                payload["format"] = format_schema
+            r = requests.post(OLLAMA_GEN_URL, json=payload, timeout=timeout)
             if r.status_code == 200:
                 return r.json().get("response", "") or ""
         except Exception:

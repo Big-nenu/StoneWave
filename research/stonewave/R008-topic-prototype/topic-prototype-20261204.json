@@ -1,0 +1,1642 @@
+{
+  "records": 40,
+  "queries": [
+    {
+      "kind": "named",
+      "query": "Que base utiliza Lince para recuerdos?",
+      "focus": [
+        "lince"
+      ],
+      "target": [
+        "explicit:1"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:1",
+            "explicit:6",
+            "explicit:5",
+            "explicit:7",
+            "explicit:2",
+            "explicit:4"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:1",
+            "explicit:10",
+            "explicit:6",
+            "explicit:7",
+            "explicit:5",
+            "explicit:9"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:1",
+            "explicit:6",
+            "explicit:5",
+            "explicit:7",
+            "explicit:2",
+            "explicit:4"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:1",
+            "explicit:6",
+            "explicit:5",
+            "explicit:7",
+            "explicit:2",
+            "explicit:4"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        }
+      },
+      "global_ms": 74.064,
+      "expanded_ms": 99.74870000041847,
+      "augmented_ms": 94.71859999939625
+    },
+    {
+      "kind": "named",
+      "query": "Cuanto texto puede devolver un comando Marea?",
+      "focus": [
+        "marea"
+      ],
+      "target": [
+        "explicit:13"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:13",
+            "explicit:17",
+            "explicit:20",
+            "explicit:18",
+            "explicit:16",
+            "explicit:14"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:13",
+            "explicit:20",
+            "explicit:16",
+            "explicit:18",
+            "explicit:17",
+            "explicit:15"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:13",
+            "explicit:17",
+            "explicit:20",
+            "explicit:18",
+            "explicit:16",
+            "explicit:14"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:13",
+            "explicit:17",
+            "explicit:20",
+            "explicit:18",
+            "explicit:16",
+            "explicit:14"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        }
+      },
+      "global_ms": 92.837,
+      "expanded_ms": 117.08149999867601,
+      "augmented_ms": 84.72280000023602
+    },
+    {
+      "kind": "named",
+      "query": "Con que modelo responde Coral sin red?",
+      "focus": [
+        "coral"
+      ],
+      "target": [
+        "explicit:24"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:24",
+            "explicit:23",
+            "explicit:26",
+            "explicit:30",
+            "explicit:27",
+            "explicit:21"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:24",
+            "explicit:30",
+            "explicit:23",
+            "explicit:26",
+            "explicit:27",
+            "explicit:21"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:24",
+            "explicit:23",
+            "explicit:26",
+            "explicit:30",
+            "explicit:27",
+            "explicit:21"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:24",
+            "explicit:23",
+            "explicit:26",
+            "explicit:30",
+            "explicit:27",
+            "explicit:21"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        }
+      },
+      "global_ms": 80.965,
+      "expanded_ms": 107.8350000007049,
+      "augmented_ms": 66.00050000088231
+    },
+    {
+      "kind": "named",
+      "query": "Cuanto voltaje requiere Brezo?",
+      "focus": [
+        "brezo"
+      ],
+      "target": [
+        "explicit:37"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:37",
+            "explicit:40",
+            "explicit:36",
+            "explicit:33",
+            "explicit:35",
+            "explicit:32"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:37",
+            "explicit:40",
+            "explicit:35",
+            "explicit:36",
+            "explicit:33",
+            "explicit:31"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:37",
+            "explicit:40",
+            "explicit:36",
+            "explicit:33",
+            "explicit:35",
+            "explicit:32"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:37",
+            "explicit:40",
+            "explicit:36",
+            "explicit:33",
+            "explicit:35",
+            "explicit:32"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        }
+      },
+      "global_ms": 64.322,
+      "expanded_ms": 102.98499999953492,
+      "augmented_ms": 63.84609999986424
+    },
+    {
+      "kind": "implicit",
+      "query": "Que dia hace el respaldo?",
+      "focus": [
+        "lince"
+      ],
+      "target": [
+        "explicit:6"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:26",
+            "explicit:6",
+            "explicit:16",
+            "explicit:36",
+            "explicit:40",
+            "explicit:18"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:6",
+            "explicit:3",
+            "explicit:8",
+            "explicit:5",
+            "explicit:9",
+            "explicit:1"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:26",
+            "explicit:6",
+            "explicit:16",
+            "explicit:7",
+            "explicit:8",
+            "explicit:36"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:26",
+            "explicit:6",
+            "explicit:16",
+            "explicit:36",
+            "explicit:40",
+            "explicit:18",
+            "explicit:7",
+            "explicit:8"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 8
+        }
+      },
+      "global_ms": 85.846,
+      "expanded_ms": 136.2779999999475,
+      "augmented_ms": 91.03529999993043
+    },
+    {
+      "kind": "implicit",
+      "query": "Que dia hace el respaldo?",
+      "focus": [
+        "marea"
+      ],
+      "target": [
+        "explicit:16"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:26",
+            "explicit:6",
+            "explicit:16",
+            "explicit:36",
+            "explicit:40",
+            "explicit:18"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:16",
+            "explicit:18",
+            "explicit:20",
+            "explicit:17",
+            "explicit:15",
+            "explicit:26"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:26",
+            "explicit:6",
+            "explicit:16",
+            "explicit:18",
+            "explicit:11",
+            "explicit:36"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:26",
+            "explicit:6",
+            "explicit:16",
+            "explicit:36",
+            "explicit:40",
+            "explicit:18",
+            "explicit:11"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 7
+        }
+      },
+      "global_ms": 91.7,
+      "expanded_ms": 140.3770999986591,
+      "augmented_ms": 70.02029999966908
+    },
+    {
+      "kind": "implicit",
+      "query": "Que dia hace el respaldo?",
+      "focus": [
+        "coral"
+      ],
+      "target": [
+        "explicit:26"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:26",
+            "explicit:6",
+            "explicit:16",
+            "explicit:36",
+            "explicit:40",
+            "explicit:18"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:26",
+            "explicit:30",
+            "explicit:16",
+            "explicit:23",
+            "explicit:25",
+            "explicit:21"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:26",
+            "explicit:6",
+            "explicit:16",
+            "explicit:25",
+            "explicit:27",
+            "explicit:36"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:26",
+            "explicit:6",
+            "explicit:16",
+            "explicit:36",
+            "explicit:40",
+            "explicit:18",
+            "explicit:25",
+            "explicit:27"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 8
+        }
+      },
+      "global_ms": 89.45,
+      "expanded_ms": 115.01399999906425,
+      "augmented_ms": 93.08450000025914
+    },
+    {
+      "kind": "implicit",
+      "query": "Que dia hace el respaldo?",
+      "focus": [
+        "brezo"
+      ],
+      "target": [
+        "explicit:36"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:26",
+            "explicit:6",
+            "explicit:16",
+            "explicit:36",
+            "explicit:40",
+            "explicit:18"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:36",
+            "explicit:35",
+            "explicit:40",
+            "explicit:16",
+            "explicit:33",
+            "explicit:37"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:26",
+            "explicit:6",
+            "explicit:16",
+            "explicit:36",
+            "explicit:40",
+            "explicit:35"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:26",
+            "explicit:6",
+            "explicit:16",
+            "explicit:36",
+            "explicit:40",
+            "explicit:18",
+            "explicit:35"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 7
+        }
+      },
+      "global_ms": 64.941,
+      "expanded_ms": 88.91070000026957,
+      "augmented_ms": 67.30090000019118
+    },
+    {
+      "kind": "implicit",
+      "query": "Cual es el limite de caracteres?",
+      "focus": [
+        "lince"
+      ],
+      "target": [
+        "explicit:3"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:23",
+            "explicit:3",
+            "explicit:13",
+            "explicit:33",
+            "explicit:28",
+            "explicit:27"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:3",
+            "explicit:10",
+            "explicit:23",
+            "explicit:7",
+            "explicit:6",
+            "explicit:9"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:23",
+            "explicit:3",
+            "explicit:13",
+            "explicit:7",
+            "explicit:6",
+            "explicit:33"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:23",
+            "explicit:3",
+            "explicit:13",
+            "explicit:33",
+            "explicit:28",
+            "explicit:27",
+            "explicit:7",
+            "explicit:6"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 8
+        }
+      },
+      "global_ms": 70.352,
+      "expanded_ms": 95.40289999858942,
+      "augmented_ms": 71.6441999993549
+    },
+    {
+      "kind": "implicit",
+      "query": "Cual es el limite de caracteres?",
+      "focus": [
+        "marea"
+      ],
+      "target": [
+        "explicit:13"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:23",
+            "explicit:3",
+            "explicit:13",
+            "explicit:33",
+            "explicit:28",
+            "explicit:27"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:13",
+            "explicit:20",
+            "explicit:23",
+            "explicit:18",
+            "explicit:16",
+            "explicit:17"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:23",
+            "explicit:3",
+            "explicit:13",
+            "explicit:12",
+            "explicit:20",
+            "explicit:33"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:23",
+            "explicit:3",
+            "explicit:13",
+            "explicit:33",
+            "explicit:28",
+            "explicit:27",
+            "explicit:12",
+            "explicit:20"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 8
+        }
+      },
+      "global_ms": 69.616,
+      "expanded_ms": 94.14590000051248,
+      "augmented_ms": 104.95179999998072
+    },
+    {
+      "kind": "implicit",
+      "query": "Cual es el limite de caracteres?",
+      "focus": [
+        "coral"
+      ],
+      "target": [
+        "explicit:23"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:23",
+            "explicit:3",
+            "explicit:13",
+            "explicit:33",
+            "explicit:28",
+            "explicit:27"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:23",
+            "explicit:30",
+            "explicit:28",
+            "explicit:13",
+            "explicit:27",
+            "explicit:24"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:23",
+            "explicit:3",
+            "explicit:13",
+            "explicit:28",
+            "explicit:27",
+            "explicit:33"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:23",
+            "explicit:3",
+            "explicit:13",
+            "explicit:33",
+            "explicit:28",
+            "explicit:27"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        }
+      },
+      "global_ms": 89.437,
+      "expanded_ms": 113.62579999877198,
+      "augmented_ms": 73.64520000010089
+    },
+    {
+      "kind": "implicit",
+      "query": "Que guarda en SQLite?",
+      "focus": [
+        "brezo"
+      ],
+      "target": [
+        "explicit:31"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:1",
+            "explicit:21",
+            "explicit:31",
+            "explicit:11",
+            "explicit:9",
+            "explicit:3"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:31",
+            "explicit:1",
+            "explicit:21",
+            "explicit:35",
+            "explicit:11",
+            "explicit:36"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:1",
+            "explicit:21",
+            "explicit:31",
+            "explicit:35",
+            "explicit:36",
+            "explicit:11"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:1",
+            "explicit:21",
+            "explicit:31",
+            "explicit:11",
+            "explicit:9",
+            "explicit:3",
+            "explicit:35",
+            "explicit:36"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 8
+        }
+      },
+      "global_ms": 67.019,
+      "expanded_ms": 91.44939999896451,
+      "augmented_ms": 86.02840000094147
+    },
+    {
+      "kind": "implicit",
+      "query": "Como usa Python?",
+      "focus": [
+        "marea"
+      ],
+      "target": [
+        "explicit:12"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:12",
+            "explicit:32",
+            "explicit:2",
+            "explicit:29",
+            "explicit:9",
+            "explicit:22"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:12",
+            "explicit:20",
+            "explicit:18",
+            "explicit:13",
+            "explicit:19",
+            "explicit:16"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:12",
+            "explicit:32",
+            "explicit:2",
+            "explicit:19",
+            "explicit:20",
+            "explicit:29"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:12",
+            "explicit:32",
+            "explicit:2",
+            "explicit:29",
+            "explicit:9",
+            "explicit:22",
+            "explicit:19",
+            "explicit:20"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 8
+        }
+      },
+      "global_ms": 62.357,
+      "expanded_ms": 95.82829999999376,
+      "augmented_ms": 88.4050999993633
+    },
+    {
+      "kind": "implicit",
+      "query": "Que color de tema tiene?",
+      "focus": [
+        "coral"
+      ],
+      "target": [
+        "explicit:30"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:30",
+            "explicit:20",
+            "explicit:10",
+            "explicit:40",
+            "explicit:28",
+            "explicit:23"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:30",
+            "explicit:23",
+            "explicit:28",
+            "explicit:20",
+            "explicit:26",
+            "explicit:24"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:30",
+            "explicit:20",
+            "explicit:10",
+            "explicit:28",
+            "explicit:23",
+            "explicit:40"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:30",
+            "explicit:20",
+            "explicit:10",
+            "explicit:40",
+            "explicit:28",
+            "explicit:23"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        }
+      },
+      "global_ms": 104.13,
+      "expanded_ms": 129.96450000173354,
+      "augmented_ms": 112.48429999977816
+    },
+    {
+      "kind": "cross",
+      "query": "Que dia hacen el respaldo Marea y Coral?",
+      "focus": [
+        "marea",
+        "coral"
+      ],
+      "target": [
+        "explicit:16",
+        "explicit:26"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:16",
+            "explicit:26",
+            "explicit:18",
+            "explicit:17",
+            "explicit:15",
+            "explicit:36"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:16",
+            "explicit:26",
+            "explicit:20",
+            "explicit:18",
+            "explicit:30",
+            "explicit:17"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:16",
+            "explicit:26",
+            "explicit:18",
+            "explicit:17",
+            "explicit:15",
+            "explicit:36"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:16",
+            "explicit:26",
+            "explicit:18",
+            "explicit:17",
+            "explicit:15",
+            "explicit:36"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        }
+      },
+      "global_ms": 86.965,
+      "expanded_ms": 112.48449999948207,
+      "augmented_ms": 78.0598999990616
+    },
+    {
+      "kind": "cross",
+      "query": "Que guarda Lince y Brezo en SQLite?",
+      "focus": [
+        "lince",
+        "brezo"
+      ],
+      "target": [
+        "explicit:1",
+        "explicit:31"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:1",
+            "explicit:31",
+            "explicit:5",
+            "explicit:21",
+            "explicit:9",
+            "explicit:11"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:1",
+            "explicit:31",
+            "explicit:9",
+            "explicit:5",
+            "explicit:3",
+            "explicit:21"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:1",
+            "explicit:31",
+            "explicit:5",
+            "explicit:21",
+            "explicit:9",
+            "explicit:11"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:1",
+            "explicit:31",
+            "explicit:5",
+            "explicit:21",
+            "explicit:9",
+            "explicit:11"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        }
+      },
+      "global_ms": 74.704,
+      "expanded_ms": 100.12420000020938,
+      "augmented_ms": 103.84110000086366
+    },
+    {
+      "kind": "cross",
+      "query": "Compara el limite de caracteres de Marea y Coral",
+      "focus": [
+        "marea",
+        "coral"
+      ],
+      "target": [
+        "explicit:13",
+        "explicit:23"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:23",
+            "explicit:13",
+            "explicit:20",
+            "explicit:28",
+            "explicit:18",
+            "explicit:24"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:23",
+            "explicit:13",
+            "explicit:20",
+            "explicit:30",
+            "explicit:28",
+            "explicit:18"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:23",
+            "explicit:13",
+            "explicit:20",
+            "explicit:28",
+            "explicit:18",
+            "explicit:24"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:23",
+            "explicit:13",
+            "explicit:20",
+            "explicit:28",
+            "explicit:18",
+            "explicit:24"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        }
+      },
+      "global_ms": 71.783,
+      "expanded_ms": 96.5768999994907,
+      "augmented_ms": 94.86909999941417
+    },
+    {
+      "kind": "wrong",
+      "query": "Que dia hace el respaldo Brezo?",
+      "focus": [
+        "lince"
+      ],
+      "target": [
+        "explicit:36"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:36",
+            "explicit:40",
+            "explicit:35",
+            "explicit:16",
+            "explicit:33",
+            "explicit:34"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:36",
+            "explicit:6",
+            "explicit:40",
+            "explicit:35",
+            "explicit:16",
+            "explicit:33"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:36",
+            "explicit:40",
+            "explicit:35",
+            "explicit:6",
+            "explicit:8",
+            "explicit:7"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:36",
+            "explicit:40",
+            "explicit:35",
+            "explicit:16",
+            "explicit:33",
+            "explicit:34",
+            "explicit:6",
+            "explicit:8",
+            "explicit:7"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 9
+        }
+      },
+      "global_ms": 89.11,
+      "expanded_ms": 138.1428999993659,
+      "augmented_ms": 69.47410000066156
+    },
+    {
+      "kind": "wrong",
+      "query": "Que placa controla el servo Brezo?",
+      "focus": [
+        "marea"
+      ],
+      "target": [
+        "explicit:38"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:38",
+            "explicit:37",
+            "explicit:40",
+            "explicit:32",
+            "explicit:39",
+            "explicit:36"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:38",
+            "explicit:37",
+            "explicit:40",
+            "explicit:39",
+            "explicit:16",
+            "explicit:36"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:38",
+            "explicit:37",
+            "explicit:40",
+            "explicit:18",
+            "explicit:16",
+            "explicit:19"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:38",
+            "explicit:37",
+            "explicit:40",
+            "explicit:32",
+            "explicit:39",
+            "explicit:36",
+            "explicit:18",
+            "explicit:16",
+            "explicit:19"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 9
+        }
+      },
+      "global_ms": 106.24,
+      "expanded_ms": 145.23759999974573,
+      "augmented_ms": 68.13490000058664
+    },
+    {
+      "kind": "wrong",
+      "query": "Que modelo usa Coral sin red?",
+      "focus": [
+        "brezo"
+      ],
+      "target": [
+        "explicit:24"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:24",
+            "explicit:26",
+            "explicit:30",
+            "explicit:23",
+            "explicit:27",
+            "explicit:22"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:30",
+            "explicit:24",
+            "explicit:40",
+            "explicit:26",
+            "explicit:36",
+            "explicit:23"
+          ],
+          "complete": true,
+          "top1": false,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:24",
+            "explicit:26",
+            "explicit:30",
+            "explicit:40",
+            "explicit:34",
+            "explicit:36"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:24",
+            "explicit:26",
+            "explicit:30",
+            "explicit:23",
+            "explicit:27",
+            "explicit:22",
+            "explicit:40",
+            "explicit:34",
+            "explicit:36"
+          ],
+          "complete": true,
+          "top1": true,
+          "count": 9
+        }
+      },
+      "global_ms": 89.044,
+      "expanded_ms": 132.76549999864073,
+      "augmented_ms": 66.87790000069072
+    },
+    {
+      "kind": "unknown",
+      "query": "Cuantos usuarios tiene Lince?",
+      "focus": [
+        "lince"
+      ],
+      "target": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:3",
+            "explicit:6",
+            "explicit:9",
+            "explicit:2",
+            "explicit:1",
+            "explicit:7"
+          ],
+          "complete": false,
+          "top1": false,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:3",
+            "explicit:9",
+            "explicit:6",
+            "explicit:2",
+            "explicit:10",
+            "explicit:1"
+          ],
+          "complete": false,
+          "top1": false,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:3",
+            "explicit:6",
+            "explicit:9",
+            "explicit:2",
+            "explicit:1",
+            "explicit:7"
+          ],
+          "complete": false,
+          "top1": false,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:3",
+            "explicit:6",
+            "explicit:9",
+            "explicit:2",
+            "explicit:1",
+            "explicit:7"
+          ],
+          "complete": false,
+          "top1": false,
+          "count": 6
+        }
+      },
+      "global_ms": 60.717,
+      "expanded_ms": 101.95650000059686,
+      "augmented_ms": 86.99709999928018
+    },
+    {
+      "kind": "unknown",
+      "query": "Que precio tiene el sensor?",
+      "focus": [
+        "brezo"
+      ],
+      "target": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:39",
+            "explicit:32",
+            "explicit:40",
+            "explicit:37",
+            "explicit:35",
+            "explicit:3"
+          ],
+          "complete": false,
+          "top1": false,
+          "count": 6
+        },
+        "augmented": {
+          "refs": [
+            "explicit:39",
+            "explicit:32",
+            "explicit:40",
+            "explicit:35",
+            "explicit:37",
+            "explicit:33"
+          ],
+          "complete": false,
+          "top1": false,
+          "count": 6
+        },
+        "balanced": {
+          "refs": [
+            "explicit:39",
+            "explicit:32",
+            "explicit:40",
+            "explicit:37",
+            "explicit:35",
+            "explicit:3"
+          ],
+          "complete": false,
+          "top1": false,
+          "count": 6
+        },
+        "expanded": {
+          "refs": [
+            "explicit:39",
+            "explicit:32",
+            "explicit:40",
+            "explicit:37",
+            "explicit:35",
+            "explicit:3"
+          ],
+          "complete": false,
+          "top1": false,
+          "count": 6
+        }
+      },
+      "global_ms": 77.08,
+      "expanded_ms": 101.57119999894348,
+      "augmented_ms": 78.55820000077074
+    }
+  ],
+  "metrics": {
+    "global": {
+      "named": {
+        "complete": 4,
+        "n": 4
+      },
+      "implicit": {
+        "complete": 10,
+        "n": 10
+      },
+      "cross": {
+        "complete": 3,
+        "n": 3
+      },
+      "wrong": {
+        "complete": 3,
+        "n": 3
+      },
+      "total": 20,
+      "known": 20,
+      "mean_candidates": 6
+    },
+    "augmented": {
+      "named": {
+        "complete": 4,
+        "n": 4
+      },
+      "implicit": {
+        "complete": 10,
+        "n": 10
+      },
+      "cross": {
+        "complete": 3,
+        "n": 3
+      },
+      "wrong": {
+        "complete": 3,
+        "n": 3
+      },
+      "total": 20,
+      "known": 20,
+      "mean_candidates": 6
+    },
+    "balanced": {
+      "named": {
+        "complete": 4,
+        "n": 4
+      },
+      "implicit": {
+        "complete": 10,
+        "n": 10
+      },
+      "cross": {
+        "complete": 3,
+        "n": 3
+      },
+      "wrong": {
+        "complete": 3,
+        "n": 3
+      },
+      "total": 20,
+      "known": 20,
+      "mean_candidates": 6
+    },
+    "expanded": {
+      "named": {
+        "complete": 4,
+        "n": 4
+      },
+      "implicit": {
+        "complete": 10,
+        "n": 10
+      },
+      "cross": {
+        "complete": 3,
+        "n": 3
+      },
+      "wrong": {
+        "complete": 3,
+        "n": 3
+      },
+      "total": 20,
+      "known": 20,
+      "mean_candidates": 7.045454545454546
+    }
+  },
+  "median_ms": {
+    "global_ms": 79.02250000000001,
+    "expanded_ms": 105.41000000011991,
+    "augmented_ms": 81.64050000050338
+  },
+  "setup_ms": 3493.0530000001454,
+  "lifecycle": {
+    "usual": {
+      "usual": [
+        6,
+        7,
+        8
+      ],
+      "focus": [],
+      "effective": [
+        6,
+        7,
+        8
+      ],
+      "labels": {
+        "6": "marea",
+        "7": "coral",
+        "8": "brezo"
+      },
+      "read_only": true
+    },
+    "active": {
+      "usual": [
+        6,
+        7,
+        8
+      ],
+      "focus": [
+        1
+      ],
+      "effective": [
+        1,
+        6,
+        7
+      ],
+      "labels": {
+        "1": "lince",
+        "6": "marea",
+        "7": "coral"
+      },
+      "read_only": true
+    },
+    "reopened": true,
+    "retirement": true,
+    "source_delete": true
+  },
+  "limits": "Synthetic oracle memberships and focus except deliberate errors; explicit candidates only, not answer accuracy."
+}

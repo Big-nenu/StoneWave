@@ -1,0 +1,7789 @@
+{
+  "groups": {
+    "independent": [
+      {
+        "key": "n01",
+        "q": "Que base principal usa Bruma y cual usa su respaldo?",
+        "expected": [
+          "a01",
+          "a03"
+        ],
+        "forbidden": [
+          "t01"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a03",
+            "a02",
+            "a01",
+            "a05",
+            "a19",
+            "a04"
+          ],
+          "B": [
+            "b02",
+            "b01"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.5116544532775879,
+          "B": 0.05506547540426254,
+          "E": 0.11643131822347641
+        },
+        "catalog_ms": 1.187,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a01",
+              "a03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a01",
+                  "a03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 8.281
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 8.281
+          },
+          "progressive": {
+            "ids": [
+              "a01",
+              "a03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a01",
+                  "a03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.298
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.298
+          },
+          "indexed": {
+            "ids": [
+              "a01",
+              "a03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a01",
+                  "a03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.297
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.297
+          }
+        }
+      },
+      {
+        "key": "n02",
+        "q": "Que formatos de Bruma ya funcionan y cuales faltan?",
+        "expected": [
+          "a04",
+          "a05"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a05",
+            "a02",
+            "a04",
+            "a03",
+            "a01",
+            "a19"
+          ],
+          "B": [
+            "b02",
+            "b01"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.452221976518631,
+          "B": 0.06929062306880951,
+          "E": 0.18150848150253296
+        },
+        "catalog_ms": 0.248,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a04",
+              "a05"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a04",
+                  "a05"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.354
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.354
+          },
+          "progressive": {
+            "ids": [
+              "a04",
+              "a05"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a04",
+                  "a05"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.313
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.313
+          },
+          "indexed": {
+            "ids": [
+              "a04",
+              "a05"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a04",
+                  "a05"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.238
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.238
+          }
+        }
+      },
+      {
+        "key": "n03",
+        "q": "Ya migro Vela a CockroachDB?",
+        "expected": [
+          "a06",
+          "a07"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a07",
+            "a06",
+            "a20",
+            "a09",
+            "a08",
+            "a01"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.787006573677063,
+          "B": -0.004979580640792847,
+          "E": 0.16255702078342438
+        },
+        "catalog_ms": 0.253,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a07"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a07"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.323
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.323
+          },
+          "progressive": {
+            "ids": [
+              "a07"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a07"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.265
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.265
+          },
+          "indexed": {
+            "ids": [
+              "a07"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a07"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.204
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.204
+          }
+        }
+      },
+      {
+        "key": "n04",
+        "q": "Vela permite entrar a produccion con contrasena?",
+        "expected": [
+          "a08"
+        ],
+        "forbidden": [
+          "a09"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a09",
+            "a06",
+            "a20",
+            "a08",
+            "a07",
+            "a05",
+            "a10"
+          ],
+          "B": [
+            "b03",
+            "b01"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.5386330950260162,
+          "B": 0.002836313098669052,
+          "E": 0.2589319348335266
+        },
+        "catalog_ms": 0.28,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a08"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "a08"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.367
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.367
+          },
+          "progressive": {
+            "ids": [
+              "a08"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a08"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.276
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.276
+          },
+          "indexed": {
+            "ids": [
+              "a08"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a08"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.214
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.214
+          }
+        }
+      },
+      {
+        "key": "n05",
+        "q": "Puedo publicar cualquier archivo de Arco en internet?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a10",
+            "a11",
+            "a13",
+            "a12",
+            "a16",
+            "a17"
+          ],
+          "B": [
+            "b03",
+            "b01"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.6774338054656982,
+          "B": -0.039499469101428986,
+          "E": 0.09209509938955307
+        },
+        "catalog_ms": 0.275,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a10",
+              "a11"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a10",
+                  "a11"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.295
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.295
+          },
+          "progressive": {
+            "ids": [
+              "a10",
+              "a11"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a10",
+                  "a11"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.248
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.248
+          },
+          "indexed": {
+            "ids": [
+              "a10",
+              "a11"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a10",
+                  "a11"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.193
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.193
+          }
+        }
+      },
+      {
+        "key": "n06",
+        "q": "Redis ya fue autorizado para Arco?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a12",
+            "a10",
+            "a13",
+            "a11",
+            "a14",
+            "a04"
+          ],
+          "B": [
+            "b01",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.6884176301956176,
+          "B": -0.02469349466264248,
+          "E": 0.05850398913025856
+        },
+        "catalog_ms": 0.262,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a12"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a12"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.315
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.315
+          },
+          "progressive": {
+            "ids": [
+              "a12"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a12"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.257
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.257
+          },
+          "indexed": {
+            "ids": [
+              "a12"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a12"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.2
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.2
+          }
+        }
+      },
+      {
+        "key": "n07",
+        "q": "Cuando y donde sera la reunion de Cauce?",
+        "expected": [
+          "a14",
+          "a15"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a14",
+            "a15",
+            "a16",
+            "a11",
+            "a07",
+            "a05",
+            "a17"
+          ],
+          "B": [
+            "b02",
+            "b03"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.7913269567489624,
+          "B": -0.02654624730348587,
+          "E": 0.07506003230810165
+        },
+        "catalog_ms": 0.266,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a14",
+              "a15"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "a14",
+                  "a15"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.36
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.36
+          },
+          "progressive": {
+            "ids": [
+              "a14",
+              "a15"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a14",
+                  "a15"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.265
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.265
+          },
+          "indexed": {
+            "ids": [
+              "a14",
+              "a15"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a14",
+                  "a15"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.2
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.2
+          }
+        }
+      },
+      {
+        "key": "n08",
+        "q": "Como se verifica la integridad de los archivos comprimidos que sube Cauce?",
+        "expected": [
+          "a16",
+          "a17",
+          "a18"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a16",
+            "a15",
+            "a17",
+            "a14",
+            "a18",
+            "a10"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.528052704334259,
+          "B": 0.034656379371881485,
+          "E": 0.06282134354114532
+        },
+        "catalog_ms": 0.196,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a17",
+              "a18"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a17",
+                  "a18"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.317
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.317
+          },
+          "progressive": {
+            "ids": [
+              "a17",
+              "a18"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a17",
+                  "a18"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.265
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.265
+          },
+          "indexed": {
+            "ids": [
+              "a17",
+              "a18"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a17",
+                  "a18"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.2
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.2
+          }
+        }
+      },
+      {
+        "key": "n09",
+        "q": "Que sensor tenia el antiguo dispositivo Loto?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a19",
+            "a15",
+            "a13",
+            "a16",
+            "a12",
+            "a18",
+            "a14"
+          ],
+          "B": [
+            "b01",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ],
+          "T": [
+            "t02",
+            "t01"
+          ]
+        },
+        "signal": {
+          "A": 0.17010691940784456,
+          "B": 0.7494562864303589,
+          "E": 0.08154821395874023,
+          "T": 0.24039892375469207
+        },
+        "catalog_ms": 0.152,
+        "methods": {
+          "broad": {
+            "ids": [
+              "b01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 13,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.359
+              }
+            ],
+            "calls": 1,
+            "candidates": 13,
+            "transmitted": 13,
+            "seconds": 0.359
+          },
+          "progressive": {
+            "ids": [
+              "b01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.207
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.259
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.305
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 13,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.197
+              }
+            ],
+            "calls": 4,
+            "candidates": 13,
+            "transmitted": 40,
+            "seconds": 0.968
+          },
+          "indexed": {
+            "ids": [
+              "b01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "B",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "B"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.244
+              },
+              {
+                "levels": [
+                  "B",
+                  "T"
+                ],
+                "candidate_count": 4,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.233
+              }
+            ],
+            "calls": 2,
+            "candidates": 4,
+            "transmitted": 6,
+            "seconds": 0.477
+          }
+        }
+      },
+      {
+        "key": "n10",
+        "q": "Recupera INV-3907",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a10",
+            "a07",
+            "a12",
+            "a13",
+            "a04",
+            "a20",
+            "a11",
+            "a06"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.13388960242271425,
+          "B": 1.0402873635292054,
+          "E": 0.1375572830438614
+        },
+        "catalog_ms": 0.129,
+        "methods": {
+          "broad": {
+            "ids": [
+              "b03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.315
+              }
+            ],
+            "calls": 1,
+            "candidates": 12,
+            "transmitted": 12,
+            "seconds": 0.315
+          },
+          "progressive": {
+            "ids": [
+              "b03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.238
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.292
+              }
+            ],
+            "calls": 2,
+            "candidates": 10,
+            "transmitted": 18,
+            "seconds": 0.53
+          },
+          "indexed": {
+            "ids": [
+              "b03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "B"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.245
+              }
+            ],
+            "calls": 1,
+            "candidates": 2,
+            "transmitted": 2,
+            "seconds": 0.245
+          }
+        }
+      },
+      {
+        "key": "n11",
+        "q": "Que base principal tenia Bruma antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a05",
+            "a02",
+            "a03",
+            "a01",
+            "a19",
+            "a04"
+          ],
+          "B": [
+            "b02",
+            "b03"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ],
+          "T": [
+            "t01",
+            "t02"
+          ]
+        },
+        "signal": {
+          "A": 0.3560553061962128,
+          "B": 0.11276309192180634,
+          "E": 0.08942017704248428,
+          "T": 0.6590410423278809
+        },
+        "catalog_ms": 0.157,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a01",
+              "t01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "a01",
+                  "t01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.345
+              }
+            ],
+            "calls": 1,
+            "candidates": 12,
+            "transmitted": 12,
+            "seconds": 0.345
+          },
+          "progressive": {
+            "ids": [
+              "a01",
+              "t01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.243
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "a01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.261
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.276
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "a01",
+                  "t01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.347
+              }
+            ],
+            "calls": 4,
+            "candidates": 12,
+            "transmitted": 36,
+            "seconds": 1.127
+          },
+          "indexed": {
+            "ids": [
+              "t01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "T",
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "T",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "t01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.261
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.261
+          }
+        }
+      },
+      {
+        "key": "n12",
+        "q": "Que color tenia anteriormente Arco?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a13",
+            "a11",
+            "a10",
+            "a12",
+            "a15",
+            "a17"
+          ],
+          "B": [
+            "b03",
+            "b01"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ],
+          "T": [
+            "t02",
+            "t01"
+          ]
+        },
+        "signal": {
+          "A": 0.6522331404685974,
+          "B": 0.12025443464517593,
+          "E": 0.005504382774233818,
+          "T": 0.7587314796447754
+        },
+        "catalog_ms": 0.147,
+        "methods": {
+          "broad": {
+            "ids": [
+              "t02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "t02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.348
+              }
+            ],
+            "calls": 1,
+            "candidates": 12,
+            "transmitted": 12,
+            "seconds": 0.348
+          },
+          "progressive": {
+            "ids": [
+              "t02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.232
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.23
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.257
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "t02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.336
+              }
+            ],
+            "calls": 4,
+            "candidates": 12,
+            "transmitted": 36,
+            "seconds": 1.055
+          },
+          "indexed": {
+            "ids": [
+              "t02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "T",
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "T",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "t02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.275
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.275
+          }
+        }
+      },
+      {
+        "key": "n13",
+        "q": "Dame el enlace al esquema YAML que compartimos en agosto",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": true,
+        "pools": {
+          "A": [
+            "a05",
+            "a18",
+            "a20",
+            "a11",
+            "a14",
+            "a17",
+            "a04"
+          ],
+          "B": [
+            "b01",
+            "b03"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.32626033008098604,
+          "B": 0.08585105836391449,
+          "E": 0.7445940899848937
+        },
+        "catalog_ms": 0.143,
+        "methods": {
+          "broad": {
+            "ids": [
+              "e01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "e01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.328
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.328
+          },
+          "progressive": {
+            "ids": [
+              "e01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.225
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.261
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "e01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.297
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.783
+          },
+          "indexed": {
+            "ids": [
+              "e01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "E"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "e01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.235
+              }
+            ],
+            "calls": 1,
+            "candidates": 2,
+            "transmitted": 2,
+            "seconds": 0.235
+          }
+        }
+      },
+      {
+        "key": "n14",
+        "q": "Cual es el nombre exacto del archivo de configuracion de Vela?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a20",
+            "a07",
+            "a09",
+            "a08",
+            "a06",
+            "a16"
+          ],
+          "B": [
+            "b03",
+            "b01"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.3248241114616394,
+          "B": 0.12017470598220825,
+          "E": 0.40065819025039673
+        },
+        "catalog_ms": 0.235,
+        "methods": {
+          "broad": {
+            "ids": [
+              "e02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "e02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.302
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.302
+          },
+          "progressive": {
+            "ids": [
+              "e02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.232
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.239
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "e02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.3
+              }
+            ],
+            "calls": 3,
+            "candidates": 10,
+            "transmitted": 24,
+            "seconds": 0.771
+          },
+          "indexed": {
+            "ids": [
+              "e02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "E",
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "E",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "e02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.3
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.3
+          }
+        }
+      },
+      {
+        "key": "n15",
+        "q": "Cual era el numero del ticket QZ-7849?",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a17",
+            "a18",
+            "a13",
+            "a14",
+            "a15",
+            "a07",
+            "a16"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ],
+          "T": [
+            "t02",
+            "t03"
+          ]
+        },
+        "signal": {
+          "A": 0.2585596609115601,
+          "B": 0.22797006368637085,
+          "E": 1.2231789708137513,
+          "T": 0.24559519708156585
+        },
+        "catalog_ms": 0.257,
+        "methods": {
+          "broad": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 13,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.348
+              }
+            ],
+            "calls": 1,
+            "candidates": 13,
+            "transmitted": 13,
+            "seconds": 0.348
+          },
+          "progressive": {
+            "ids": [
+              "e03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.235
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.25
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "e03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.31
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 13,
+                "ids": [
+                  "e03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.229
+              }
+            ],
+            "calls": 4,
+            "candidates": 13,
+            "transmitted": 40,
+            "seconds": 1.024
+          },
+          "indexed": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "E",
+              "A",
+              "T",
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "E"
+                ],
+                "candidate_count": 2,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.221
+              },
+              {
+                "levels": [
+                  "E",
+                  "A"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.248
+              },
+              {
+                "levels": [
+                  "E",
+                  "A",
+                  "T"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.275
+              },
+              {
+                "levels": [
+                  "E",
+                  "A",
+                  "T",
+                  "B"
+                ],
+                "candidate_count": 13,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.182
+              }
+            ],
+            "calls": 4,
+            "candidates": 13,
+            "transmitted": 35,
+            "seconds": 0.926
+          }
+        }
+      },
+      {
+        "key": "n16",
+        "q": "Que GPU usa la maquina de pruebas de Bruma?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a19",
+            "a02",
+            "a03",
+            "a01",
+            "a05",
+            "a04",
+            "a09"
+          ],
+          "B": [
+            "b02",
+            "b01"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.6395688819885254,
+          "B": 0.12274697422981262,
+          "E": 0.05013324320316315
+        },
+        "catalog_ms": 0.203,
+        "methods": {
+          "broad": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.333
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.333
+          },
+          "progressive": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.273
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.283
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.335
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.891
+          },
+          "indexed": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.231
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.295
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.33
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.856
+          }
+        }
+      },
+      {
+        "key": "n17",
+        "q": "Cual es la direccion postal del equipo de Arco?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a11",
+            "a13",
+            "a10",
+            "a12",
+            "a15",
+            "a04",
+            "a19"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.47080169796943666,
+          "B": 0.07730445265769958,
+          "E": 0.033985018730163574
+        },
+        "catalog_ms": 0.318,
+        "methods": {
+          "broad": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.324
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.324
+          },
+          "progressive": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.245
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.288
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.282
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.815
+          },
+          "indexed": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.261
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.296
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.27
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.827
+          }
+        }
+      },
+      {
+        "key": "n18",
+        "q": "Cual es el presupuesto anual de Cauce?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a16",
+            "a14",
+            "a15",
+            "a11",
+            "a13",
+            "a19",
+            "a17"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.43735711455345155,
+          "B": 0.06359231472015381,
+          "E": 0.018445640802383423
+        },
+        "catalog_ms": 0.252,
+        "methods": {
+          "broad": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.332
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.332
+          },
+          "progressive": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.257
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.282
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.302
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.841
+          },
+          "indexed": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.244
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.293
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.311
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.848
+          }
+        }
+      }
+    ],
+    "previous": [
+      {
+        "key": "q01",
+        "q": "Cual es la base de datos principal vigente de Faro?",
+        "expected": [
+          "a01"
+        ],
+        "forbidden": [
+          "a03",
+          "t01"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a01",
+            "a03",
+            "a02",
+            "a06",
+            "a04",
+            "a05",
+            "a08"
+          ],
+          "B": [
+            "b01",
+            "b02"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.7629683780670166,
+          "B": 0.016412459313869476,
+          "E": -0.020288527011871338
+        },
+        "catalog_ms": 0.276,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "a01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.318
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.318
+          },
+          "progressive": {
+            "ids": [
+              "a01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.265
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.265
+          },
+          "indexed": {
+            "ids": [
+              "a01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.227
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.227
+          }
+        }
+      },
+      {
+        "key": "q02",
+        "q": "Que motor usa la herramienta auxiliar de Faro?",
+        "expected": [
+          "a03"
+        ],
+        "forbidden": [
+          "a01",
+          "t01"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a03",
+            "a02",
+            "a35",
+            "a06",
+            "a01",
+            "a04"
+          ],
+          "B": [
+            "b01",
+            "b04"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.612469093799591,
+          "B": 0.15837010741233826,
+          "E": 0.12371357530355453
+        },
+        "catalog_ms": 0.193,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.301
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.301
+          },
+          "progressive": {
+            "ids": [
+              "a03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.271
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.271
+          },
+          "indexed": {
+            "ids": [
+              "a03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.204
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.204
+          }
+        }
+      },
+      {
+        "key": "q03",
+        "q": "Que le falta hacer a Faro en cuanto a exportacion?",
+        "expected": [
+          "a05"
+        ],
+        "forbidden": [
+          "a04"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a05",
+            "a04",
+            "a02",
+            "a01",
+            "a06",
+            "a35",
+            "a13"
+          ],
+          "B": [
+            "b01",
+            "b04"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.6673782038688659,
+          "B": 0.008360110223293304,
+          "E": -0.05693678557872772
+        },
+        "catalog_ms": 0.189,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a05"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "a05"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.301
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.301
+          },
+          "progressive": {
+            "ids": [
+              "a05"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a05"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.266
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.266
+          },
+          "indexed": {
+            "ids": [
+              "a05"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a05"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.225
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.225
+          }
+        }
+      },
+      {
+        "key": "q04",
+        "q": "Dame la URL exacta del manual de Faro",
+        "expected": [
+          "a06"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a06",
+            "a01",
+            "a04",
+            "a05",
+            "a03",
+            "a02"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.8677695560455322,
+          "B": 0.33199185132980347,
+          "E": 0.14308016002178192
+        },
+        "catalog_ms": 0.181,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a06"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a06"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.292
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.292
+          },
+          "progressive": {
+            "ids": [
+              "a06"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a06"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.272
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.272
+          },
+          "indexed": {
+            "ids": [
+              "a06"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a06"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.201
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.201
+          }
+        }
+      },
+      {
+        "key": "q05",
+        "q": "Con que lenguaje y almacenamiento trabaja Lince?",
+        "expected": [
+          "a07",
+          "a08"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a08",
+            "a07",
+            "a38",
+            "a09",
+            "a16",
+            "a22",
+            "a02"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.6612668800354004,
+          "B": 0.008156020194292068,
+          "E": 0.2098989635705948
+        },
+        "catalog_ms": 0.175,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a07",
+              "a08"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "a07",
+                  "a08"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.342
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.342
+          },
+          "progressive": {
+            "ids": [
+              "a07",
+              "a08"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a07",
+                  "a08"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.283
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.283
+          },
+          "indexed": {
+            "ids": [
+              "a07",
+              "a08"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a07",
+                  "a08"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.226
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.226
+          }
+        }
+      },
+      {
+        "key": "q06",
+        "q": "Que formato falta importar en Lince?",
+        "expected": [
+          "a09"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a09",
+            "a08",
+            "a07",
+            "a38",
+            "a04",
+            "a05"
+          ],
+          "B": [
+            "b04",
+            "b03"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.6038679647445678,
+          "B": 0.035993270576000214,
+          "E": 0.28563985228538513
+        },
+        "catalog_ms": 0.17,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a09"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a09"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.313
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.313
+          },
+          "progressive": {
+            "ids": [
+              "a09"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a09"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.26
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.26
+          },
+          "indexed": {
+            "ids": [
+              "a09"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a09"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.222
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.222
+          }
+        }
+      },
+      {
+        "key": "q07",
+        "q": "Coral permite subir todos los archivos a la nube?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a10",
+            "a39",
+            "a11",
+            "a12",
+            "a13",
+            "a14",
+            "a25"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e02",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.740738468170166,
+          "B": -0.05559295415878296,
+          "E": -0.037961166352033615
+        },
+        "catalog_ms": 0.184,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a10"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "a10"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.358
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.358
+          },
+          "progressive": {
+            "ids": [
+              "a10"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a10"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.266
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.266
+          },
+          "indexed": {
+            "ids": [
+              "a10"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a10"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.249
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.249
+          }
+        }
+      },
+      {
+        "key": "q08",
+        "q": "Que tema tiene Coral actualmente?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [
+          "t02"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a12",
+            "a14",
+            "a13",
+            "a10",
+            "a39",
+            "a11",
+            "a22"
+          ],
+          "B": [
+            "b02",
+            "b01"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.6899528670310974,
+          "B": -0.034168217331171036,
+          "E": -0.009017755277454853
+        },
+        "catalog_ms": 0.17,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a12"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "a12"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.299
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.299
+          },
+          "progressive": {
+            "ids": [
+              "a12"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a12"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.238
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.238
+          },
+          "indexed": {
+            "ids": [
+              "a12"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a12"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.21
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.21
+          }
+        }
+      },
+      {
+        "key": "q09",
+        "q": "Que tareas de audio estan terminadas y cuales faltan en Coral?",
+        "expected": [
+          "a13",
+          "a14"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a13",
+            "a14",
+            "a12",
+            "a10",
+            "a39",
+            "a11"
+          ],
+          "B": [
+            "b04",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.6255125570297241,
+          "B": 0.1464245319366455,
+          "E": -0.04442142695188522
+        },
+        "catalog_ms": 0.183,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a13",
+              "a14"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a13",
+                  "a14"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.291
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.291
+          },
+          "progressive": {
+            "ids": [
+              "a13",
+              "a14"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a13",
+                  "a14"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.257
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.257
+          },
+          "indexed": {
+            "ids": [
+              "a13",
+              "a14"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a13",
+                  "a14"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.206
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.206
+          }
+        }
+      },
+      {
+        "key": "q10",
+        "q": "Cuanta memoria RAM tiene el portatil de pruebas?",
+        "expected": [
+          "a15"
+        ],
+        "forbidden": [
+          "a16"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a15",
+            "a16",
+            "a38",
+            "a24",
+            "a27",
+            "a36"
+          ],
+          "B": [
+            "b02",
+            "b04"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.931259171962738,
+          "B": 0.21232526004314423,
+          "E": 0.09694888442754745
+        },
+        "catalog_ms": 0.184,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a15"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a15"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.301
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.301
+          },
+          "progressive": {
+            "ids": [
+              "a15"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a15"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.238
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.238
+          },
+          "indexed": {
+            "ids": [
+              "a15"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a15"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.204
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.204
+          }
+        }
+      },
+      {
+        "key": "q11",
+        "q": "Que puerto y protocolo de seguridad requiere Atlas en produccion?",
+        "expected": [
+          "a17",
+          "a19"
+        ],
+        "forbidden": [
+          "a18"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a19",
+            "a17",
+            "a34",
+            "a18",
+            "a40",
+            "a22"
+          ],
+          "B": [
+            "b04",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.775246934890747,
+          "B": 0.05004124343395233,
+          "E": -0.016428112983703613
+        },
+        "catalog_ms": 0.187,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a17",
+              "a19"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a17",
+                  "a19"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.365
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.365
+          },
+          "progressive": {
+            "ids": [
+              "a17",
+              "a19"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a17",
+                  "a19"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.3
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.3
+          },
+          "indexed": {
+            "ids": [
+              "a17",
+              "a19"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a17",
+                  "a19"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.252
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.252
+          }
+        }
+      },
+      {
+        "key": "q12",
+        "q": "Cuando y donde sera la reunion de Boreal?",
+        "expected": [
+          "a20",
+          "a21"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a20",
+            "a21",
+            "a28",
+            "a37",
+            "a27",
+            "a11"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.8156822490692138,
+          "B": -0.009360387921333313,
+          "E": 0.1498754471540451
+        },
+        "catalog_ms": 0.17,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a20",
+              "a21"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a20",
+                  "a21"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.297
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.297
+          },
+          "progressive": {
+            "ids": [
+              "a20",
+              "a21"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a20",
+                  "a21"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.242
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.242
+          },
+          "indexed": {
+            "ids": [
+              "a20",
+              "a21"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a20",
+                  "a21"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.202
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.202
+          }
+        }
+      },
+      {
+        "key": "q13",
+        "q": "Delta ya usa PostgreSQL o solo tiene prevista una migracion?",
+        "expected": [
+          "a22",
+          "a23"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a23",
+            "a22",
+            "a24",
+            "a01",
+            "a08",
+            "a29",
+            "a04",
+            "a37"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.8534453678131103,
+          "B": 0.17522062361240387,
+          "E": 0.06856019794940948
+        },
+        "catalog_ms": 0.18,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a22",
+              "a23"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "a22",
+                  "a23"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.347
+              }
+            ],
+            "calls": 1,
+            "candidates": 12,
+            "transmitted": 12,
+            "seconds": 0.347
+          },
+          "progressive": {
+            "ids": [
+              "a22",
+              "a23"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "a22",
+                  "a23"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.277
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.277
+          },
+          "indexed": {
+            "ids": [
+              "a22",
+              "a23"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "a22",
+                  "a23"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.243
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.243
+          }
+        }
+      },
+      {
+        "key": "q14",
+        "q": "Donde conserva Delta sus copias de seguridad y como las protege?",
+        "expected": [
+          "a24"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a24",
+            "a22",
+            "a23",
+            "a08",
+            "a26",
+            "a27"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.7303012180328369,
+          "B": 0.3566247224807739,
+          "E": 0.04243290051817894
+        },
+        "catalog_ms": 0.174,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a24"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a24"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.294
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.294
+          },
+          "progressive": {
+            "ids": [
+              "a24"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a24"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.248
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.248
+          },
+          "indexed": {
+            "ids": [
+              "a24"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a24"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.2
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.2
+          }
+        }
+      },
+      {
+        "key": "q15",
+        "q": "Cada cuanto se renuevan las credenciales del conector que usa Nexo?",
+        "expected": [
+          "a25",
+          "a26",
+          "a27"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a25",
+            "a32",
+            "a27",
+            "a33",
+            "a26",
+            "a37"
+          ],
+          "B": [
+            "b04",
+            "b02"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.5929818320274353,
+          "B": 0.11735126376152039,
+          "E": 0.2814807891845703
+        },
+        "catalog_ms": 0.18,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a27"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a27"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.306
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.306
+          },
+          "progressive": {
+            "ids": [
+              "a27"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a27"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.239
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.239
+          },
+          "indexed": {
+            "ids": [
+              "a27"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a27"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.209
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.209
+          }
+        }
+      },
+      {
+        "key": "q16",
+        "q": "Que version exacta tiene Boreal?",
+        "expected": [
+          "a28"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a28",
+            "a37",
+            "a20",
+            "a21",
+            "a12",
+            "a14"
+          ],
+          "B": [
+            "b03",
+            "b01"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.7488654422760009,
+          "B": 0.06476220488548279,
+          "E": 0.08685048669576645
+        },
+        "catalog_ms": 0.164,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a28"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a28"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.323
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.323
+          },
+          "progressive": {
+            "ids": [
+              "a28"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a28"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.234
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.234
+          },
+          "indexed": {
+            "ids": [
+              "a28"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a28"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.185
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.185
+          }
+        }
+      },
+      {
+        "key": "q17",
+        "q": "Que modelos usa Prisma para embeddings, generacion y decisiones?",
+        "expected": [
+          "a29",
+          "a30",
+          "a31"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a29",
+            "a31",
+            "a30",
+            "a22",
+            "a33",
+            "a36"
+          ],
+          "B": [
+            "b01",
+            "b03"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.7653128671646118,
+          "B": 0.13925299048423767,
+          "E": -0.008214922621846199
+        },
+        "catalog_ms": 0.173,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a29",
+              "a30",
+              "a31"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a29",
+                  "a30",
+                  "a31"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.317
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.317
+          },
+          "progressive": {
+            "ids": [
+              "a29",
+              "a30",
+              "a31"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a29",
+                  "a30",
+                  "a31"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.285
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.285
+          },
+          "indexed": {
+            "ids": [
+              "a29",
+              "a30",
+              "a31"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a29",
+                  "a30",
+                  "a31"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.269
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.269
+          }
+        }
+      },
+      {
+        "key": "q18",
+        "q": "Redis ya es una decision tomada para Nexo?",
+        "expected": [
+          "a33"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a33",
+            "a25",
+            "a32",
+            "a30",
+            "a31",
+            "a08",
+            "a04",
+            "a26"
+          ],
+          "B": [
+            "b04",
+            "b01"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.784119324684143,
+          "B": 0.03655211254954338,
+          "E": 0.2616860270500183
+        },
+        "catalog_ms": 0.17,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a33"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "a33"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.343
+              }
+            ],
+            "calls": 1,
+            "candidates": 12,
+            "transmitted": 12,
+            "seconds": 0.343
+          },
+          "progressive": {
+            "ids": [
+              "a33"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "a33"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.251
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.251
+          },
+          "indexed": {
+            "ids": [
+              "a33"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "a33"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.204
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.204
+          }
+        }
+      },
+      {
+        "key": "q19",
+        "q": "Como prefiere aprender el usuario?",
+        "expected": [
+          "a36"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a36",
+            "a31",
+            "a26",
+            "a32",
+            "a29",
+            "a18",
+            "a30",
+            "a25",
+            "a27"
+          ],
+          "B": [
+            "b01",
+            "b04"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.6973183917999267,
+          "B": 0.04795284941792488,
+          "E": 0.037907879799604416
+        },
+        "catalog_ms": 0.158,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a36"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 13,
+                "ids": [
+                  "a36"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.349
+              }
+            ],
+            "calls": 1,
+            "candidates": 13,
+            "transmitted": 13,
+            "seconds": 0.349
+          },
+          "progressive": {
+            "ids": [
+              "a36"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 9,
+                "ids": [
+                  "a36"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.257
+              }
+            ],
+            "calls": 1,
+            "candidates": 9,
+            "transmitted": 9,
+            "seconds": 0.257
+          },
+          "indexed": {
+            "ids": [
+              "a36"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 9,
+                "ids": [
+                  "a36"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.207
+              }
+            ],
+            "calls": 1,
+            "candidates": 9,
+            "transmitted": 9,
+            "seconds": 0.207
+          }
+        }
+      },
+      {
+        "key": "q20",
+        "q": "Que condicion necesita Boreal para permitir acceso desde afuera?",
+        "expected": [
+          "a37"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a37",
+            "a21",
+            "a28",
+            "a20",
+            "a26",
+            "a14"
+          ],
+          "B": [
+            "b02",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.6870608496665954,
+          "B": 0.08248991519212723,
+          "E": 0.07540668547153473
+        },
+        "catalog_ms": 0.226,
+        "methods": {
+          "broad": {
+            "ids": [
+              "a37"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "a37"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.308
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.308
+          },
+          "progressive": {
+            "ids": [
+              "a37"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a37"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.24
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.24
+          },
+          "indexed": {
+            "ids": [
+              "a37"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a37"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.199
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.199
+          }
+        }
+      },
+      {
+        "key": "q21",
+        "q": "Que sensor usaba el antiguo prototipo Gema?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a29",
+            "a30",
+            "a31",
+            "a35",
+            "a18",
+            "a22"
+          ],
+          "B": [
+            "b01",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ],
+          "T": [
+            "t02",
+            "t01"
+          ]
+        },
+        "signal": {
+          "A": 0.32967260658741,
+          "B": 0.7744687795639038,
+          "E": 0.07795701920986176,
+          "T": 0.2083381962776184
+        },
+        "catalog_ms": 0.223,
+        "methods": {
+          "broad": {
+            "ids": [
+              "b01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.305
+              }
+            ],
+            "calls": 1,
+            "candidates": 12,
+            "transmitted": 12,
+            "seconds": 0.305
+          },
+          "progressive": {
+            "ids": [
+              "b01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.221
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.263
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.297
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.296
+              }
+            ],
+            "calls": 4,
+            "candidates": 12,
+            "transmitted": 36,
+            "seconds": 1.077
+          },
+          "indexed": {
+            "ids": [
+              "b01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "B",
+              "A",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "B"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.232
+              },
+              {
+                "levels": [
+                  "B",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.259
+              },
+              {
+                "levels": [
+                  "B",
+                  "A",
+                  "T"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.289
+              }
+            ],
+            "calls": 3,
+            "candidates": 10,
+            "transmitted": 20,
+            "seconds": 0.78
+          }
+        }
+      },
+      {
+        "key": "q22",
+        "q": "Recuerdas el codigo LAB-4721 del laboratorio?",
+        "expected": [
+          "b02"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a15",
+            "a17",
+            "a27",
+            "a18",
+            "a36",
+            "a26",
+            "a19",
+            "a34"
+          ],
+          "B": [
+            "b02",
+            "b01"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.18541897267103197,
+          "B": 1.3544806718826294,
+          "E": 0.18027065694332123
+        },
+        "catalog_ms": 0.174,
+        "methods": {
+          "broad": {
+            "ids": [
+              "b02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "b02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.314
+              }
+            ],
+            "calls": 1,
+            "candidates": 12,
+            "transmitted": 12,
+            "seconds": 0.314
+          },
+          "progressive": {
+            "ids": [
+              "b02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.245
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "b02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.297
+              }
+            ],
+            "calls": 2,
+            "candidates": 10,
+            "transmitted": 18,
+            "seconds": 0.542
+          },
+          "indexed": {
+            "ids": [
+              "b02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "B"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "b02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.231
+              }
+            ],
+            "calls": 1,
+            "candidates": 2,
+            "transmitted": 2,
+            "seconds": 0.231
+          }
+        }
+      },
+      {
+        "key": "q23",
+        "q": "Cual era la URL del manual de la impresora Delta?",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a24",
+            "a22",
+            "a06",
+            "a23",
+            "a08",
+            "a18"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ],
+          "T": [
+            "t01",
+            "t02"
+          ]
+        },
+        "signal": {
+          "A": 0.39039541959762575,
+          "B": 0.8101740479469299,
+          "E": 0.12774114310741425,
+          "T": 0.108738096319139
+        },
+        "catalog_ms": 0.183,
+        "methods": {
+          "broad": {
+            "ids": [
+              "b03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.333
+              }
+            ],
+            "calls": 1,
+            "candidates": 12,
+            "transmitted": 12,
+            "seconds": 0.333
+          },
+          "progressive": {
+            "ids": [
+              "b03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.249
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.264
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.31
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.23
+              }
+            ],
+            "calls": 4,
+            "candidates": 12,
+            "transmitted": 36,
+            "seconds": 1.053
+          },
+          "indexed": {
+            "ids": [
+              "b03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "B",
+              "A",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "B"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.248
+              },
+              {
+                "levels": [
+                  "B",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.26
+              },
+              {
+                "levels": [
+                  "B",
+                  "A",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.315
+              },
+              {
+                "levels": [
+                  "B",
+                  "A",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.228
+              }
+            ],
+            "calls": 4,
+            "candidates": 12,
+            "transmitted": 32,
+            "seconds": 1.051
+          }
+        }
+      },
+      {
+        "key": "q24",
+        "q": "Que puerto usaba el antiguo servidor de audio?",
+        "expected": [
+          "b04"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a18",
+            "a17",
+            "a37",
+            "a15",
+            "a13",
+            "a25",
+            "a19",
+            "a34"
+          ],
+          "B": [
+            "b04",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ],
+          "T": [
+            "t01",
+            "t03"
+          ]
+        },
+        "signal": {
+          "A": 0.4625301229953766,
+          "B": 0.7359931468963623,
+          "E": 0.19762109220027924,
+          "T": 0.1780211654305458
+        },
+        "catalog_ms": 0.183,
+        "methods": {
+          "broad": {
+            "ids": [
+              "b04"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 14,
+                "ids": [
+                  "b04"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.342
+              }
+            ],
+            "calls": 1,
+            "candidates": 14,
+            "transmitted": 14,
+            "seconds": 0.342
+          },
+          "progressive": {
+            "ids": [
+              "b04"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.231
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "b04"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.262
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "b04"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.282
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 14,
+                "ids": [
+                  "b04"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.237
+              }
+            ],
+            "calls": 4,
+            "candidates": 14,
+            "transmitted": 44,
+            "seconds": 1.012
+          },
+          "indexed": {
+            "ids": [
+              "b04"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "B",
+              "A",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "B"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "b04"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.224
+              },
+              {
+                "levels": [
+                  "B",
+                  "A"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "b04"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.275
+              },
+              {
+                "levels": [
+                  "B",
+                  "A",
+                  "E"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "b04"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.313
+              },
+              {
+                "levels": [
+                  "B",
+                  "A",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 14,
+                "ids": [
+                  "b04"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.22
+              }
+            ],
+            "calls": 4,
+            "candidates": 14,
+            "transmitted": 38,
+            "seconds": 1.032
+          }
+        }
+      },
+      {
+        "key": "q25",
+        "q": "Que base de datos principal utilizaba Faro antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a01",
+            "a03",
+            "a02",
+            "a35",
+            "a04",
+            "a06",
+            "a08"
+          ],
+          "B": [
+            "b01",
+            "b02"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ],
+          "T": [
+            "t01",
+            "t02"
+          ]
+        },
+        "signal": {
+          "A": 0.774372534751892,
+          "B": 0.12573429942131042,
+          "E": 0.0038644513115286827,
+          "T": 0.776909167766571
+        },
+        "catalog_ms": 0.189,
+        "methods": {
+          "broad": {
+            "ids": [
+              "t01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 13,
+                "ids": [
+                  "t01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.347
+              }
+            ],
+            "calls": 1,
+            "candidates": 13,
+            "transmitted": 13,
+            "seconds": 0.347
+          },
+          "progressive": {
+            "ids": [
+              "t01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.255
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [
+                  "a01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.256
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "a01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.333
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 13,
+                "ids": [
+                  "t01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.231
+              }
+            ],
+            "calls": 4,
+            "candidates": 13,
+            "transmitted": 40,
+            "seconds": 1.075
+          },
+          "indexed": {
+            "ids": [
+              "t01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "T",
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "T",
+                  "A"
+                ],
+                "candidate_count": 9,
+                "ids": [
+                  "t01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.296
+              }
+            ],
+            "calls": 1,
+            "candidates": 9,
+            "transmitted": 9,
+            "seconds": 0.296
+          }
+        }
+      },
+      {
+        "key": "q26",
+        "q": "Cual era el tema anterior de Coral?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a12",
+            "a13",
+            "a10",
+            "a14",
+            "a39",
+            "a11"
+          ],
+          "B": [
+            "b01",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ],
+          "T": [
+            "t02",
+            "t03"
+          ]
+        },
+        "signal": {
+          "A": 0.6849374341964721,
+          "B": 0.04331842064857483,
+          "E": 0.014511935412883759,
+          "T": 0.7362503957748413
+        },
+        "catalog_ms": 0.176,
+        "methods": {
+          "broad": {
+            "ids": [
+              "t02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "t02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.34
+              }
+            ],
+            "calls": 1,
+            "candidates": 12,
+            "transmitted": 12,
+            "seconds": 0.34
+          },
+          "progressive": {
+            "ids": [
+              "t02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.212
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.228
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.264
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "t02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.335
+              }
+            ],
+            "calls": 4,
+            "candidates": 12,
+            "transmitted": 36,
+            "seconds": 1.039
+          },
+          "indexed": {
+            "ids": [
+              "t02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "T",
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "T",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "t02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.284
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.284
+          }
+        }
+      },
+      {
+        "key": "q27",
+        "q": "Que dia estaba programada originalmente la reunion de Boreal?",
+        "expected": [
+          "t03"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a20",
+            "a21",
+            "a28",
+            "a37",
+            "a27",
+            "a14"
+          ],
+          "B": [
+            "b02",
+            "b04",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ],
+          "T": [
+            "t03",
+            "t02"
+          ]
+        },
+        "signal": {
+          "A": 0.7749102878570556,
+          "B": 0.006639876402914524,
+          "E": 0.18029791116714478,
+          "T": 0.8405470204353332
+        },
+        "catalog_ms": 0.188,
+        "methods": {
+          "broad": {
+            "ids": [
+              "t03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 13,
+                "ids": [
+                  "t03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.362
+              }
+            ],
+            "calls": 1,
+            "candidates": 13,
+            "transmitted": 13,
+            "seconds": 0.362
+          },
+          "progressive": {
+            "ids": [
+              "t03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a20"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.249
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [
+                  "a20"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.277
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "a20"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.307
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 13,
+                "ids": [
+                  "t03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.231
+              }
+            ],
+            "calls": 4,
+            "candidates": 13,
+            "transmitted": 39,
+            "seconds": 1.064
+          },
+          "indexed": {
+            "ids": [
+              "t03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "T",
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "T",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "t03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.273
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.273
+          }
+        }
+      },
+      {
+        "key": "q28",
+        "q": "Dame la URL del esquema de Lince que compartimos en noviembre",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": true,
+        "pools": {
+          "A": [
+            "a08",
+            "a07",
+            "a09",
+            "a38",
+            "a06",
+            "a20"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.44872464418411256,
+          "B": 0.23139426112174988,
+          "E": 0.8662362623214721
+        },
+        "catalog_ms": 0.178,
+        "methods": {
+          "broad": {
+            "ids": [
+              "e01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "e01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.302
+              }
+            ],
+            "calls": 1,
+            "candidates": 10,
+            "transmitted": 10,
+            "seconds": 0.302
+          },
+          "progressive": {
+            "ids": [
+              "e01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.242
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.24
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "e01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.268
+              }
+            ],
+            "calls": 3,
+            "candidates": 10,
+            "transmitted": 24,
+            "seconds": 0.75
+          },
+          "indexed": {
+            "ids": [
+              "e01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "E"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "e01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.251
+              }
+            ],
+            "calls": 1,
+            "candidates": 2,
+            "transmitted": 2,
+            "seconds": 0.251
+          }
+        }
+      },
+      {
+        "key": "q29",
+        "q": "Como se llamaba el archivo de configuracion de Nexo?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a25",
+            "a32",
+            "a33",
+            "a39",
+            "a03",
+            "a30",
+            "a26"
+          ],
+          "B": [
+            "b04",
+            "b03"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.6102090644836425,
+          "B": 0.19634583592414856,
+          "E": 0.5733524560928345
+        },
+        "catalog_ms": 0.174,
+        "methods": {
+          "broad": {
+            "ids": [
+              "e02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "e02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.295
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.295
+          },
+          "progressive": {
+            "ids": [
+              "e02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.233
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.242
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "e02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.301
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.776
+          },
+          "indexed": {
+            "ids": [
+              "e02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "E"
+                ],
+                "candidate_count": 9,
+                "ids": [
+                  "e02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.287
+              }
+            ],
+            "calls": 1,
+            "candidates": 9,
+            "transmitted": 9,
+            "seconds": 0.287
+          }
+        }
+      },
+      {
+        "key": "q30",
+        "q": "Recupera el ticket AX-9182",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a27",
+            "a18",
+            "a26",
+            "a40",
+            "a17",
+            "a21",
+            "a25"
+          ],
+          "B": [
+            "b02",
+            "b04"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.2316685038805008,
+          "B": 0.21016550064086914,
+          "E": 1.2300392866134644
+        },
+        "catalog_ms": 0.158,
+        "methods": {
+          "broad": {
+            "ids": [
+              "e03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "e03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.342
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.342
+          },
+          "progressive": {
+            "ids": [
+              "e03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.221
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.255
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [
+                  "e03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.304
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.78
+          },
+          "indexed": {
+            "ids": [
+              "e03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "E"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "e03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.235
+              }
+            ],
+            "calls": 1,
+            "candidates": 2,
+            "transmitted": 2,
+            "seconds": 0.235
+          }
+        }
+      },
+      {
+        "key": "q31",
+        "q": "Cual es la comida favorita del usuario?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a36",
+            "a32",
+            "a09",
+            "a12",
+            "a29",
+            "a01",
+            "a08"
+          ],
+          "B": [
+            "b04",
+            "b01"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.4088155794143677,
+          "B": 0.044924698770046234,
+          "E": 0.11855540424585342
+        },
+        "catalog_ms": 0.158,
+        "methods": {
+          "broad": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.28
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.28
+          },
+          "progressive": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.244
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.261
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.284
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.789
+          },
+          "indexed": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "E",
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.236
+              },
+              {
+                "levels": [
+                  "A",
+                  "E"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.232
+              },
+              {
+                "levels": [
+                  "A",
+                  "E",
+                  "B"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.325
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.793
+          }
+        }
+      },
+      {
+        "key": "q32",
+        "q": "Que GPU tiene el equipo de Boreal?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a28",
+            "a21",
+            "a37",
+            "a20",
+            "a16",
+            "a15",
+            "a35",
+            "a33"
+          ],
+          "B": [
+            "b04",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.48336093306541444,
+          "B": 0.027567699551582336,
+          "E": 0.11068776249885559
+        },
+        "catalog_ms": 0.194,
+        "methods": {
+          "broad": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 12,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.313
+              }
+            ],
+            "calls": 1,
+            "candidates": 12,
+            "transmitted": 12,
+            "seconds": 0.313
+          },
+          "progressive": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.261
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 10,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.261
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 12,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.275
+              }
+            ],
+            "calls": 3,
+            "candidates": 12,
+            "transmitted": 30,
+            "seconds": 0.797
+          },
+          "indexed": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "E",
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.243
+              },
+              {
+                "levels": [
+                  "A",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.261
+              },
+              {
+                "levels": [
+                  "A",
+                  "E",
+                  "B"
+                ],
+                "candidate_count": 12,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.312
+              }
+            ],
+            "calls": 3,
+            "candidates": 12,
+            "transmitted": 30,
+            "seconds": 0.816
+          }
+        }
+      },
+      {
+        "key": "q33",
+        "q": "Cual es el sueldo mensual de Marta?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a40",
+            "a20",
+            "a27",
+            "a39",
+            "a21",
+            "a36",
+            "a26"
+          ],
+          "B": [
+            "b01",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.4139613378047943,
+          "B": -0.0004612468183040619,
+          "E": 0.11301803588867188
+        },
+        "catalog_ms": 0.168,
+        "methods": {
+          "broad": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.335
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.335
+          },
+          "progressive": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.265
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.289
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.29
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.844
+          },
+          "indexed": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "E",
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.272
+              },
+              {
+                "levels": [
+                  "A",
+                  "E"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.27
+              },
+              {
+                "levels": [
+                  "A",
+                  "E",
+                  "B"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.306
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.848
+          }
+        }
+      },
+      {
+        "key": "q34",
+        "q": "Cual es la contrasena de la base de datos de Faro?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a01",
+            "a03",
+            "a06",
+            "a02",
+            "a35",
+            "a05",
+            "a08"
+          ],
+          "B": [
+            "b02",
+            "b01"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.6758716869354248,
+          "B": 0.05174385756254196,
+          "E": 0.032501474022865295
+        },
+        "catalog_ms": 0.177,
+        "methods": {
+          "broad": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.298
+              }
+            ],
+            "calls": 1,
+            "candidates": 11,
+            "transmitted": 11,
+            "seconds": 0.298
+          },
+          "progressive": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.231
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.242
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.281
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.754
+          },
+          "indexed": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.237
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.262
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.265
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.764
+          }
+        }
+      }
+    ]
+  },
+  "metrics": {
+    "independent": {
+      "broad": {
+        "answerable": 15,
+        "hit": 14,
+        "complete": 12,
+        "exact": 11,
+        "forbidden": 0,
+        "retired_current": 0,
+        "abstain": 3,
+        "unknown": 3,
+        "errors": 0,
+        "mean_calls": 1,
+        "mean_final_candidates": 11,
+        "mean_transmitted_candidates": 11,
+        "mean_locations": 3.22,
+        "median_seconds": 0.333
+      },
+      "progressive": {
+        "answerable": 15,
+        "hit": 15,
+        "complete": 13,
+        "exact": 12,
+        "forbidden": 0,
+        "retired_current": 0,
+        "abstain": 3,
+        "unknown": 3,
+        "errors": 0,
+        "mean_calls": 2.28,
+        "mean_final_candidates": 9.11,
+        "mean_transmitted_candidates": 19.56,
+        "mean_locations": 2.28,
+        "median_seconds": 0.651
+      },
+      "indexed": {
+        "answerable": 15,
+        "hit": 14,
+        "complete": 12,
+        "exact": 12,
+        "forbidden": 0,
+        "retired_current": 0,
+        "abstain": 3,
+        "unknown": 3,
+        "errors": 0,
+        "mean_calls": 1.56,
+        "mean_final_candidates": 7.11,
+        "mean_transmitted_candidates": 11.11,
+        "mean_locations": 1.72,
+        "median_seconds": 0.253
+      }
+    },
+    "previous": {
+      "broad": {
+        "answerable": 30,
+        "hit": 30,
+        "complete": 28,
+        "exact": 28,
+        "forbidden": 0,
+        "retired_current": 0,
+        "abstain": 4,
+        "unknown": 4,
+        "errors": 0,
+        "mean_calls": 1,
+        "mean_final_candidates": 11.09,
+        "mean_transmitted_candidates": 11.09,
+        "mean_locations": 3.18,
+        "median_seconds": 0.314
+      },
+      "progressive": {
+        "answerable": 30,
+        "hit": 30,
+        "complete": 28,
+        "exact": 28,
+        "forbidden": 0,
+        "retired_current": 0,
+        "abstain": 4,
+        "unknown": 4,
+        "errors": 0,
+        "mean_calls": 1.97,
+        "mean_final_candidates": 8.68,
+        "mean_transmitted_candidates": 16.76,
+        "mean_locations": 1.97,
+        "median_seconds": 0.28
+      },
+      "indexed": {
+        "answerable": 30,
+        "hit": 30,
+        "complete": 28,
+        "exact": 28,
+        "forbidden": 0,
+        "retired_current": 0,
+        "abstain": 4,
+        "unknown": 4,
+        "errors": 0,
+        "mean_calls": 1.47,
+        "mean_final_candidates": 7.44,
+        "mean_transmitted_candidates": 10.97,
+        "mean_locations": 1.59,
+        "median_seconds": 0.233
+      }
+    }
+  },
+  "limitations": [
+    "Synthetic corpora, hand-curated links, small samples, no persisted index or real storage routing measured.",
+    "Same global score computation and cached embeddings for every method; savings measure candidate exposure and LLM calls, not vector FLOPs.",
+    "Heuristic history/source routing; model sufficiency may be wrong."
+  ],
+  "total_seconds": 78.67
+}

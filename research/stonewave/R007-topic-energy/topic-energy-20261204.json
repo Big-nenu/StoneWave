@@ -1,0 +1,379 @@
+{
+  "patterns": {
+    "stable": {
+      "events": 810,
+      "hits": {
+        "recent": 646,
+        "frequency": 726,
+        "energy": 724,
+        "hybrid": 655
+      },
+      "runs": [
+        {
+          "events": 270,
+          "metrics": {
+            "recent": {
+              "hits": 220,
+              "occupancy": 1067
+            },
+            "frequency": {
+              "hits": 244,
+              "occupancy": 1067
+            },
+            "energy": {
+              "hits": 244,
+              "occupancy": 1067
+            },
+            "hybrid": {
+              "hits": 223,
+              "occupancy": 1067
+            }
+          }
+        },
+        {
+          "events": 270,
+          "metrics": {
+            "recent": {
+              "hits": 213,
+              "occupancy": 1064
+            },
+            "frequency": {
+              "hits": 243,
+              "occupancy": 1064
+            },
+            "energy": {
+              "hits": 241,
+              "occupancy": 1064
+            },
+            "hybrid": {
+              "hits": 217,
+              "occupancy": 1064
+            }
+          }
+        },
+        {
+          "events": 270,
+          "metrics": {
+            "recent": {
+              "hits": 213,
+              "occupancy": 1070
+            },
+            "frequency": {
+              "hits": 239,
+              "occupancy": 1070
+            },
+            "energy": {
+              "hits": 239,
+              "occupancy": 1070
+            },
+            "hybrid": {
+              "hits": 215,
+              "occupancy": 1070
+            }
+          }
+        }
+      ]
+    },
+    "rotating": {
+      "events": 810,
+      "hits": {
+        "recent": 637,
+        "frequency": 311,
+        "energy": 407,
+        "hybrid": 520
+      },
+      "runs": [
+        {
+          "events": 270,
+          "metrics": {
+            "recent": {
+              "hits": 206,
+              "occupancy": 1049
+            },
+            "frequency": {
+              "hits": 105,
+              "occupancy": 1049
+            },
+            "energy": {
+              "hits": 138,
+              "occupancy": 1049
+            },
+            "hybrid": {
+              "hits": 165,
+              "occupancy": 1049
+            }
+          }
+        },
+        {
+          "events": 270,
+          "metrics": {
+            "recent": {
+              "hits": 221,
+              "occupancy": 1059
+            },
+            "frequency": {
+              "hits": 106,
+              "occupancy": 1059
+            },
+            "energy": {
+              "hits": 135,
+              "occupancy": 1059
+            },
+            "hybrid": {
+              "hits": 178,
+              "occupancy": 1059
+            }
+          }
+        },
+        {
+          "events": 270,
+          "metrics": {
+            "recent": {
+              "hits": 210,
+              "occupancy": 1069
+            },
+            "frequency": {
+              "hits": 100,
+              "occupancy": 1069
+            },
+            "energy": {
+              "hits": 134,
+              "occupancy": 1069
+            },
+            "hybrid": {
+              "hits": 177,
+              "occupancy": 1069
+            }
+          }
+        }
+      ]
+    },
+    "mixed": {
+      "events": 810,
+      "hits": {
+        "recent": 403,
+        "frequency": 474,
+        "energy": 479,
+        "hybrid": 473
+      },
+      "runs": [
+        {
+          "events": 270,
+          "metrics": {
+            "recent": {
+              "hits": 123,
+              "occupancy": 1070
+            },
+            "frequency": {
+              "hits": 152,
+              "occupancy": 1070
+            },
+            "energy": {
+              "hits": 156,
+              "occupancy": 1070
+            },
+            "hybrid": {
+              "hits": 154,
+              "occupancy": 1070
+            }
+          }
+        },
+        {
+          "events": 270,
+          "metrics": {
+            "recent": {
+              "hits": 136,
+              "occupancy": 1068
+            },
+            "frequency": {
+              "hits": 158,
+              "occupancy": 1068
+            },
+            "energy": {
+              "hits": 162,
+              "occupancy": 1068
+            },
+            "hybrid": {
+              "hits": 156,
+              "occupancy": 1068
+            }
+          }
+        },
+        {
+          "events": 270,
+          "metrics": {
+            "recent": {
+              "hits": 144,
+              "occupancy": 1070
+            },
+            "frequency": {
+              "hits": 164,
+              "occupancy": 1070
+            },
+            "energy": {
+              "hits": 161,
+              "occupancy": 1070
+            },
+            "hybrid": {
+              "hits": 163,
+              "occupancy": 1070
+            }
+          }
+        }
+      ]
+    },
+    "bursts": {
+      "events": 810,
+      "hits": {
+        "recent": 397,
+        "frequency": 263,
+        "energy": 262,
+        "hybrid": 399
+      },
+      "runs": [
+        {
+          "events": 270,
+          "metrics": {
+            "recent": {
+              "hits": 121,
+              "occupancy": 1066
+            },
+            "frequency": {
+              "hits": 79,
+              "occupancy": 1066
+            },
+            "energy": {
+              "hits": 87,
+              "occupancy": 1066
+            },
+            "hybrid": {
+              "hits": 127,
+              "occupancy": 1066
+            }
+          }
+        },
+        {
+          "events": 270,
+          "metrics": {
+            "recent": {
+              "hits": 139,
+              "occupancy": 1061
+            },
+            "frequency": {
+              "hits": 90,
+              "occupancy": 1061
+            },
+            "energy": {
+              "hits": 88,
+              "occupancy": 1061
+            },
+            "hybrid": {
+              "hits": 138,
+              "occupancy": 1061
+            }
+          }
+        },
+        {
+          "events": 270,
+          "metrics": {
+            "recent": {
+              "hits": 137,
+              "occupancy": 1069
+            },
+            "frequency": {
+              "hits": 94,
+              "occupancy": 1069
+            },
+            "energy": {
+              "hits": 87,
+              "occupancy": 1069
+            },
+            "hybrid": {
+              "hits": 134,
+              "occupancy": 1069
+            }
+          }
+        }
+      ]
+    }
+  },
+  "lifecycle": {
+    "snapshots": [
+      {
+        "day": 15,
+        "sw_energy": 0.9516951530106196,
+        "desk": [
+          "SW",
+          "Other",
+          "SA",
+          "SB"
+        ],
+        "focus": null
+      },
+      {
+        "day": 30,
+        "sw_energy": 0.45286183213195336,
+        "desk": [
+          "Other",
+          "SA",
+          "SB",
+          "SG"
+        ],
+        "focus": null
+      },
+      {
+        "day": 60,
+        "sw_energy": 0.10254191950095475,
+        "desk": [
+          "Other",
+          "SA",
+          "SB",
+          "SG"
+        ],
+        "focus": null
+      },
+      {
+        "day": 90,
+        "sw_energy": 0.023218660767764816,
+        "desk": [
+          "Other",
+          "SA",
+          "SB",
+          "SG"
+        ],
+        "focus": null
+      },
+      {
+        "day": 104,
+        "sw_energy": 0.011609330383882408,
+        "desk": [
+          "Other",
+          "SA",
+          "SB",
+          "SG"
+        ],
+        "focus": null
+      }
+    ],
+    "reactivation": {
+      "day": 105,
+      "focus": "SW",
+      "energy": 0.11104854345603982,
+      "desk": [
+        "Other",
+        "SA",
+        "SB",
+        "SG"
+      ],
+      "unchanged_refs": [
+        "ref:1",
+        "ref:2",
+        "ref:3"
+      ]
+    },
+    "note": "Conceptual: references are fixture data; no DB read or write tested."
+  },
+  "capacity": 4,
+  "half_life_days": 14.0,
+  "floor": 0.15
+}

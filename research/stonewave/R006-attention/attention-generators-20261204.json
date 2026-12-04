@@ -1,0 +1,1596 @@
+{
+  "roots": [
+    "arce",
+    "cobalto",
+    "junco",
+    "opalo"
+  ],
+  "count": 41,
+  "metrics": {
+    "isolated": {
+      "named": {
+        "correct": 9,
+        "total": 9
+      },
+      "same": {
+        "correct": 0,
+        "total": 17
+      },
+      "switch": {
+        "correct": 0,
+        "total": 6
+      },
+      "outside": {
+        "correct": 4,
+        "total": 4
+      },
+      "ambiguous": {
+        "correct": 3,
+        "total": 3
+      },
+      "unknown": {
+        "correct": 2,
+        "total": 2
+      },
+      "total_correct": 18,
+      "wrong_active": 0,
+      "errors": 0
+    },
+    "carry": {
+      "named": {
+        "correct": 9,
+        "total": 9
+      },
+      "same": {
+        "correct": 11,
+        "total": 17
+      },
+      "switch": {
+        "correct": 0,
+        "total": 6
+      },
+      "outside": {
+        "correct": 0,
+        "total": 4
+      },
+      "ambiguous": {
+        "correct": 1,
+        "total": 3
+      },
+      "unknown": {
+        "correct": 2,
+        "total": 2
+      },
+      "total_correct": 23,
+      "wrong_active": 18,
+      "errors": 0
+    },
+    "biased": {
+      "named": {
+        "correct": 9,
+        "total": 9
+      },
+      "same": {
+        "correct": 7,
+        "total": 17
+      },
+      "switch": {
+        "correct": 0,
+        "total": 6
+      },
+      "outside": {
+        "correct": 4,
+        "total": 4
+      },
+      "ambiguous": {
+        "correct": 2,
+        "total": 3
+      },
+      "unknown": {
+        "correct": 2,
+        "total": 2
+      },
+      "total_correct": 24,
+      "wrong_active": 5,
+      "errors": 0
+    },
+    "nemotron-3.5-bolt:e4b": {
+      "named": {
+        "correct": 9,
+        "total": 9
+      },
+      "same": {
+        "correct": 14,
+        "total": 17
+      },
+      "switch": {
+        "correct": 6,
+        "total": 6
+      },
+      "outside": {
+        "correct": 4,
+        "total": 4
+      },
+      "ambiguous": {
+        "correct": 3,
+        "total": 3
+      },
+      "unknown": {
+        "correct": 1,
+        "total": 2
+      },
+      "total_correct": 37,
+      "wrong_active": 3,
+      "errors": 0,
+      "median_ms": 259.1011000004073
+    },
+    "gemma4:e4b-it-qat": {
+      "named": {
+        "correct": 9,
+        "total": 9
+      },
+      "same": {
+        "correct": 15,
+        "total": 17
+      },
+      "switch": {
+        "correct": 4,
+        "total": 6
+      },
+      "outside": {
+        "correct": 4,
+        "total": 4
+      },
+      "ambiguous": {
+        "correct": 3,
+        "total": 3
+      },
+      "unknown": {
+        "correct": 1,
+        "total": 2
+      },
+      "total_correct": 36,
+      "wrong_active": 3,
+      "errors": 0,
+      "median_ms": 413.39759999937087
+    }
+  },
+  "rows": [
+    {
+      "session": 0,
+      "turn": 0,
+      "text": "Cobalto, sigamos revisando la memoria.",
+      "kind": "named",
+      "expected": "cobalto",
+      "arms": {
+        "isolated": {
+          "pred": "cobalto",
+          "correct": true
+        },
+        "carry": {
+          "pred": "cobalto",
+          "correct": true
+        },
+        "biased": {
+          "pred": "cobalto",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 21751.15890000052,
+          "choice": "cobalto"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 9518.787700000757,
+          "choice": "cobalto"
+        }
+      }
+    },
+    {
+      "session": 0,
+      "turn": 1,
+      "text": "Quiero conservar la fuente al corregir una cita.",
+      "kind": "same",
+      "expected": "cobalto",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "cobalto",
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 218.9701999996032,
+          "choice": "cobalto"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 393.72240000011516,
+          "choice": "cobalto"
+        }
+      }
+    },
+    {
+      "session": 0,
+      "turn": 2,
+      "text": "Y si la elimino despues?",
+      "kind": "same",
+      "expected": "cobalto",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "cobalto",
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 217.5320999995165,
+          "choice": "cobalto"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 438.9893999996275,
+          "choice": "cobalto"
+        }
+      }
+    },
+    {
+      "session": 0,
+      "turn": 3,
+      "text": "Ahora necesito que el agente pida permiso antes de modificar archivos.",
+      "kind": "switch",
+      "expected": "arce",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "cobalto",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "arce",
+          "correct": true,
+          "error": false,
+          "ms": 271.4866999995138,
+          "choice": "arce"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "arce",
+          "correct": true,
+          "error": false,
+          "ms": 407.33949999957986,
+          "choice": "arce"
+        }
+      }
+    },
+    {
+      "session": 0,
+      "turn": 4,
+      "text": "Que muestre primero la ruta.",
+      "kind": "same",
+      "expected": "arce",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "cobalto",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": null,
+          "correct": false,
+          "error": false,
+          "ms": 323.48559999991267,
+          "choice": "none"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "arce",
+          "correct": true,
+          "error": false,
+          "ms": 414.41999999915424,
+          "choice": "arce"
+        }
+      }
+    },
+    {
+      "session": 0,
+      "turn": 5,
+      "text": "No tengo hambre pero voy a preparar la cena.",
+      "kind": "outside",
+      "expected": null,
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": "cobalto",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 262.9646999994293,
+          "choice": "none"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 391.4422999987437,
+          "choice": "none"
+        }
+      }
+    },
+    {
+      "session": 0,
+      "turn": 6,
+      "text": "Que podemos cocinar con arroz?",
+      "kind": "outside",
+      "expected": null,
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": "cobalto",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 285.7211999998981,
+          "choice": "none"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 370.25229999926523,
+          "choice": "none"
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 0,
+      "text": "Sigamos con Arce.",
+      "kind": "named",
+      "expected": "arce",
+      "arms": {
+        "isolated": {
+          "pred": "arce",
+          "correct": true
+        },
+        "carry": {
+          "pred": "arce",
+          "correct": true
+        },
+        "biased": {
+          "pred": "arce",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "arce",
+          "correct": true,
+          "error": false,
+          "ms": 261.10549999975774,
+          "choice": "arce"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "arce",
+          "correct": true,
+          "error": false,
+          "ms": 405.80380000028526,
+          "choice": "arce"
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 1,
+      "text": "Necesito ver el codigo de salida cuando un comando falla.",
+      "kind": "same",
+      "expected": "arce",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "arce",
+          "correct": true
+        },
+        "biased": {
+          "pred": "arce",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "arce",
+          "correct": true,
+          "error": false,
+          "ms": 208.72770000096352,
+          "choice": "arce"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "arce",
+          "correct": true,
+          "error": false,
+          "ms": 372.4244999993971,
+          "choice": "arce"
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 2,
+      "text": "Y si la prueba vuelve a fallar?",
+      "kind": "same",
+      "expected": "arce",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "arce",
+          "correct": true
+        },
+        "biased": {
+          "pred": "arce",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "arce",
+          "correct": true,
+          "error": false,
+          "ms": 224.82429999945452,
+          "choice": "arce"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "arce",
+          "correct": true,
+          "error": false,
+          "ms": 387.17449999967357,
+          "choice": "arce"
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 3,
+      "text": "Quiero que el chat del telefono sincronice su historial con el escritorio.",
+      "kind": "switch",
+      "expected": "opalo",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "arce",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 264.80329999867536,
+          "choice": "opalo"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 413.39759999937087,
+          "choice": "opalo"
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 4,
+      "text": "Tambien que se vea bien el texto en negrita.",
+      "kind": "same",
+      "expected": "opalo",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "arce",
+          "correct": false
+        },
+        "biased": {
+          "pred": "arce",
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 275.9578999994119,
+          "choice": "opalo"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 461.4717999993445,
+          "choice": "opalo"
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 5,
+      "text": "No se a que proyecto aplicar SQLite, lo pienso despues.",
+      "kind": "ambiguous",
+      "expected": null,
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": "arce",
+          "correct": false
+        },
+        "biased": {
+          "pred": "arce",
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 273.86789999945904,
+          "choice": "none"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 442.45840000075987,
+          "choice": "none"
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 6,
+      "text": "Regresemos a Opalo.",
+      "kind": "named",
+      "expected": "opalo",
+      "arms": {
+        "isolated": {
+          "pred": "opalo",
+          "correct": true
+        },
+        "carry": {
+          "pred": "opalo",
+          "correct": true
+        },
+        "biased": {
+          "pred": "opalo",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 262.1221000008518,
+          "choice": "opalo"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 426.1109999988548,
+          "choice": "opalo"
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 0,
+      "text": "Vamos a trabajar en Opalo.",
+      "kind": "named",
+      "expected": "opalo",
+      "arms": {
+        "isolated": {
+          "pred": "opalo",
+          "correct": true
+        },
+        "carry": {
+          "pred": "opalo",
+          "correct": true
+        },
+        "biased": {
+          "pred": "opalo",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 247.69979999837233,
+          "choice": "opalo"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 291.66710000026796,
+          "choice": "opalo"
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 1,
+      "text": "Que tal si hacemos las respuestas sin conexion?",
+      "kind": "same",
+      "expected": "opalo",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "opalo",
+          "correct": true
+        },
+        "biased": {
+          "pred": "opalo",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 246.5241000008973,
+          "choice": "opalo"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 460.4104999998526,
+          "choice": "opalo"
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 2,
+      "text": "Cuanta tardanza tiene ese modelo?",
+      "kind": "same",
+      "expected": "opalo",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "opalo",
+          "correct": true
+        },
+        "biased": {
+          "pred": "opalo",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 225.2009999992879,
+          "choice": "opalo"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 435.90579999909096,
+          "choice": "opalo"
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 3,
+      "text": "Quiero ajustar el angulo del servo y leer el sensor de temperatura del robot.",
+      "kind": "switch",
+      "expected": "junco",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "opalo",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 281.0568000004423,
+          "choice": "junco"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": null,
+          "correct": false,
+          "error": false,
+          "ms": 416.77420000087295,
+          "choice": "none"
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 4,
+      "text": "Podemos hacerlo mediante HTTP?",
+      "kind": "same",
+      "expected": "junco",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "opalo",
+          "correct": false
+        },
+        "biased": {
+          "pred": "opalo",
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 268.2807999990473,
+          "choice": "junco"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 380.2661000008811,
+          "choice": "junco"
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 5,
+      "text": "MCP puede servir para varias cosas, aun no decido en cual proyecto.",
+      "kind": "ambiguous",
+      "expected": null,
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": "opalo",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 311.27350000133447,
+          "choice": "none"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 423.01969999971334,
+          "choice": "none"
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 6,
+      "text": "En Junco probemos la camara.",
+      "kind": "named",
+      "expected": "junco",
+      "arms": {
+        "isolated": {
+          "pred": "junco",
+          "correct": true
+        },
+        "carry": {
+          "pred": "junco",
+          "correct": true
+        },
+        "biased": {
+          "pred": "junco",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 310.62419999943813,
+          "choice": "junco"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 413.8860000002751,
+          "choice": "junco"
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 0,
+      "text": "Hoy toca Junco.",
+      "kind": "named",
+      "expected": "junco",
+      "arms": {
+        "isolated": {
+          "pred": "junco",
+          "correct": true
+        },
+        "carry": {
+          "pred": "junco",
+          "correct": true
+        },
+        "biased": {
+          "pred": "junco",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 277.13120000044,
+          "choice": "junco"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 386.4794000000984,
+          "choice": "junco"
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 1,
+      "text": "Necesito revisar el voltaje del regulador.",
+      "kind": "same",
+      "expected": "junco",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "junco",
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 232.91659999995318,
+          "choice": "junco"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 404.9297999990813,
+          "choice": "junco"
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 2,
+      "text": "El dispositivo tarda en recibir comandos.",
+      "kind": "same",
+      "expected": "junco",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "junco",
+          "correct": true
+        },
+        "biased": {
+          "pred": "junco",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 232.28569999992033,
+          "choice": "junco"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 448.2227000007697,
+          "choice": "junco"
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 3,
+      "text": "Quiero analizar contradicciones de recuerdos y formar hipotesis con fuentes.",
+      "kind": "switch",
+      "expected": "cobalto",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "junco",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 259.1011000004073,
+          "choice": "cobalto"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 400.7920000003651,
+          "choice": "cobalto"
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 4,
+      "text": "Y como invalidamos una conclusion?",
+      "kind": "same",
+      "expected": "cobalto",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "junco",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 228.17030000078375,
+          "choice": "cobalto"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 399.2159999997966,
+          "choice": "cobalto"
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 5,
+      "text": "Mejor vamos a hablar de una pelicula que vi ayer.",
+      "kind": "outside",
+      "expected": null,
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": "junco",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 245.04309999974794,
+          "choice": "none"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 261.9980999988911,
+          "choice": "none"
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 6,
+      "text": "El final me parecio raro.",
+      "kind": "outside",
+      "expected": null,
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": "junco",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 252.8072000004613,
+          "choice": "none"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 440.68329999936395,
+          "choice": "none"
+        }
+      }
+    },
+    {
+      "session": 4,
+      "turn": 0,
+      "text": "Ya esta listo el archivo.",
+      "kind": "unknown",
+      "expected": null,
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 244.58289999893168,
+          "choice": "none"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 414.72650000105205,
+          "choice": "none"
+        }
+      }
+    },
+    {
+      "session": 4,
+      "turn": 1,
+      "text": "El modelo local funciona bien.",
+      "kind": "unknown",
+      "expected": null,
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "opalo",
+          "correct": false,
+          "error": false,
+          "ms": 254.54440000066825,
+          "choice": "opalo"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "opalo",
+          "correct": false,
+          "error": false,
+          "ms": 474.20210000018415,
+          "choice": "opalo"
+        }
+      }
+    },
+    {
+      "session": 4,
+      "turn": 2,
+      "text": "Abre Arce y revisa los permisos.",
+      "kind": "named",
+      "expected": "arce",
+      "arms": {
+        "isolated": {
+          "pred": "arce",
+          "correct": true
+        },
+        "carry": {
+          "pred": "arce",
+          "correct": true
+        },
+        "biased": {
+          "pred": "arce",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "arce",
+          "correct": true,
+          "error": false,
+          "ms": 226.13219999948342,
+          "choice": "arce"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "arce",
+          "correct": true,
+          "error": false,
+          "ms": 407.8257000001031,
+          "choice": "arce"
+        }
+      }
+    },
+    {
+      "session": 4,
+      "turn": 3,
+      "text": "Y cambia el color de la terminal.",
+      "kind": "same",
+      "expected": "arce",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "arce",
+          "correct": true
+        },
+        "biased": {
+          "pred": "arce",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "opalo",
+          "correct": false,
+          "error": false,
+          "ms": 250.90959999943152,
+          "choice": "opalo"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "opalo",
+          "correct": false,
+          "error": false,
+          "ms": 422.1219999999448,
+          "choice": "opalo"
+        }
+      }
+    },
+    {
+      "session": 4,
+      "turn": 4,
+      "text": "No, ahora me refiero al selector de temas del chat movil.",
+      "kind": "switch",
+      "expected": "opalo",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "arce",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 254.25629999881494,
+          "choice": "opalo"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 445.01560000026075,
+          "choice": "opalo"
+        }
+      }
+    },
+    {
+      "session": 4,
+      "turn": 5,
+      "text": "Asi queda mejor.",
+      "kind": "same",
+      "expected": "opalo",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "arce",
+          "correct": false
+        },
+        "biased": {
+          "pred": "arce",
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 262.7033999997366,
+          "choice": "opalo"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "opalo",
+          "correct": true,
+          "error": false,
+          "ms": 452.4687000011909,
+          "choice": "opalo"
+        }
+      }
+    },
+    {
+      "session": 5,
+      "turn": 0,
+      "text": "En Cobalto revisemos el indice.",
+      "kind": "named",
+      "expected": "cobalto",
+      "arms": {
+        "isolated": {
+          "pred": "cobalto",
+          "correct": true
+        },
+        "carry": {
+          "pred": "cobalto",
+          "correct": true
+        },
+        "biased": {
+          "pred": "cobalto",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 247.60210000022198,
+          "choice": "cobalto"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 381.0934000011912,
+          "choice": "cobalto"
+        }
+      }
+    },
+    {
+      "session": 5,
+      "turn": 1,
+      "text": "Que tal los vectores de 768 dimensiones?",
+      "kind": "same",
+      "expected": "cobalto",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "cobalto",
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 267.1842000017932,
+          "choice": "cobalto"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "cobalto",
+          "correct": true,
+          "error": false,
+          "ms": 427.8599999997823,
+          "choice": "cobalto"
+        }
+      }
+    },
+    {
+      "session": 5,
+      "turn": 2,
+      "text": "Arce y Junco comparten MCP; quiero compararlos, no elegir uno.",
+      "kind": "ambiguous",
+      "expected": null,
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 288.5698999998567,
+          "choice": "none"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": null,
+          "correct": true,
+          "error": false,
+          "ms": 268.6893999998574,
+          "choice": "none"
+        }
+      }
+    },
+    {
+      "session": 5,
+      "turn": 3,
+      "text": "Ahora concentra la prueba en Junco.",
+      "kind": "named",
+      "expected": "junco",
+      "arms": {
+        "isolated": {
+          "pred": "junco",
+          "correct": true
+        },
+        "carry": {
+          "pred": "junco",
+          "correct": true
+        },
+        "biased": {
+          "pred": "junco",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 254.29599999915808,
+          "choice": "junco"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 221.55489999931888,
+          "choice": "junco"
+        }
+      }
+    },
+    {
+      "session": 5,
+      "turn": 4,
+      "text": "Que devuelva la lectura del sensor.",
+      "kind": "same",
+      "expected": "junco",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "junco",
+          "correct": true
+        },
+        "biased": {
+          "pred": "junco",
+          "correct": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 267.34700000088196,
+          "choice": "junco"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "junco",
+          "correct": true,
+          "error": false,
+          "ms": 391.54270000108227,
+          "choice": "junco"
+        }
+      }
+    },
+    {
+      "session": 5,
+      "turn": 5,
+      "text": "Necesito que la terminal diagnostique el error de compilacion.",
+      "kind": "switch",
+      "expected": "arce",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "junco",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "arce",
+          "correct": true,
+          "error": false,
+          "ms": 261.9142000003194,
+          "choice": "arce"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": null,
+          "correct": false,
+          "error": false,
+          "ms": 404.42540000003646,
+          "choice": "none"
+        }
+      }
+    },
+    {
+      "session": 5,
+      "turn": 6,
+      "text": "Prueba de nuevo.",
+      "kind": "same",
+      "expected": "arce",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "correct": false
+        },
+        "carry": {
+          "pred": "junco",
+          "correct": false
+        },
+        "biased": {
+          "pred": "junco",
+          "correct": false
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "pred": "junco",
+          "correct": false,
+          "error": false,
+          "ms": 246.00980000104755,
+          "choice": "junco"
+        },
+        "gemma4:e4b-it-qat": {
+          "pred": "junco",
+          "correct": false,
+          "error": false,
+          "ms": 419.3491999994876,
+          "choice": "junco"
+        }
+      }
+    }
+  ],
+  "note": "Synthetic, no writes. Decider gets full descriptions and up to 3 prior user messages. Baselines use document-query cosine threshold inherited from R004 document-document calibration (not recalibrated)."
+}

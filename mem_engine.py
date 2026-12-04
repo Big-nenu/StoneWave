@@ -1,3 +1,4 @@
+from embedding_codec import decode as decode_embedding, encode as encode_embedding
 import os
 import re
 import sys
@@ -99,8 +100,9 @@ CLASSIFICATION_TOPICS = [
 ]
 
 class StoneWaveEngine:
-    def __init__(self, db_path=None, embedder=None, generator=None, decider=None):
+    def __init__(self, db_path=None, embedder=None, generator=None, decider=None, binary_embeddings=False):
         """embedder / generator / decider: las piezas que hablan con los modelos (ver llm.py). Por defecto, las de Ollama."""
+        self.binary_embeddings = binary_embeddings
         self.embedder = embedder or Embedder()
         self.generator = generator or Generator()
         self.decider = decider or Decider()
@@ -173,7 +175,7 @@ class StoneWaveEngine:
     def _ensure_embedding_scheme(self):
         """Si los vectores guardados se hicieron con otro modelo o prefijos, los recalcula (con respaldo)."""
         scheme = self.embedder.scheme
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             row = conn.execute("SELECT value FROM meta WHERE key='embed_scheme'").fetchone()
             if row and row[0] == scheme:
                 return
@@ -196,8 +198,8 @@ class StoneWaveEngine:
                 if any(v is None for v in vecs):
                     print("StoneWave: no se pudieron recalcular los embeddings (¿Ollama apagado?). Se reintentará.", file=sys.stderr)
                     return
-                updates += [(table, fid, json.dumps(v)) for (fid, _), v in zip(chunk, vecs)]
-        with sqlite3.connect(self.db_path) as conn:
+                updates += [(table, fid, encode_embedding(v, self.binary_embeddings)) for (fid, _), v in zip(chunk, vecs)]
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             for table, fid, blob in updates:
                 conn.execute(f"UPDATE {table} SET embedding=? WHERE id=?", (blob, fid))
             conn.execute("INSERT OR REPLACE INTO meta (key, value) VALUES ('embed_scheme', ?)", (scheme,))
@@ -208,7 +210,7 @@ class StoneWaveEngine:
         folder.mkdir(parents=True, exist_ok=True)
 
     def _init_db(self):
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             cursor = conn.cursor()
             cursor.execute("CREATE TABLE IF NOT EXISTS facts (id INTEGER PRIMARY KEY AUTOINCREMENT, namespace TEXT DEFAULT 'default', content TEXT, energy REAL, embedding TEXT, last_used REAL, pinned INTEGER DEFAULT 0)")
             cursor.execute("CREATE TABLE IF NOT EXISTS archived_facts (id INTEGER PRIMARY KEY AUTOINCREMENT, namespace TEXT DEFAULT 'default', content TEXT, energy REAL, embedding TEXT, reason TEXT)")
@@ -260,7 +262,7 @@ class StoneWaveEngine:
             conn.commit()
 
     def clear_db(self, namespace=None):
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             cursor = conn.cursor()
             if namespace:
                 cursor.execute("DELETE FROM links WHERE fact_a IN (SELECT id FROM facts WHERE namespace=?) OR fact_b IN (SELECT id FROM facts WHERE namespace=?)", (namespace, namespace))
@@ -287,7 +289,7 @@ class StoneWaveEngine:
     def print_table(self, table="facts"):
         if table not in ("facts", "archived_facts"):
             raise ValueError("table debe ser 'facts' o 'archived_facts'")
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             rows = conn.execute(f"SELECT id, energy, content FROM {table}").fetchall()
         print(f"--- {table} ({len(rows)}) ---")
         for r in rows:
@@ -347,7 +349,7 @@ class StoneWaveEngine:
         ids, vecs, dim = [], [], None
         for fid, blob in rows:
             try:
-                v = json.loads(blob)
+                v = decode_embedding(blob)
             except Exception:
                 continue
             if not v:
@@ -494,7 +496,7 @@ class StoneWaveEngine:
             return "❌ ERROR: No se obtuvo embedding."
         ids, sims = self._sims(vec, namespace)
         dup = self._top(ids, sims, 1, DUPLICATE_SIM)
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             cursor = conn.cursor()
             if dup:
                 fid, sim = dup[0]
@@ -510,7 +512,7 @@ class StoneWaveEngine:
                 return f"🌊 REFUERZO: ya existía un recuerdo casi igual (ID {fid}, Sim: {sim:.2f}). Subió su energía."
             cursor.execute(
                 "INSERT INTO facts (namespace, content, energy, embedding, last_used, pinned, created_at, source) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-                (namespace, content, energy, json.dumps(vec), time.time(), 1 if pinned else 0,
+                (namespace, content, energy, encode_embedding(vec, self.binary_embeddings), time.time(), 1 if pinned else 0,
                  created_at if created_at is not None else time.time(), source))
             fact_id = cursor.lastrowid
             conn.commit()
@@ -628,7 +630,7 @@ class StoneWaveEngine:
 
     def _touch(self, results):
         now = time.time()
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             for _s, fid, fenergy, _c in results:
                 conn.execute("UPDATE facts SET energy=?, last_used=? WHERE id=?", (min(1.0, float(fenergy or 0) + 0.1), now, fid))
             conn.commit()
@@ -659,7 +661,7 @@ class StoneWaveEngine:
         arch = self._rank(arch_waves, namespace, "archived_facts", use_links=False)
         if arch and (arch[0][0] > best_active or past):
             sim, aid, aenergy, content = arch[0]
-            with sqlite3.connect(self.db_path) as conn:
+            with closing(sqlite3.connect(self.db_path)) as conn, conn:
                 conn.execute("BEGIN IMMEDIATE")
                 cur = conn.cursor()
                 row = cur.execute("SELECT content, energy, embedding, original_fact_id, created_at, source FROM archived_facts "
@@ -686,7 +688,7 @@ class StoneWaveEngine:
         """Baja la energia segun los dias sin uso. Lo que cae bajo 'floor' pasa al sotano. Los fijos no."""
         now = time.time()
         archived = 0
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             cursor = conn.cursor()
             cursor.execute("SELECT id, content, energy, embedding, last_used FROM facts WHERE namespace=? AND COALESCE(pinned,0)=0", (namespace,))
             for fid, content, energy, emb, last_used in cursor.fetchall():
@@ -756,7 +758,7 @@ class StoneWaveEngine:
         return [(i, found[i]) for i in ids if i in found]
 
     def _delete_fact(self, fid, content, namespace):
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             row = conn.execute("SELECT energy, embedding FROM facts WHERE id=?", (fid,)).fetchone()
             if row:  # lo olvidado no se pierde del todo: pasa a la papelera (solo informa, no resucita)
                 self._to_trash(conn, namespace, content, row[0], row[1], "olvidado")
@@ -801,7 +803,7 @@ class StoneWaveEngine:
             archived = [] if candidates else [r for r in conn.execute("SELECT id, content FROM archived_facts WHERE namespace=?", (namespace,))
                                               if self._norm_text(r[1]) == wanted]
         if not candidates and archived:  # solo existe en el sotano: tambien se puede olvidar
-            with sqlite3.connect(self.db_path) as conn:
+            with closing(sqlite3.connect(self.db_path)) as conn, conn:
                 a0 = conn.execute("SELECT energy, embedding FROM archived_facts WHERE id=?", (archived[0][0],)).fetchone()
                 if a0:
                     self._to_trash(conn, namespace, archived[0][1], a0[0], a0[1], "olvidado")
@@ -844,7 +846,7 @@ class StoneWaveEngine:
             return {"status": "error", "message": "No se obtuvo embedding; el recuerdo no se modifico."}
         ids, sims = self._sims(vec, namespace)
         twins = [i for i, _s in self._top(ids, sims, 3, DUPLICATE_SIM) if i != fid]
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             conn.execute("BEGIN IMMEDIATE")
             old = conn.execute("SELECT energy, embedding, content FROM facts WHERE id=? AND namespace=?", (fid, namespace)).fetchone()
             if old is None or old[2] != row[0]:
@@ -853,7 +855,7 @@ class StoneWaveEngine:
                 self._invalidate_conclusions(conn, fid, namespace)
             if self._norm_text(old[2]) != self._norm_text(new_content):  # conserva la version anterior
                 self._to_trash(conn, namespace, old[2], old[0], old[1], "reemplazado", fid)
-            conn.execute("UPDATE facts SET content=?, embedding=?, last_used=?, reasoned=0 WHERE id=?", (new_content, json.dumps(vec), time.time(), fid))
+            conn.execute("UPDATE facts SET content=?, embedding=?, last_used=?, reasoned=0 WHERE id=?", (new_content, encode_embedding(vec, self.binary_embeddings), time.time(), fid))
             conn.execute("DELETE FROM fact_topics WHERE fact_id=?", (fid,))  # el sueño lo vuelve a clasificar
             conn.execute("DELETE FROM links WHERE fact_a=? OR fact_b=?", (fid, fid))  # y a enlazar
         return {"status": "updated", "id": fid, "old": row[0], "new": new_content, "similar_to": twins[0] if twins else None}
@@ -909,7 +911,7 @@ class StoneWaveEngine:
 
     def purge_trash(self, namespace="default", trash_id=None):
         """Borra DE VERDAD de la papelera: uno por ID, o todo el namespace si trash_id es None. Devuelve cuantos borro."""
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             if trash_id is None:
                 cur = conn.execute("DELETE FROM trash WHERE namespace=?", (namespace,))
             else:
@@ -926,7 +928,7 @@ class StoneWaveEngine:
             tid = int(trash_id)
         except (TypeError, ValueError):
             return {"status": "error", "message": "trash_id debe ser un numero."}
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             row = conn.execute("SELECT content, energy, embedding, replaced_by FROM trash WHERE id=? AND namespace=?", (tid, namespace)).fetchone()
             if row is None:
                 return {"status": "not_found", "message": f"No hay un recuerdo con ID {tid} en la papelera de '{namespace}'."}
@@ -1083,7 +1085,7 @@ class StoneWaveEngine:
         return {"status": "ok", "path": path, "total": total, "new": new, "existing": existing}
 
     def get_all_facts(self, namespace="default"):
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             cursor = conn.cursor()
             cursor.execute("SELECT content FROM facts WHERE namespace=? ORDER BY COALESCE(pinned,0) DESC, energy DESC", (namespace,))
             return [r[0] for r in cursor.fetchall()]
@@ -1099,7 +1101,7 @@ class StoneWaveEngine:
             topics = self.classify_topics(content)
             if not topics:
                 break  # si el modelo no responde, no insistir con todos
-            with sqlite3.connect(self.db_path) as conn:
+            with closing(sqlite3.connect(self.db_path)) as conn, conn:
                 cur = conn.cursor()
                 self._store_topics(cur, fid, topics)
                 conn.commit()
@@ -1151,7 +1153,7 @@ class StoneWaveEngine:
                 per_fact[b] = per_fact.get(b, 0) + 1
             links[(a, b)] = (s, kind)
 
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             cur = conn.cursor()
             for fid in archive:
                 row = cur.execute("SELECT namespace, content, energy, embedding FROM facts WHERE id=?", (fid,)).fetchone()
@@ -1222,7 +1224,7 @@ class StoneWaveEngine:
         best, best_id = 0.0, None
         for cid, _content, blob in rows:
             try:
-                v = np.asarray(json.loads(blob), dtype=np.float32)
+                v = np.asarray(decode_embedding(blob), dtype=np.float32)
             except Exception:
                 continue
             if v.shape != q.shape:
@@ -1246,7 +1248,7 @@ class StoneWaveEngine:
         done, seen = [], set()
         for fid, blob in pending:
             try:
-                vec = json.loads(blob)
+                vec = decode_embedding(blob)
             except Exception:
                 done.append(fid)
                 continue
@@ -1278,7 +1280,7 @@ class StoneWaveEngine:
                 continue
             twin = self._conclusion_twin(cvec, concl, namespace)
             now = time.time()
-            with sqlite3.connect(self.db_path) as conn:
+            with closing(sqlite3.connect(self.db_path)) as conn, conn:
                 if twin is not None:
                     conn.execute("UPDATE conclusions SET energy=MIN(1.0, COALESCE(energy, 0.3) + 0.1), last_checked=? WHERE id=?", (now, twin))
                     cid = twin
@@ -1287,7 +1289,7 @@ class StoneWaveEngine:
                     cur = conn.execute(
                         "INSERT INTO conclusions (namespace, content, energy, embedding, status, support, against, created_at, last_checked, last_decay) "
                         "VALUES (?, ?, ?, ?, 'hipotesis', 0, 0, ?, ?, ?)",
-                        (namespace, concl, CONCLUSION_START_ENERGY, json.dumps(cvec), now, now, now))
+                        (namespace, concl, CONCLUSION_START_ENERGY, encode_embedding(cvec, self.binary_embeddings), now, now, now))
                     cid = cur.lastrowid
                     new += 1
                 conn.executemany("INSERT OR IGNORE INTO conclusion_sources (conclusion_id, fact_id) VALUES (?, ?)", [(cid, i) for i, _c in facts])
@@ -1297,7 +1299,7 @@ class StoneWaveEngine:
                     created.append({"id": cid, "kind": "hipótesis"})
                 self._supersede_old(cid, cvec, concl, namespace)
         if done:
-            with sqlite3.connect(self.db_path) as conn:
+            with closing(sqlite3.connect(self.db_path)) as conn, conn:
                 conn.executemany("UPDATE facts SET reasoned=1 WHERE id=?", [(i,) for i in done])
                 conn.commit()
         self._sync_version()  # solo cambiaron tablas sin vectores de la biblioteca
@@ -1310,7 +1312,7 @@ class StoneWaveEngine:
         Lo que respalda o refuerza una conclusion le sube la energia, asi que lo que sigue siendo cierto se mantiene. Devuelve cuantas caducaron."""
         now = time.time()
         expired = []
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             rows = conn.execute("SELECT id, status, COALESCE(energy, ?), COALESCE(last_decay, created_at, ?) FROM conclusions WHERE namespace=?",
                                 (CONCLUSION_START_ENERGY, now, namespace)).fetchall()
             for cid, status, energy, ref in rows:
@@ -1337,7 +1339,7 @@ class StoneWaveEngine:
         """Pesa las hipotesis con los recuerdos NUEVOS parecidos a ellas: los que las respaldan suben su energia, los que las
         contradicen la bajan. Con CONFIRM_SUPPORT respaldos pasa a 'confirmada'; si la energia llega a casi 0, se descarta.
         Una conclusion cuyos recuerdos de origen ya no existen tambien se descarta. Devuelve (confirmadas, descartadas)."""
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             conn.execute("DELETE FROM conclusion_sources WHERE fact_id NOT IN (SELECT id FROM facts)")
             orphans = [r[0] for r in conn.execute(
                 "SELECT id FROM conclusions WHERE namespace=? AND id NOT IN (SELECT conclusion_id FROM conclusion_sources)", (namespace,))]
@@ -1352,7 +1354,7 @@ class StoneWaveEngine:
             if checks >= CONCLUSION_MAX_CHECKS:
                 break
             try:
-                vec = json.loads(blob)
+                vec = decode_embedding(blob)
             except Exception:
                 continue
             ids, sims = self._sims(vec, namespace)
@@ -1375,7 +1377,7 @@ class StoneWaveEngine:
                     supporters.append(fid)
                 elif verdict == "CONTRADICE":
                     energy, against = max(0.0, energy - 0.2), against + 1
-            with sqlite3.connect(self.db_path) as conn:
+            with closing(sqlite3.connect(self.db_path)) as conn, conn:
                 if energy <= 0.05:
                     self._retire_conclusion(conn, cid, "contradicha")
                     dropped += 1
@@ -1468,7 +1470,7 @@ class StoneWaveEngine:
         close = []
         for cid, content, blob in rows:
             try:
-                v = np.asarray(json.loads(blob), dtype=np.float32)
+                v = np.asarray(decode_embedding(blob), dtype=np.float32)
             except Exception:
                 continue
             if v.shape != q.shape:
@@ -1482,7 +1484,7 @@ class StoneWaveEngine:
             a = self._ask_llm_conflict(content, text)
             b = self._ask_llm_conflict(text, content) if "CONTRADICTORIO" in a else a
             if "CONTRADICTORIO" in a and "CONTRADICTORIO" in b:
-                with sqlite3.connect(self.db_path) as conn:
+                with closing(sqlite3.connect(self.db_path)) as conn, conn:
                     self._retire_conclusion(conn, cid, "reemplazada", replaced_by=new_id)
                 n += 1
         return n
@@ -1525,7 +1527,7 @@ class StoneWaveEngine:
             if sid in tried or sid not in pool:
                 continue
             try:
-                q = self._unit(np.asarray(json.loads(pool[sid][1]), dtype=np.float32), mu)
+                q = self._unit(np.asarray(decode_embedding(pool[sid][1]), dtype=np.float32), mu)
             except Exception:
                 continue
             near = []
@@ -1533,7 +1535,7 @@ class StoneWaveEngine:
                 if cid == sid:
                     continue
                 try:
-                    v = np.asarray(json.loads(blob), dtype=np.float32)
+                    v = np.asarray(decode_embedding(blob), dtype=np.float32)
                 except Exception:
                     continue
                 if v.shape != q.shape:
@@ -1553,7 +1555,7 @@ class StoneWaveEngine:
             if concl and cvec is None:
                 break
             tried.update(group)
-            with sqlite3.connect(self.db_path) as conn:
+            with closing(sqlite3.connect(self.db_path)) as conn, conn:
                 conn.executemany("UPDATE conclusions SET derived=1 WHERE id=?", [(g,) for g in group])
                 conn.commit()
             if not concl:
@@ -1565,7 +1567,7 @@ class StoneWaveEngine:
             if twin in group:
                 continue  # no dijo nada nuevo: es una de sus propias padres
             now = time.time()
-            with sqlite3.connect(self.db_path) as conn:
+            with closing(sqlite3.connect(self.db_path)) as conn, conn:
                 if twin is not None:
                     cid = twin
                     conn.execute("UPDATE conclusions SET energy=MIN(1.0, COALESCE(energy, 0.3) + 0.1), last_checked=? WHERE id=?", (now, cid))
@@ -1575,7 +1577,7 @@ class StoneWaveEngine:
                     cur = conn.execute(
                         "INSERT INTO conclusions (namespace, content, energy, embedding, status, support, against, created_at, last_checked, last_decay) "
                         "VALUES (?, ?, ?, ?, 'hipotesis', 0, 0, ?, ?, ?)",
-                        (namespace, concl, CONCLUSION_START_ENERGY, json.dumps(cvec), now, now, now))
+                        (namespace, concl, CONCLUSION_START_ENERGY, encode_embedding(cvec, self.binary_embeddings), now, now, now))
                     cid = cur.lastrowid
                     new += 1
                 conn.executemany("INSERT OR IGNORE INTO conclusion_parents (child_id, parent_id) VALUES (?, ?)", [(cid, g) for g in group])
@@ -1606,7 +1608,7 @@ class StoneWaveEngine:
         scored = []
         for cid, content, status, energy, blob in rows:
             try:
-                v = np.asarray(json.loads(blob), dtype=np.float32)
+                v = np.asarray(decode_embedding(blob), dtype=np.float32)
             except Exception:
                 continue
             if v.shape != q.shape:
@@ -1682,7 +1684,7 @@ class StoneWaveEngine:
             try:  # las que se parecen en significado aunque no compartan recuerdos (las 3 mas parecidas de cada una)
                 vecs = {}
                 for cid, blob in vec_rows:
-                    v = json.loads(blob)
+                    v = decode_embedding(blob)
                     if v:
                         vecs[cid] = v
                 dim = len(next(iter(vecs.values()))) if vecs else 0
@@ -1745,7 +1747,7 @@ class StoneWaveEngine:
             cid = int(conclusion_id)
         except (TypeError, ValueError):
             return {"status": "error", "message": "conclusion_id debe ser un numero."}
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             row = conn.execute("SELECT content FROM conclusions WHERE id=? AND namespace=?", (cid, namespace)).fetchone()
             if row is None:
                 return {"status": "not_found", "message": f"No hay una conclusion con ID {cid} en '{namespace}'."}
@@ -1933,7 +1935,7 @@ class StoneWaveEngine:
         return {"status": "found" if bridges else "none", "bridges": bridges, "a": near(best_a), "b": near(best_b)}
 
     def reflect(self, namespace="default"):
-        with sqlite3.connect(self.db_path) as conn:
+        with closing(sqlite3.connect(self.db_path)) as conn, conn:
             cursor = conn.cursor()
             cursor.execute("SELECT content, embedding FROM facts WHERE namespace=? ORDER BY energy DESC LIMIT 20", (namespace,))
             candidates = cursor.fetchall()
@@ -1942,11 +1944,11 @@ class StoneWaveEngine:
             representatives = []
             rep_vecs = []
             first_content, first_vec_blob = candidates[0]
-            first_vec = json.loads(first_vec_blob)
+            first_vec = decode_embedding(first_vec_blob)
             representatives.append(first_content)
             rep_vecs.append(first_vec)
             for content, vec_blob in candidates[1:]:
-                vec = json.loads(vec_blob)
+                vec = decode_embedding(vec_blob)
                 if all(self.calc_sim(vec, rv) < 0.6 for rv in rep_vecs):
                     representatives.append(content)
                     rep_vecs.append(vec)

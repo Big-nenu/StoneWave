@@ -1,0 +1,213 @@
+{
+  "active": [
+    {
+      "id": 3,
+      "text": "Niebla esta programado en Python.",
+      "source": {
+        "namespace": "test",
+        "conversation_id": "lunes",
+        "message_id": "1",
+        "ordinal": 1,
+        "role": "user",
+        "occurred_at": "1970-01-01T00:01:40Z"
+      },
+      "links": [],
+      "replaces_id": null,
+      "active": true,
+      "explicit": true,
+      "derived": false,
+      "verification": "literal_user_excerpt"
+    },
+    {
+      "id": 4,
+      "text": "Niebla ya usa PostgreSQL.",
+      "source": {
+        "namespace": "test",
+        "conversation_id": "miercoles",
+        "message_id": "1",
+        "ordinal": 1,
+        "role": "user",
+        "occurred_at": "1970-01-01T00:05:00Z"
+      },
+      "links": [],
+      "replaces_id": 1,
+      "active": true,
+      "explicit": true,
+      "derived": false,
+      "verification": "literal_user_excerpt"
+    },
+    {
+      "id": 5,
+      "text": "Termine la migracion de Niebla a PostgreSQL.",
+      "source": {
+        "namespace": "test",
+        "conversation_id": "miercoles",
+        "message_id": "1",
+        "ordinal": 1,
+        "role": "user",
+        "occurred_at": "1970-01-01T00:05:00Z"
+      },
+      "links": [],
+      "replaces_id": 2,
+      "active": true,
+      "explicit": true,
+      "derived": false,
+      "verification": "literal_user_excerpt"
+    }
+  ],
+  "history": [
+    {
+      "id": 1,
+      "text": "Niebla usa SQLite. Niebla esta programado en Python.",
+      "source": {
+        "namespace": "test",
+        "conversation_id": "lunes",
+        "message_id": "1",
+        "ordinal": 1,
+        "role": "user",
+        "occurred_at": "1970-01-01T00:01:40Z"
+      },
+      "links": [],
+      "replaces_id": null,
+      "active": false,
+      "explicit": true,
+      "derived": false,
+      "verification": "literal_user_excerpt"
+    },
+    {
+      "id": 2,
+      "text": "Estoy pensando migrar Niebla a PostgreSQL.",
+      "source": {
+        "namespace": "test",
+        "conversation_id": "martes",
+        "message_id": "1",
+        "ordinal": 1,
+        "role": "user",
+        "occurred_at": "1970-01-01T00:03:20Z"
+      },
+      "links": [],
+      "replaces_id": null,
+      "active": false,
+      "explicit": true,
+      "derived": false,
+      "verification": "literal_user_excerpt"
+    },
+    {
+      "id": 3,
+      "text": "Niebla esta programado en Python.",
+      "source": {
+        "namespace": "test",
+        "conversation_id": "lunes",
+        "message_id": "1",
+        "ordinal": 1,
+        "role": "user",
+        "occurred_at": "1970-01-01T00:01:40Z"
+      },
+      "links": [],
+      "replaces_id": null,
+      "active": true,
+      "explicit": true,
+      "derived": false,
+      "verification": "literal_user_excerpt"
+    },
+    {
+      "id": 4,
+      "text": "Niebla ya usa PostgreSQL.",
+      "source": {
+        "namespace": "test",
+        "conversation_id": "miercoles",
+        "message_id": "1",
+        "ordinal": 1,
+        "role": "user",
+        "occurred_at": "1970-01-01T00:05:00Z"
+      },
+      "links": [],
+      "replaces_id": 1,
+      "active": true,
+      "explicit": true,
+      "derived": false,
+      "verification": "literal_user_excerpt"
+    },
+    {
+      "id": 5,
+      "text": "Termine la migracion de Niebla a PostgreSQL.",
+      "source": {
+        "namespace": "test",
+        "conversation_id": "miercoles",
+        "message_id": "1",
+        "ordinal": 1,
+        "role": "user",
+        "occurred_at": "1970-01-01T00:05:00Z"
+      },
+      "links": [],
+      "replaces_id": 2,
+      "active": true,
+      "explicit": true,
+      "derived": false,
+      "verification": "literal_user_excerpt"
+    }
+  ],
+  "retrieval": [
+    {
+      "question": "Niebla lenguaje Python",
+      "expected": 3,
+      "refs": [
+        "explicit:3",
+        "explicit:5",
+        "explicit:4"
+      ],
+      "ms": 50.328
+    },
+    {
+      "question": "Niebla motor PostgreSQL",
+      "expected": 4,
+      "refs": [
+        "explicit:5",
+        "explicit:4",
+        "explicit:3"
+      ],
+      "ms": 33.273
+    },
+    {
+      "question": "Niebla migracion terminada PostgreSQL",
+      "expected": 5,
+      "refs": [
+        "explicit:5",
+        "explicit:4",
+        "explicit:3"
+      ],
+      "ms": 46.397
+    }
+  ],
+  "old_source": {
+    "namespace": "test",
+    "conversation_id": "lunes",
+    "message_id": "1",
+    "ordinal": 1,
+    "role": "user",
+    "occurred_at": "1970-01-01T00:01:40Z",
+    "links": [],
+    "state": "source",
+    "source_kind": "message",
+    "explicit_annotations": [
+      {
+        "ref": "explicit:1",
+        "state": "retired",
+        "quote": "Niebla usa SQLite. Niebla esta programado en Python.",
+        "replaces_id": null
+      },
+      {
+        "ref": "explicit:3",
+        "state": "active",
+        "quote": "Niebla esta programado en Python.",
+        "replaces_id": null
+      }
+    ],
+    "annotations_truncated": false,
+    "content": "Niebla usa SQLite. Niebla esta programado en Python.",
+    "characters": 52,
+    "offset": 0,
+    "next_offset": null
+  },
+  "checks": "ok"
+}

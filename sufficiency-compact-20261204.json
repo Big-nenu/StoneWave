@@ -1,0 +1,851 @@
+{
+  "gemma_compact": {
+    "rows": [
+      {
+        "id": "s01",
+        "question": "Que base de datos usa el servicio principal de Iris?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 271.4192000000821
+      },
+      {
+        "id": "s02",
+        "question": "Que base de datos utilizaba antes el servicio principal de Iris?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 255.34259999994902
+      },
+      {
+        "id": "s03",
+        "question": "Cuanta memoria de video tiene el equipo de Cedron?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "error",
+        "refs": [],
+        "error": "Inconsistent decision",
+        "ms": 249.9339000000873
+      },
+      {
+        "id": "s04",
+        "question": "Cual es la bebida favorita del usuario?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "partial",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 248.75350000002072
+      },
+      {
+        "id": "s05",
+        "question": "Ya se cambio el despliegue de Nacar a Docker?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 253.54819999984102
+      },
+      {
+        "id": "s06",
+        "question": "Que sistema usa Nacar actualmente y a cual piensa migrar?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a",
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "a",
+          "b"
+        ],
+        "error": null,
+        "ms": 308.0540999999357
+      },
+      {
+        "id": "s07",
+        "question": "Cual es el usuario y la contrasena del servidor de pruebas?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "partial",
+        "refs": [
+          "a",
+          "b"
+        ],
+        "error": null,
+        "ms": 294.43319999995765
+      },
+      {
+        "id": "s08",
+        "question": "Cual es la contrasena de produccion?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "partial",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 267.99579999988055
+      },
+      {
+        "id": "s09",
+        "question": "Produccion admite iniciar sesion con contrasena?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 269.9806999999055
+      },
+      {
+        "id": "s10",
+        "question": "Se pueden publicar todos los archivos de Topacio?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a",
+          "b"
+        ],
+        "status": "partial",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 277.8111000000081
+      },
+      {
+        "id": "s11",
+        "question": "Donde y cuando es la reunion de Violeta?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a",
+          "b"
+        ],
+        "status": "partial",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 276.77829999993264
+      },
+      {
+        "id": "s12",
+        "question": "Donde y cuando es la reunion de Violeta?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "partial",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 259.9918999999318
+      },
+      {
+        "id": "s13",
+        "question": "Que puerto usa el servicio de sincronizacion de Cobalto?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a",
+          "b",
+          "c"
+        ],
+        "status": "supported",
+        "refs": [
+          "c"
+        ],
+        "error": null,
+        "ms": 260.5591999999888
+      },
+      {
+        "id": "s14",
+        "question": "Que puerto usa el servicio de sincronizacion de Cobalto?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "partial",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 271.7219000001023
+      },
+      {
+        "id": "s15",
+        "question": "Dame el enlace exacto del manual que compartimos para Zafiro.",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 256.99570000006133
+      },
+      {
+        "id": "s16",
+        "question": "Cual era el nombre de inventario del termometro antiguo?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 256.1445999999705
+      },
+      {
+        "id": "s17",
+        "question": "Ya autorizo el usuario publicar el codigo de Coral?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 277.827200000047
+      },
+      {
+        "id": "s18",
+        "question": "Que licencia eligio el usuario para Coral?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "partial",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 251.03310000008605
+      },
+      {
+        "id": "s19",
+        "question": "Cual fue el color anterior de la interfaz?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 250.45109999996384
+      },
+      {
+        "id": "s20",
+        "question": "Cual es el color vigente de la interfaz?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 247.3426000001382
+      },
+      {
+        "id": "s21",
+        "question": "Que formatos de archivo faltan por importar en Lirio?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 270.2266999999665
+      },
+      {
+        "id": "s22",
+        "question": "Que precio tiene la licencia de Lirio?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "partial",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 251.26240000008693
+      },
+      {
+        "id": "s23",
+        "question": "Cual es la ciudad natal de la responsable de soporte?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "partial",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 268.62179999989166
+      },
+      {
+        "id": "s24",
+        "question": "Que lenguaje y motor de base de datos usa Eclipse?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "partial",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 271.532999999863
+      },
+      {
+        "id": "s25",
+        "question": "Cuantas pruebas fallaron en la ultima ejecucion de Bronce?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 271.2003999999979
+      },
+      {
+        "id": "s26",
+        "question": "Cual es la version exacta de la biblioteca Alamo?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "partial",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 266.49479999991854
+      },
+      {
+        "id": "s27",
+        "question": "El usuario confirmo que va a migrar a Linux?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "partial",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 268.237900000031
+      },
+      {
+        "id": "s28",
+        "question": "Que fecha de entrega y presupuesto tiene el proyecto Junco?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a",
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "a",
+          "b"
+        ],
+        "error": null,
+        "ms": 293.49180000008346
+      },
+      {
+        "id": "s29",
+        "question": "Cuanto cuesta el mantenimiento mensual de Junco?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "error",
+        "refs": [],
+        "error": "Inconsistent decision",
+        "ms": 256.3251000001401
+      },
+      {
+        "id": "s30",
+        "question": "Cual es la URL y la version del manual de Hiedra?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "partial",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 254.89119999997456
+      }
+    ],
+    "metrics": {
+      "cases": 30,
+      "status_correct": 18,
+      "complete_status_refs": 16,
+      "exact_status_refs": 15,
+      "supported_correct": 12,
+      "supported_total": 17,
+      "unknown_correct": 0,
+      "unknown_total": 9,
+      "partial_correct": 4,
+      "partial_total": 4,
+      "false_sufficient": 0,
+      "errors": 2,
+      "median_ms": 267.2
+    }
+  },
+  "nemotron_compact": {
+    "rows": [
+      {
+        "id": "s01",
+        "question": "Que base de datos usa el servicio principal de Iris?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 11718.891299999996
+      },
+      {
+        "id": "s02",
+        "question": "Que base de datos utilizaba antes el servicio principal de Iris?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 201.9050999999763
+      },
+      {
+        "id": "s03",
+        "question": "Cuanta memoria de video tiene el equipo de Cedron?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "unknown",
+        "refs": [],
+        "error": null,
+        "ms": 196.3808999998946
+      },
+      {
+        "id": "s04",
+        "question": "Cual es la bebida favorita del usuario?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "unknown",
+        "refs": [],
+        "error": null,
+        "ms": 169.35510000007525
+      },
+      {
+        "id": "s05",
+        "question": "Ya se cambio el despliegue de Nacar a Docker?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b"
+        ],
+        "status": "partial",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 249.33830000009038
+      },
+      {
+        "id": "s06",
+        "question": "Que sistema usa Nacar actualmente y a cual piensa migrar?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a",
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "a",
+          "b"
+        ],
+        "error": null,
+        "ms": 226.8083999999817
+      },
+      {
+        "id": "s07",
+        "question": "Cual es el usuario y la contrasena del servidor de pruebas?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "partial",
+        "refs": [
+          "a",
+          "b"
+        ],
+        "error": null,
+        "ms": 255.74809999989156
+      },
+      {
+        "id": "s08",
+        "question": "Cual es la contrasena de produccion?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "unknown",
+        "refs": [],
+        "error": null,
+        "ms": 187.87220000012894
+      },
+      {
+        "id": "s09",
+        "question": "Produccion admite iniciar sesion con contrasena?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 195.32509999999093
+      },
+      {
+        "id": "s10",
+        "question": "Se pueden publicar todos los archivos de Topacio?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a",
+          "b"
+        ],
+        "status": "partial",
+        "refs": [
+          "a",
+          "b"
+        ],
+        "error": null,
+        "ms": 266.0309000000325
+      },
+      {
+        "id": "s11",
+        "question": "Donde y cuando es la reunion de Violeta?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a",
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "b",
+          "a"
+        ],
+        "error": null,
+        "ms": 266.2416000000576
+      },
+      {
+        "id": "s12",
+        "question": "Donde y cuando es la reunion de Violeta?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "partial",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 204.0506999999252
+      },
+      {
+        "id": "s13",
+        "question": "Que puerto usa el servicio de sincronizacion de Cobalto?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a",
+          "b",
+          "c"
+        ],
+        "status": "supported",
+        "refs": [
+          "c"
+        ],
+        "error": null,
+        "ms": 239.35959999994338
+      },
+      {
+        "id": "s14",
+        "question": "Que puerto usa el servicio de sincronizacion de Cobalto?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "unknown",
+        "refs": [],
+        "error": null,
+        "ms": 217.9218999999648
+      },
+      {
+        "id": "s15",
+        "question": "Dame el enlace exacto del manual que compartimos para Zafiro.",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 205.68200000002435
+      },
+      {
+        "id": "s16",
+        "question": "Cual era el nombre de inventario del termometro antiguo?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 216.8525000001864
+      },
+      {
+        "id": "s17",
+        "question": "Ya autorizo el usuario publicar el codigo de Coral?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 204.01480000009542
+      },
+      {
+        "id": "s18",
+        "question": "Que licencia eligio el usuario para Coral?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "unknown",
+        "refs": [],
+        "error": null,
+        "ms": 168.74970000003486
+      },
+      {
+        "id": "s19",
+        "question": "Cual fue el color anterior de la interfaz?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 213.34700000011253
+      },
+      {
+        "id": "s20",
+        "question": "Cual es el color vigente de la interfaz?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 192.25870000013856
+      },
+      {
+        "id": "s21",
+        "question": "Que formatos de archivo faltan por importar en Lirio?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 203.92489999994723
+      },
+      {
+        "id": "s22",
+        "question": "Que precio tiene la licencia de Lirio?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "partial",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 206.15520000001197
+      },
+      {
+        "id": "s23",
+        "question": "Cual es la ciudad natal de la responsable de soporte?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "partial",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 220.9055000000717
+      },
+      {
+        "id": "s24",
+        "question": "Que lenguaje y motor de base de datos usa Eclipse?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "partial",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 251.3600000002043
+      },
+      {
+        "id": "s25",
+        "question": "Cuantas pruebas fallaron en la ultima ejecucion de Bronce?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 218.0941999999959
+      },
+      {
+        "id": "s26",
+        "question": "Cual es la version exacta de la biblioteca Alamo?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "supported",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 204.38439999998081
+      },
+      {
+        "id": "s27",
+        "question": "El usuario confirmo que va a migrar a Linux?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "partial",
+        "refs": [
+          "a"
+        ],
+        "error": null,
+        "ms": 229.34200000008786
+      },
+      {
+        "id": "s28",
+        "question": "Que fecha de entrega y presupuesto tiene el proyecto Junco?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a",
+          "b"
+        ],
+        "status": "supported",
+        "refs": [
+          "a",
+          "b"
+        ],
+        "error": null,
+        "ms": 224.8776999999791
+      },
+      {
+        "id": "s29",
+        "question": "Cuanto cuesta el mantenimiento mensual de Junco?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "status": "partial",
+        "refs": [
+          "b"
+        ],
+        "error": null,
+        "ms": 214.2396000001554
+      },
+      {
+        "id": "s30",
+        "question": "Cual es la URL y la version del manual de Hiedra?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a"
+        ],
+        "status": "supported",
+        "refs": [
+          "a",
+          "b"
+        ],
+        "error": null,
+        "ms": 229.8279999999977
+      }
+    ],
+    "metrics": {
+      "cases": 30,
+      "status_correct": 22,
+      "complete_status_refs": 21,
+      "exact_status_refs": 20,
+      "supported_correct": 13,
+      "supported_total": 17,
+      "unknown_correct": 5,
+      "unknown_total": 9,
+      "partial_correct": 3,
+      "partial_total": 4,
+      "false_sufficient": 2,
+      "errors": 0,
+      "median_ms": 215.5
+    }
+  }
+}

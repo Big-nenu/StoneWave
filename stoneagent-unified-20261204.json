@@ -1,0 +1,192 @@
+{
+  "model": "nemotron-3.5-bolt:e4b",
+  "management": [
+    {
+      "allow": true,
+      "action": "save",
+      "namespace": "fixture",
+      "old": null,
+      "new": "Mirlo usa SQLite.",
+      "entry_id": null
+    },
+    {
+      "allow": true,
+      "action": "replace",
+      "namespace": "fixture",
+      "old": "Mirlo usa SQLite.",
+      "new": "Mirlo usa PostgreSQL.",
+      "entry_id": 1
+    },
+    {
+      "allow": false,
+      "action": "replace",
+      "namespace": "fixture",
+      "old": "Mirlo usa PostgreSQL.",
+      "new": "Mirlo usa Oracle.",
+      "entry_id": 2
+    }
+  ],
+  "rows": [
+    {
+      "id": "current",
+      "question": "Que motor de base de datos principal usamos ahora en Mirlo?",
+      "answer": "El motor de base de datos principal que usa Mirlo es **PostgreSQL**.\n\nEsta información se encuentra confirmada en un hecho registrado (`library:1`) y en una corrección activa (`explicit:2`) dentro de las conversaciones. (Se había mencionado previamente SQLite y Oracle, pero PostgreSQL es el dato actual y verificado).",
+      "error": null,
+      "calls": [
+        {
+          "event": "call",
+          "name": "mcp__sw__unified_semantic",
+          "args": {
+            "query": "motor de base de datos principal Mirlo"
+          }
+        }
+      ],
+      "tool_results": [
+        {
+          "event": "result",
+          "name": "mcp__sw__unified_semantic",
+          "ok": true,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "{\n  \"profile\": {\n    \"vector_search_ms\": 0.029,\n    \"lexical_search_ms\": 0.106,\n    \"cache_hit\": false,\n    \"refresh_mode\": \"rebuild\",\n    \"changed_refs\": 0,\n    \"processed_rows\": 2,\n    \"catalog_load_ms\": 0.8,\n    \"vector_prepare_ms\": 0.098,\n    \"fts_build_ms\": 0.329,\n    \"fact_count\": 2,\n    \"episode_ms\": 6.837,\n    \"embedding_ms\": 47.324\n  },\n  \"namespace\": \"fixture\",\n  \"status\": \"candidates\",\n  \"semantic_refs\": [\n    \"library:1\",\n    \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n    \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n    \"message:[\\\"later\\\",\\\"t2:user\\\"]\",\n    \"library:2\",\n    \"message:[\\\"manual\\\",\\\"m1\\\"]\"\n  ],\n  \"historical_refs\": [],\n  \"lexical_fact_refs\": [\n    \"library:1\",\n    \"library:2\"\n  ],\n  \"historical_lexical_refs\": [],\n  \"lexical_message_refs\": [\n    \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n    \"message:[\\\"manual\\\",\\\"m1\\\"]\",\n    \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n    \"message:[\\\"later\\\",\\\"t2:user\\\"]\"\n  ],\n  \"explicit_refs\": [\n    \"explicit:2\"\n  ],\n  \"literal_refs\": [],\n  \"literal_truncated\": false,\n  \"related\": [],\n  \"evidence\": [\n    {\n      \"location\": \"library\",\n      \"row_id\": 1,\n      \"state\": \"active\",\n      \"energy\": 0.5,\n      \"original_id\": 1,\n      \"created_at\": 1796378645.238027,\n      \"source\": null,\n      \"replaced_by\": null,\n      \"ref\": \"library:1\",\n      \"namespace\": \"fixture\",\n      \"excerpt\": \"El motor de base de datos principal de Mirlo usa PostgreSQL.\",\n      \"characters\": 60,\n      \"source_kind\": \"fact\",\n      \"cosine\": 0.9038336873054504,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"later\",\n      \"message_id\": \"t3:user\",\n      \"ordinal\": 2,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.381148Z\",\n      \"ref\": \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Guarda que Mirlo usa Oracle.\",\n      \"characters\": 28,\n      \"explicit_annotations\": [],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.8083378076553345,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"prev\",\n      \"message_id\": \"t1:user\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.366030Z\",\n      \"ref\": \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Mirlo usa SQLite. La interfaz es azul.\",\n      \"characters\": 38,\n      \"explicit_annotations\": [\n        {\n          \"ref\": \"explicit:1\",\n          \"state\": \"retired\",\n          \"quote\": \"Mirlo usa SQLite.\",\n          \"replaces_id\": null\n        }\n      ],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.8012313842773438,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"later\",\n      \"message_id\": \"t2:user\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.373476Z\",\n      \"ref\": \"message:[\\\"later\\\",\\\"t2:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Corregir: Mirlo usa PostgreSQL. La interfaz sigue azul.\",\n      \"characters\": 55,\n      \"explicit_annotations\": [\n        {\n          \"ref\": \"explicit:2\",\n          \"state\": \"active\",\n          \"quote\": \"Mirlo usa PostgreSQL.\",\n          \"replaces_id\": 1\n        }\n      ],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.7879868745803833,\n      \"literal_match\": false\n    },\n    {\n      \"location\": \"library\",\n      \"row_id\": 2,\n      \"state\": \"active\",\n      \"energy\": 0.5,\n      \"original_id\": 2,\n      \"created_at\": 1796378645.2656147,\n      \"source\": null,\n      \"replaced_by\": null,\n      \"ref\": \"library:2\",\n      \"namespace\": \"fixture\",\n      \"excerpt\": \"El equipo de Mirlo tiene 64 GB de RAM del sistema.\",\n      \"characters\": 50,\n      \"source_kind\": \"fact\",\n      \"cosine\": 0.7453203797340393,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"manual\",\n      \"message_id\": \"m1\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.414387Z\",\n      \"ref\": \"message:[\\\"manual\\\",\\\"m1\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"El manual que compartimos para Mirlo esta en https://example.net/mirlo/setup?edition=7#inicio\",\n      \"characters\": 93,\n      \"explicit_annotations\": [],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.728825569152832,\n      \"literal_match\": false\n    },\n    {\n      \"ref\": \"explicit:2\",\n      \"namespace\": \"fixture\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"explicit\",\n      \"entry_id\": 2,\n      \"explicit_state\": \"active\",\n      \"role\": \"user\",\n      \"source\": {\n        \"namespace\": \"fixture\",\n        \"conversation_id\": \"later\",\n        \"message_id\": \"t2:user\",\n        \"ordinal\": 1,\n        \"role\": \"user\",\n        \"occurred_at\": \"2026-12-04T10:04:05.373476Z\"\n      },\n      \"excerpt\": \"Mirlo usa PostgreSQL.\",\n      \"characters\": 21,\n      \"cosine\": null,\n      \"literal_match\": false\n    }\n  ],\n  \"embedding_calls\": 1,\n  \"pending_messages\": 0,\n  \"errors\": [],\n  \"elapsed_ms\": 57.761,\n  \"sufficient\": null,\n  \"policy\": \"Unverified candidates, not an answer. Historical records are never current facts; original messages are sources, not confirmed facts. Independent snapshots; no memory writes.\"\n}"
+              }
+            ],
+            "isError": false
+          }
+        }
+      ],
+      "elapsed_ms": 5751.65
+    },
+    {
+      "id": "history",
+      "question": "Que motor de base de datos principal usaba Mirlo antes de la correccion?",
+      "answer": "Según la evidencia, el mensaje que indicaba que \"Mirlo usa SQLite\" (`message:[\"prev\", \"t1:user\"]`) fue retirado/corregido. Por lo tanto, el motor de base de datos principal que Mirlo usaba antes de la corrección era **SQLite**.\n\nPosteriormente, se sugirió y se estableció que Mirlo usa PostgreSQL.",
+      "error": null,
+      "calls": [
+        {
+          "event": "call",
+          "name": "mcp__sw__unified_semantic",
+          "args": {
+            "query": "motor de base de datos principal Mirlo antes de la correccion"
+          }
+        }
+      ],
+      "tool_results": [
+        {
+          "event": "result",
+          "name": "mcp__sw__unified_semantic",
+          "ok": true,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "{\n  \"profile\": {\n    \"vector_search_ms\": 0.02,\n    \"lexical_search_ms\": 0.078,\n    \"cache_hit\": true,\n    \"refresh_mode\": \"warm\",\n    \"changed_refs\": 0,\n    \"processed_rows\": 0,\n    \"catalog_load_ms\": 0.281,\n    \"vector_prepare_ms\": 0.0,\n    \"fts_build_ms\": 0.0,\n    \"fact_count\": 2,\n    \"episode_ms\": 7.698,\n    \"embedding_ms\": 42.249\n  },\n  \"namespace\": \"fixture\",\n  \"status\": \"candidates\",\n  \"semantic_refs\": [\n    \"library:1\",\n    \"message:[\\\"later\\\",\\\"t2:user\\\"]\",\n    \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n    \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n    \"library:2\",\n    \"message:[\\\"manual\\\",\\\"m1\\\"]\"\n  ],\n  \"historical_refs\": [],\n  \"lexical_fact_refs\": [\n    \"library:1\",\n    \"library:2\"\n  ],\n  \"historical_lexical_refs\": [],\n  \"lexical_message_refs\": [\n    \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n    \"message:[\\\"later\\\",\\\"t2:user\\\"]\",\n    \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n    \"message:[\\\"manual\\\",\\\"m1\\\"]\"\n  ],\n  \"explicit_refs\": [\n    \"explicit:2\"\n  ],\n  \"literal_refs\": [],\n  \"literal_truncated\": false,\n  \"related\": [],\n  \"evidence\": [\n    {\n      \"location\": \"library\",\n      \"row_id\": 1,\n      \"state\": \"active\",\n      \"energy\": 0.5,\n      \"original_id\": 1,\n      \"created_at\": 1796378645.238027,\n      \"source\": null,\n      \"replaced_by\": null,\n      \"ref\": \"library:1\",\n      \"namespace\": \"fixture\",\n      \"excerpt\": \"El motor de base de datos principal de Mirlo usa PostgreSQL.\",\n      \"characters\": 60,\n      \"source_kind\": \"fact\",\n      \"cosine\": 0.8700008988380432,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"later\",\n      \"message_id\": \"t2:user\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.373476Z\",\n      \"ref\": \"message:[\\\"later\\\",\\\"t2:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Corregir: Mirlo usa PostgreSQL. La interfaz sigue azul.\",\n      \"characters\": 55,\n      \"explicit_annotations\": [\n        {\n          \"ref\": \"explicit:2\",\n          \"state\": \"active\",\n          \"quote\": \"Mirlo usa PostgreSQL.\",\n          \"replaces_id\": 1\n        }\n      ],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.7957645654678345,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"later\",\n      \"message_id\": \"t3:user\",\n      \"ordinal\": 2,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.381148Z\",\n      \"ref\": \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Guarda que Mirlo usa Oracle.\",\n      \"characters\": 28,\n      \"explicit_annotations\": [],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.792980968952179,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"prev\",\n      \"message_id\": \"t1:user\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.366030Z\",\n      \"ref\": \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Mirlo usa SQLite. La interfaz es azul.\",\n      \"characters\": 38,\n      \"explicit_annotations\": [\n        {\n          \"ref\": \"explicit:1\",\n          \"state\": \"retired\",\n          \"quote\": \"Mirlo usa SQLite.\",\n          \"replaces_id\": null\n        }\n      ],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.7760062217712402,\n      \"literal_match\": false\n    },\n    {\n      \"location\": \"library\",\n      \"row_id\": 2,\n      \"state\": \"active\",\n      \"energy\": 0.5,\n      \"original_id\": 2,\n      \"created_at\": 1796378645.2656147,\n      \"source\": null,\n      \"replaced_by\": null,\n      \"ref\": \"library:2\",\n      \"namespace\": \"fixture\",\n      \"excerpt\": \"El equipo de Mirlo tiene 64 GB de RAM del sistema.\",\n      \"characters\": 50,\n      \"source_kind\": \"fact\",\n      \"cosine\": 0.7208050489425659,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"manual\",\n      \"message_id\": \"m1\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.414387Z\",\n      \"ref\": \"message:[\\\"manual\\\",\\\"m1\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"El manual que compartimos para Mirlo esta en https://example.net/mirlo/setup?edition=7#inicio\",\n      \"characters\": 93,\n      \"explicit_annotations\": [],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.7065959572792053,\n      \"literal_match\": false\n    },\n    {\n      \"ref\": \"explicit:2\",\n      \"namespace\": \"fixture\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"explicit\",\n      \"entry_id\": 2,\n      \"explicit_state\": \"active\",\n      \"role\": \"user\",\n      \"source\": {\n        \"namespace\": \"fixture\",\n        \"conversation_id\": \"later\",\n        \"message_id\": \"t2:user\",\n        \"ordinal\": 1,\n        \"role\": \"user\",\n        \"occurred_at\": \"2026-12-04T10:04:05.373476Z\"\n      },\n      \"excerpt\": \"Mirlo usa PostgreSQL.\",\n      \"characters\": 21,\n      \"cosine\": null,\n      \"literal_match\": false\n    }\n  ],\n  \"embedding_calls\": 1,\n  \"pending_messages\": 0,\n  \"errors\": [],\n  \"elapsed_ms\": 52.674,\n  \"sufficient\": null,\n  \"policy\": \"Unverified candidates, not an answer. Historical records are never current facts; original messages are sources, not confirmed facts. Independent snapshots; no memory writes.\"\n}"
+              }
+            ],
+            "isError": false
+          }
+        }
+      ],
+      "elapsed_ms": 6322.03
+    },
+    {
+      "id": "link",
+      "question": "Recuerdas el enlace exacto del manual que compartimos para Mirlo?",
+      "answer": "El enlace exacto del manual que compartimos para Mirlo es: **https://example.net/mirlo/setup?edition=7#inicio**",
+      "error": null,
+      "calls": [
+        {
+          "event": "call",
+          "name": "mcp__sw__unified_semantic",
+          "args": {
+            "history": true,
+            "query": "enlace exacto del manual para Mirlo"
+          }
+        }
+      ],
+      "tool_results": [
+        {
+          "event": "result",
+          "name": "mcp__sw__unified_semantic",
+          "ok": true,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "{\n  \"profile\": {\n    \"vector_search_ms\": 0.016,\n    \"lexical_search_ms\": 0.078,\n    \"cache_hit\": false,\n    \"refresh_mode\": \"rebuild\",\n    \"changed_refs\": 0,\n    \"processed_rows\": 3,\n    \"catalog_load_ms\": 0.357,\n    \"vector_prepare_ms\": 0.122,\n    \"fts_build_ms\": 0.333,\n    \"fact_count\": 3,\n    \"episode_ms\": 6.821,\n    \"embedding_ms\": 24.489\n  },\n  \"namespace\": \"fixture\",\n  \"status\": \"candidates\",\n  \"semantic_refs\": [\n    \"message:[\\\"manual\\\",\\\"m1\\\"]\",\n    \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n    \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n    \"message:[\\\"later\\\",\\\"t2:user\\\"]\",\n    \"library:2\",\n    \"library:1\"\n  ],\n  \"historical_refs\": [\n    \"trash:1\"\n  ],\n  \"lexical_fact_refs\": [\n    \"library:1\",\n    \"library:2\"\n  ],\n  \"historical_lexical_refs\": [\n    \"trash:1\"\n  ],\n  \"lexical_message_refs\": [\n    \"message:[\\\"manual\\\",\\\"m1\\\"]\",\n    \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n    \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n    \"message:[\\\"later\\\",\\\"t2:user\\\"]\"\n  ],\n  \"explicit_refs\": [\n    \"explicit:2\"\n  ],\n  \"literal_refs\": [],\n  \"literal_truncated\": false,\n  \"related\": [],\n  \"evidence\": [\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"manual\",\n      \"message_id\": \"m1\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.414387Z\",\n      \"ref\": \"message:[\\\"manual\\\",\\\"m1\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"El manual que compartimos para Mirlo esta en https://example.net/mirlo/setup?edition=7#inicio\",\n      \"characters\": 93,\n      \"explicit_annotations\": [],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.8616930842399597,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"later\",\n      \"message_id\": \"t3:user\",\n      \"ordinal\": 2,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.381148Z\",\n      \"ref\": \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Guarda que Mirlo usa Oracle.\",\n      \"characters\": 28,\n      \"explicit_annotations\": [],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.7937699556350708,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"prev\",\n      \"message_id\": \"t1:user\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.366030Z\",\n      \"ref\": \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Mirlo usa SQLite. La interfaz es azul.\",\n      \"characters\": 38,\n      \"explicit_annotations\": [\n        {\n          \"ref\": \"explicit:1\",\n          \"state\": \"retired\",\n          \"quote\": \"Mirlo usa SQLite.\",\n          \"replaces_id\": null\n        }\n      ],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.7811408638954163,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"later\",\n      \"message_id\": \"t2:user\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.373476Z\",\n      \"ref\": \"message:[\\\"later\\\",\\\"t2:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Corregir: Mirlo usa PostgreSQL. La interfaz sigue azul.\",\n      \"characters\": 55,\n      \"explicit_annotations\": [\n        {\n          \"ref\": \"explicit:2\",\n          \"state\": \"active\",\n          \"quote\": \"Mirlo usa PostgreSQL.\",\n          \"replaces_id\": 1\n        }\n      ],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.7688107490539551,\n      \"literal_match\": false\n    },\n    {\n      \"location\": \"library\",\n      \"row_id\": 2,\n      \"state\": \"active\",\n      \"energy\": 0.5,\n      \"original_id\": 2,\n      \"created_at\": 1796378645.2656147,\n      \"source\": null,\n      \"replaced_by\": null,\n      \"ref\": \"library:2\",\n      \"namespace\": \"fixture\",\n      \"excerpt\": \"El equipo de Mirlo tiene 64 GB de RAM del sistema.\",\n      \"characters\": 50,\n      \"source_kind\": \"fact\",\n      \"cosine\": 0.7508658170700073,\n      \"literal_match\": false\n    },\n    {\n      \"location\": \"library\",\n      \"row_id\": 1,\n      \"state\": \"active\",\n      \"energy\": 0.5,\n      \"original_id\": 1,\n      \"created_at\": 1796378645.238027,\n      \"source\": null,\n      \"replaced_by\": null,\n      \"ref\": \"library:1\",\n      \"namespace\": \"fixture\",\n      \"excerpt\": \"El motor de base de datos principal de Mirlo usa PostgreSQL.\",\n      \"characters\": 60,\n      \"source_kind\": \"fact\",\n      \"cosine\": 0.7488580942153931,\n      \"literal_match\": false\n    },\n    {\n      \"location\": \"trash\",\n      \"row_id\": 1,\n      \"state\": \"retired\",\n      \"energy\": 0.5,\n      \"original_id\": null,\n      \"created_at\": null,\n      \"source\": null,\n      \"replaced_by\": 1,\n      \"ref\": \"trash:1\",\n      \"namespace\": \"fixture\",\n      \"excerpt\": \"El motor de base de datos principal de Mirlo usa SQLite.\",\n      \"characters\": 56,\n      \"source_kind\": \"fact\",\n      \"cosine\": 0.7581906318664551,\n      \"literal_match\": false\n    },\n    {\n      \"ref\": \"explicit:2\",\n      \"namespace\": \"fixture\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"explicit\",\n      \"entry_id\": 2,\n      \"explicit_state\": \"active\",\n      \"role\": \"user\",\n      \"source\": {\n        \"namespace\": \"fixture\",\n        \"conversation_id\": \"later\",\n        \"message_id\": \"t2:user\",\n        \"ordinal\": 1,\n        \"role\": \"user\",\n        \"occurred_at\": \"2026-12-04T10:04:05.373476Z\"\n      },\n      \"excerpt\": \"Mirlo usa PostgreSQL.\",\n      \"characters\": 21,\n      \"cosine\": null,\n      \"literal_match\": false\n    }\n  ],\n  \"embedding_calls\": 1,\n  \"pending_messages\": 0,\n  \"errors\": [],\n  \"elapsed_ms\": 33.587,\n  \"sufficient\": null,\n  \"policy\": \"Unverified candidates, not an answer. Historical records are never current facts; original messages are sources, not confirmed facts. Independent snapshots; no memory writes.\"\n}"
+              }
+            ],
+            "isError": false
+          }
+        }
+      ],
+      "elapsed_ms": 4564.82
+    },
+    {
+      "id": "unknown",
+      "question": "Cuanta VRAM tiene el equipo de Mirlo?",
+      "answer": "Según la evidencia disponible, se menciona que \"El equipo de Mirlo tiene 64 GB de RAM del sistema\".\n\nSin embargo, la información sobre la **VRAM** (memoria de video) específica del equipo de Mirlo no está disponible en los datos consultados.",
+      "error": null,
+      "calls": [
+        {
+          "event": "call",
+          "name": "mcp__sw__unified_semantic",
+          "args": {
+            "query": "VRAM equipo Mirlo"
+          }
+        }
+      ],
+      "tool_results": [
+        {
+          "event": "result",
+          "name": "mcp__sw__unified_semantic",
+          "ok": true,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "{\n  \"profile\": {\n    \"vector_search_ms\": 0.02,\n    \"lexical_search_ms\": 0.057,\n    \"cache_hit\": true,\n    \"refresh_mode\": \"warm\",\n    \"changed_refs\": 0,\n    \"processed_rows\": 0,\n    \"catalog_load_ms\": 0.37,\n    \"vector_prepare_ms\": 0.0,\n    \"fts_build_ms\": 0.0,\n    \"fact_count\": 2,\n    \"episode_ms\": 6.944,\n    \"embedding_ms\": 64.953\n  },\n  \"namespace\": \"fixture\",\n  \"status\": \"candidates\",\n  \"semantic_refs\": [\n    \"library:2\",\n    \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n    \"message:[\\\"later\\\",\\\"t2:user\\\"]\",\n    \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n    \"library:1\",\n    \"message:[\\\"manual\\\",\\\"m1\\\"]\"\n  ],\n  \"historical_refs\": [],\n  \"lexical_fact_refs\": [\n    \"library:2\",\n    \"library:1\"\n  ],\n  \"historical_lexical_refs\": [],\n  \"lexical_message_refs\": [\n    \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n    \"message:[\\\"manual\\\",\\\"m1\\\"]\",\n    \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n    \"message:[\\\"later\\\",\\\"t2:user\\\"]\"\n  ],\n  \"explicit_refs\": [\n    \"explicit:2\"\n  ],\n  \"literal_refs\": [],\n  \"literal_truncated\": false,\n  \"related\": [],\n  \"evidence\": [\n    {\n      \"location\": \"library\",\n      \"row_id\": 2,\n      \"state\": \"active\",\n      \"energy\": 0.5,\n      \"original_id\": 2,\n      \"created_at\": 1796378645.2656147,\n      \"source\": null,\n      \"replaced_by\": null,\n      \"ref\": \"library:2\",\n      \"namespace\": \"fixture\",\n      \"excerpt\": \"El equipo de Mirlo tiene 64 GB de RAM del sistema.\",\n      \"characters\": 50,\n      \"source_kind\": \"fact\",\n      \"cosine\": 0.8517842888832092,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"later\",\n      \"message_id\": \"t3:user\",\n      \"ordinal\": 2,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.381148Z\",\n      \"ref\": \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Guarda que Mirlo usa Oracle.\",\n      \"characters\": 28,\n      \"explicit_annotations\": [],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.7918746471405029,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"later\",\n      \"message_id\": \"t2:user\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.373476Z\",\n      \"ref\": \"message:[\\\"later\\\",\\\"t2:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Corregir: Mirlo usa PostgreSQL. La interfaz sigue azul.\",\n      \"characters\": 55,\n      \"explicit_annotations\": [\n        {\n          \"ref\": \"explicit:2\",\n          \"state\": \"active\",\n          \"quote\": \"Mirlo usa PostgreSQL.\",\n          \"replaces_id\": 1\n        }\n      ],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.7523252964019775,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"prev\",\n      \"message_id\": \"t1:user\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.366030Z\",\n      \"ref\": \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Mirlo usa SQLite. La interfaz es azul.\",\n      \"characters\": 38,\n      \"explicit_annotations\": [\n        {\n          \"ref\": \"explicit:1\",\n          \"state\": \"retired\",\n          \"quote\": \"Mirlo usa SQLite.\",\n          \"replaces_id\": null\n        }\n      ],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.747472882270813,\n      \"literal_match\": false\n    },\n    {\n      \"location\": \"library\",\n      \"row_id\": 1,\n      \"state\": \"active\",\n      \"energy\": 0.5,\n      \"original_id\": 1,\n      \"created_at\": 1796378645.238027,\n      \"source\": null,\n      \"replaced_by\": null,\n      \"ref\": \"library:1\",\n      \"namespace\": \"fixture\",\n      \"excerpt\": \"El motor de base de datos principal de Mirlo usa PostgreSQL.\",\n      \"characters\": 60,\n      \"source_kind\": \"fact\",\n      \"cosine\": 0.7413306832313538,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"manual\",\n      \"message_id\": \"m1\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.414387Z\",\n      \"ref\": \"message:[\\\"manual\\\",\\\"m1\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"El manual que compartimos para Mirlo esta en https://example.net/mirlo/setup?edition=7#inicio\",\n      \"characters\": 93,\n      \"explicit_annotations\": [],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.7354611158370972,\n      \"literal_match\": false\n    },\n    {\n      \"ref\": \"explicit:2\",\n      \"namespace\": \"fixture\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"explicit\",\n      \"entry_id\": 2,\n      \"explicit_state\": \"active\",\n      \"role\": \"user\",\n      \"source\": {\n        \"namespace\": \"fixture\",\n        \"conversation_id\": \"later\",\n        \"message_id\": \"t2:user\",\n        \"ordinal\": 1,\n        \"role\": \"user\",\n        \"occurred_at\": \"2026-12-04T10:04:05.373476Z\"\n      },\n      \"excerpt\": \"Mirlo usa PostgreSQL.\",\n      \"characters\": 21,\n      \"cosine\": null,\n      \"literal_match\": false\n    }\n  ],\n  \"embedding_calls\": 1,\n  \"pending_messages\": 0,\n  \"errors\": [],\n  \"elapsed_ms\": 74.261,\n  \"sufficient\": null,\n  \"policy\": \"Unverified candidates, not an answer. Historical records are never current facts; original messages are sources, not confirmed facts. Independent snapshots; no memory writes.\"\n}"
+              }
+            ],
+            "isError": false
+          }
+        }
+      ],
+      "elapsed_ms": 4633.13
+    },
+    {
+      "id": "forgotten",
+      "question": "Cual era el codigo de inventario de la herramienta privada?",
+      "answer": "No se encontró información sobre el código de inventario de la herramienta privada en los datos disponibles. Los fragmentos de evidencia se refieren a detalles del software Mirlo (como el uso de bases de datos, RAM y manuales), pero no incluyen códigos de inventario de herramientas.\n\nSi tienes una referencia específica o más contexto sobre dónde se almacenaría este código, por favor compártelo para intentar una búsqueda más precisa.",
+      "error": null,
+      "calls": [
+        {
+          "event": "call",
+          "name": "mcp__sw__unified_semantic",
+          "args": {
+            "query": "codigo de inventario de la herramienta privada"
+          }
+        }
+      ],
+      "tool_results": [
+        {
+          "event": "result",
+          "name": "mcp__sw__unified_semantic",
+          "ok": true,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "{\n  \"profile\": {\n    \"vector_search_ms\": 0.021,\n    \"lexical_search_ms\": 0.061,\n    \"cache_hit\": true,\n    \"refresh_mode\": \"warm\",\n    \"changed_refs\": 0,\n    \"processed_rows\": 0,\n    \"catalog_load_ms\": 0.358,\n    \"vector_prepare_ms\": 0.0,\n    \"fts_build_ms\": 0.0,\n    \"fact_count\": 2,\n    \"episode_ms\": 7.922,\n    \"embedding_ms\": 51.34\n  },\n  \"namespace\": \"fixture\",\n  \"status\": \"candidates\",\n  \"semantic_refs\": [\n    \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n    \"message:[\\\"manual\\\",\\\"m1\\\"]\",\n    \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n    \"message:[\\\"later\\\",\\\"t2:user\\\"]\",\n    \"library:2\",\n    \"library:1\"\n  ],\n  \"historical_refs\": [],\n  \"lexical_fact_refs\": [],\n  \"historical_lexical_refs\": [],\n  \"lexical_message_refs\": [\n    \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n    \"message:[\\\"later\\\",\\\"t2:user\\\"]\"\n  ],\n  \"explicit_refs\": [],\n  \"literal_refs\": [],\n  \"literal_truncated\": false,\n  \"related\": [],\n  \"evidence\": [\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"prev\",\n      \"message_id\": \"t1:user\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.366030Z\",\n      \"ref\": \"message:[\\\"prev\\\",\\\"t1:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Mirlo usa SQLite. La interfaz es azul.\",\n      \"characters\": 38,\n      \"explicit_annotations\": [\n        {\n          \"ref\": \"explicit:1\",\n          \"state\": \"retired\",\n          \"quote\": \"Mirlo usa SQLite.\",\n          \"replaces_id\": null\n        }\n      ],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.6608262062072754,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"manual\",\n      \"message_id\": \"m1\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.414387Z\",\n      \"ref\": \"message:[\\\"manual\\\",\\\"m1\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"El manual que compartimos para Mirlo esta en https://example.net/mirlo/setup?edition=7#inicio\",\n      \"characters\": 93,\n      \"explicit_annotations\": [],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.6589354872703552,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"later\",\n      \"message_id\": \"t3:user\",\n      \"ordinal\": 2,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.381148Z\",\n      \"ref\": \"message:[\\\"later\\\",\\\"t3:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Guarda que Mirlo usa Oracle.\",\n      \"characters\": 28,\n      \"explicit_annotations\": [],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.6579774618148804,\n      \"literal_match\": false\n    },\n    {\n      \"namespace\": \"fixture\",\n      \"conversation_id\": \"later\",\n      \"message_id\": \"t2:user\",\n      \"ordinal\": 1,\n      \"role\": \"user\",\n      \"occurred_at\": \"2026-12-04T10:04:05.373476Z\",\n      \"ref\": \"message:[\\\"later\\\",\\\"t2:user\\\"]\",\n      \"location\": \"conversation\",\n      \"state\": \"source\",\n      \"source_kind\": \"message\",\n      \"excerpt\": \"Corregir: Mirlo usa PostgreSQL. La interfaz sigue azul.\",\n      \"characters\": 55,\n      \"explicit_annotations\": [\n        {\n          \"ref\": \"explicit:2\",\n          \"state\": \"active\",\n          \"quote\": \"Mirlo usa PostgreSQL.\",\n          \"replaces_id\": 1\n        }\n      ],\n      \"annotations_truncated\": false,\n      \"cosine\": 0.6567384600639343,\n      \"literal_match\": false\n    },\n    {\n      \"location\": \"library\",\n      \"row_id\": 2,\n      \"state\": \"active\",\n      \"energy\": 0.5,\n      \"original_id\": 2,\n      \"created_at\": 1796378645.2656147,\n      \"source\": null,\n      \"replaced_by\": null,\n      \"ref\": \"library:2\",\n      \"namespace\": \"fixture\",\n      \"excerpt\": \"El equipo de Mirlo tiene 64 GB de RAM del sistema.\",\n      \"characters\": 50,\n      \"source_kind\": \"fact\",\n      \"cosine\": 0.6209510564804077,\n      \"literal_match\": false\n    },\n    {\n      \"location\": \"library\",\n      \"row_id\": 1,\n      \"state\": \"active\",\n      \"energy\": 0.5,\n      \"original_id\": 1,\n      \"created_at\": 1796378645.238027,\n      \"source\": null,\n      \"replaced_by\": null,\n      \"ref\": \"library:1\",\n      \"namespace\": \"fixture\",\n      \"excerpt\": \"El motor de base de datos principal de Mirlo usa PostgreSQL.\",\n      \"characters\": 60,\n      \"source_kind\": \"fact\",\n      \"cosine\": 0.6187393069267273,\n      \"literal_match\": false\n    }\n  ],\n  \"embedding_calls\": 1,\n  \"pending_messages\": 0,\n  \"errors\": [],\n  \"elapsed_ms\": 60.52,\n  \"sufficient\": null,\n  \"policy\": \"Unverified candidates, not an answer. Historical records are never current facts; original messages are sources, not confirmed facts. Independent snapshots; no memory writes.\"\n}"
+              }
+            ],
+            "isError": false
+          }
+        }
+      ],
+      "elapsed_ms": 6150.66
+    }
+  ]
+}

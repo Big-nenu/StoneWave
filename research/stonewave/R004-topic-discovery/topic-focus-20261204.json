@@ -1,0 +1,994 @@
+{
+  "metrics": {
+    "isolated": {
+      "explicit": {
+        "correct": 12,
+        "total": 12
+      },
+      "same": {
+        "correct": 2,
+        "total": 18
+      },
+      "switch": {
+        "correct": 2,
+        "total": 6
+      },
+      "unknown": {
+        "correct": 6,
+        "total": 6
+      },
+      "wrong_active": 0,
+      "pending_known": 20
+    },
+    "carry": {
+      "explicit": {
+        "correct": 12,
+        "total": 12
+      },
+      "same": {
+        "correct": 18,
+        "total": 18
+      },
+      "switch": {
+        "correct": 0,
+        "total": 6
+      },
+      "unknown": {
+        "correct": 6,
+        "total": 6
+      },
+      "wrong_active": 6,
+      "pending_known": 0
+    },
+    "biased": {
+      "explicit": {
+        "correct": 12,
+        "total": 12
+      },
+      "same": {
+        "correct": 18,
+        "total": 18
+      },
+      "switch": {
+        "correct": 0,
+        "total": 6
+      },
+      "unknown": {
+        "correct": 6,
+        "total": 6
+      },
+      "wrong_active": 2,
+      "pending_known": 4
+    }
+  },
+  "events": [
+    {
+      "expected": "Bruma",
+      "text": "Sigamos con Bruma.",
+      "kind": "explicit",
+      "arms": {
+        "isolated": {
+          "pred": "Bruma",
+          "prior": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": "Bruma",
+          "prior": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": "Bruma",
+          "prior": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Bruma",
+      "text": "Quiero que explique por que falla el inicio de sesion.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Bruma",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Bruma",
+          "prior": "Bruma",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Bruma",
+          "prior": "Bruma",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Bruma",
+      "text": "Podemos agregar ejemplos de esto?",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Bruma",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Bruma",
+          "prior": "Bruma",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Bruma",
+          "prior": "Bruma",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Quilla",
+      "text": "Ahora necesito un agente que revise el diff antes del commit.",
+      "kind": "switch",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Bruma",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Bruma",
+          "prior": "Bruma",
+          "correct": false
+        },
+        "biased": {
+          "pred": "Bruma",
+          "prior": "Bruma",
+          "correct": false
+        }
+      }
+    },
+    {
+      "expected": "Quilla",
+      "text": "En Quilla quiero probar los permisos.",
+      "kind": "explicit",
+      "arms": {
+        "isolated": {
+          "pred": "Quilla",
+          "prior": "Bruma",
+          "correct": true
+        },
+        "carry": {
+          "pred": "Quilla",
+          "prior": "Bruma",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Quilla",
+          "prior": "Bruma",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Quilla",
+      "text": "Que muestre la ruta antes de editarla.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Quilla",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Quilla",
+          "prior": "Quilla",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Quilla",
+          "prior": "Quilla",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Quilla",
+      "text": "Trabajemos un rato en Quilla.",
+      "kind": "explicit",
+      "arms": {
+        "isolated": {
+          "pred": "Quilla",
+          "prior": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": "Quilla",
+          "prior": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": "Quilla",
+          "prior": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Quilla",
+      "text": "Necesito ver si termino la compilacion.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Quilla",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Quilla",
+          "prior": "Quilla",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Quilla",
+          "prior": "Quilla",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Quilla",
+      "text": "Y si sale un error?",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Quilla",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Quilla",
+          "prior": "Quilla",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Quilla",
+          "prior": "Quilla",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Risco",
+      "text": "Quiero calibrar el servo del robot y sus sensores.",
+      "kind": "switch",
+      "arms": {
+        "isolated": {
+          "pred": "Risco",
+          "prior": "Quilla",
+          "correct": true
+        },
+        "carry": {
+          "pred": "Quilla",
+          "prior": "Quilla",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "prior": "Quilla",
+          "correct": false
+        }
+      }
+    },
+    {
+      "expected": "Risco",
+      "text": "Regresemos a Risco.",
+      "kind": "explicit",
+      "arms": {
+        "isolated": {
+          "pred": "Risco",
+          "prior": "Risco",
+          "correct": true
+        },
+        "carry": {
+          "pred": "Risco",
+          "prior": "Quilla",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Risco",
+          "prior": "Quilla",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Risco",
+      "text": "Vamos a revisar cuanto gira la cabeza.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": "Risco",
+          "prior": "Risco",
+          "correct": true
+        },
+        "carry": {
+          "pred": "Risco",
+          "prior": "Risco",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Risco",
+          "prior": "Risco",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Salvia",
+      "text": "Abre Salvia.",
+      "kind": "explicit",
+      "arms": {
+        "isolated": {
+          "pred": "Salvia",
+          "prior": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": "Salvia",
+          "prior": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": "Salvia",
+          "prior": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Salvia",
+      "text": "Quiero sacar el costo por metro cuadrado de mano de obra.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Salvia",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Salvia",
+          "prior": "Salvia",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Salvia",
+          "prior": "Salvia",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Salvia",
+      "text": "Que lo exporte tambien.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Salvia",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Salvia",
+          "prior": "Salvia",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Salvia",
+          "prior": "Salvia",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Trigo",
+      "text": "Necesito generar sudokus con solucion unica para los alumnos.",
+      "kind": "switch",
+      "arms": {
+        "isolated": {
+          "pred": "Trigo",
+          "prior": "Salvia",
+          "correct": true
+        },
+        "carry": {
+          "pred": "Salvia",
+          "prior": "Salvia",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "prior": "Salvia",
+          "correct": false
+        }
+      }
+    },
+    {
+      "expected": "Trigo",
+      "text": "En Trigo usemos dificultad media.",
+      "kind": "explicit",
+      "arms": {
+        "isolated": {
+          "pred": "Trigo",
+          "prior": "Trigo",
+          "correct": true
+        },
+        "carry": {
+          "pred": "Trigo",
+          "prior": "Salvia",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Trigo",
+          "prior": "Salvia",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Trigo",
+      "text": "Que sean cuatro por pagina.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Trigo",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Trigo",
+          "prior": "Trigo",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Trigo",
+          "prior": "Trigo",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Trigo",
+      "text": "Hoy quiero avanzar en Trigo.",
+      "kind": "explicit",
+      "arms": {
+        "isolated": {
+          "pred": "Trigo",
+          "prior": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": "Trigo",
+          "prior": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": "Trigo",
+          "prior": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Trigo",
+      "text": "Quiero verificar que cada ejercicio tenga solucion unica.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Trigo",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Trigo",
+          "prior": "Trigo",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Trigo",
+          "prior": "Trigo",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Trigo",
+      "text": "Mañana lo imprimo.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Trigo",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Trigo",
+          "prior": "Trigo",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Trigo",
+          "prior": "Trigo",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Delta",
+      "text": "Necesito importar mi coleccion de videojuegos y caratulas.",
+      "kind": "switch",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Trigo",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Trigo",
+          "prior": "Trigo",
+          "correct": false
+        },
+        "biased": {
+          "pred": "Trigo",
+          "prior": "Trigo",
+          "correct": false
+        }
+      }
+    },
+    {
+      "expected": "Delta",
+      "text": "Abre Delta por favor.",
+      "kind": "explicit",
+      "arms": {
+        "isolated": {
+          "pred": "Delta",
+          "prior": "Trigo",
+          "correct": true
+        },
+        "carry": {
+          "pred": "Delta",
+          "prior": "Trigo",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Delta",
+          "prior": "Trigo",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Delta",
+      "text": "Ordenalos por plataforma.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Delta",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Delta",
+          "prior": "Delta",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Delta",
+          "prior": "Delta",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Risco",
+      "text": "Sigamos con Risco.",
+      "kind": "explicit",
+      "arms": {
+        "isolated": {
+          "pred": "Risco",
+          "prior": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": "Risco",
+          "prior": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": "Risco",
+          "prior": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Risco",
+      "text": "El sensor no detecta bien el obstaculo.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": "Risco",
+          "prior": "Risco",
+          "correct": true
+        },
+        "carry": {
+          "pred": "Risco",
+          "prior": "Risco",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Risco",
+          "prior": "Risco",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Risco",
+      "text": "Hay que revisar la alimentacion.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Risco",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Risco",
+          "prior": "Risco",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Risco",
+          "prior": "Risco",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Salvia",
+      "text": "Tengo que calcular precios unitarios de construccion.",
+      "kind": "switch",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Risco",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Risco",
+          "prior": "Risco",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "prior": "Risco",
+          "correct": false
+        }
+      }
+    },
+    {
+      "expected": "Salvia",
+      "text": "Ahora si, Salvia.",
+      "kind": "explicit",
+      "arms": {
+        "isolated": {
+          "pred": "Salvia",
+          "prior": "Risco",
+          "correct": true
+        },
+        "carry": {
+          "pred": "Salvia",
+          "prior": "Risco",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Salvia",
+          "prior": "Risco",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Salvia",
+      "text": "Exporta los conceptos de excavacion.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Salvia",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Salvia",
+          "prior": "Salvia",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Salvia",
+          "prior": "Salvia",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Delta",
+      "text": "Vamos a trabajar en Delta.",
+      "kind": "explicit",
+      "arms": {
+        "isolated": {
+          "pred": "Delta",
+          "prior": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": "Delta",
+          "prior": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": "Delta",
+          "prior": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Delta",
+      "text": "Quiero mostrar los descuentos de los juegos.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Delta",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Delta",
+          "prior": "Delta",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Delta",
+          "prior": "Delta",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Delta",
+      "text": "Agrega un filtro.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Delta",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Delta",
+          "prior": "Delta",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Delta",
+          "prior": "Delta",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Bruma",
+      "text": "Necesito que el asistente explique como restaurar un respaldo SQL.",
+      "kind": "switch",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Delta",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Delta",
+          "prior": "Delta",
+          "correct": false
+        },
+        "biased": {
+          "pred": null,
+          "prior": "Delta",
+          "correct": false
+        }
+      }
+    },
+    {
+      "expected": "Bruma",
+      "text": "Regresemos a Bruma.",
+      "kind": "explicit",
+      "arms": {
+        "isolated": {
+          "pred": "Bruma",
+          "prior": "Delta",
+          "correct": true
+        },
+        "carry": {
+          "pred": "Bruma",
+          "prior": "Delta",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Bruma",
+          "prior": "Delta",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": "Bruma",
+      "text": "Que explique la causa del error de autenticacion.",
+      "kind": "same",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": "Bruma",
+          "correct": false
+        },
+        "carry": {
+          "pred": "Bruma",
+          "prior": "Bruma",
+          "correct": true
+        },
+        "biased": {
+          "pred": "Bruma",
+          "prior": "Bruma",
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": null,
+      "text": "Ya esta listo el archivo.",
+      "kind": "unknown",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": null,
+      "text": "Quiero cambiar el color.",
+      "kind": "unknown",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": null,
+      "text": "Tenemos un error en el modelo local.",
+      "kind": "unknown",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": null,
+      "text": "Necesito hacer una compra en el supermercado.",
+      "kind": "unknown",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": null,
+      "text": "Que tiempo hace hoy?",
+      "kind": "unknown",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "expected": null,
+      "text": "Voy a preparar la cena.",
+      "kind": "unknown",
+      "arms": {
+        "isolated": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        },
+        "carry": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        },
+        "biased": {
+          "pred": null,
+          "prior": null,
+          "correct": true
+        }
+      }
+    }
+  ],
+  "threshold": 0.725,
+  "gap": 0.02,
+  "boost": 0.06,
+  "scope": "synthetic focus, no permanent writes"
+}

@@ -1,0 +1,611 @@
+{
+  "records": 36,
+  "questions": 10,
+  "metrics": {
+    "global": 10,
+    "oracle": 10,
+    "d1:3b": 10,
+    "nemotron-3.5-bolt:e4b": 10,
+    "gemma4:e4b-it-qat": 10
+  },
+  "discovery_metrics": {
+    "top1": 10,
+    "top3": 10,
+    "top6": 10
+  },
+  "discovery": [
+    {
+      "id": "f01",
+      "ranks": [
+        1,
+        1
+      ],
+      "best_rank": 1,
+      "similarity": 0.9145430326461792
+    },
+    {
+      "id": "f02",
+      "ranks": [
+        1,
+        1
+      ],
+      "best_rank": 1,
+      "similarity": 0.8271605968475342
+    },
+    {
+      "id": "f03",
+      "ranks": [
+        1,
+        1
+      ],
+      "best_rank": 1,
+      "similarity": 0.9045172333717346
+    },
+    {
+      "id": "f04",
+      "ranks": [
+        1,
+        2
+      ],
+      "best_rank": 1,
+      "similarity": 0.7991154789924622
+    },
+    {
+      "id": "f05",
+      "ranks": [
+        1,
+        1
+      ],
+      "best_rank": 1,
+      "similarity": 0.9036067724227905
+    },
+    {
+      "id": "f06",
+      "ranks": [
+        1,
+        3
+      ],
+      "best_rank": 1,
+      "similarity": 0.7648340463638306
+    },
+    {
+      "id": "f09",
+      "ranks": [
+        1,
+        1
+      ],
+      "best_rank": 1,
+      "similarity": 0.9109566807746887
+    },
+    {
+      "id": "f10",
+      "ranks": [
+        1,
+        2
+      ],
+      "best_rank": 1,
+      "similarity": 0.8150119185447693
+    },
+    {
+      "id": "f11",
+      "ranks": [
+        1,
+        2
+      ],
+      "best_rank": 1,
+      "similarity": 0.8865139484405518
+    },
+    {
+      "id": "f12",
+      "ranks": [
+        1,
+        1
+      ],
+      "best_rank": 1,
+      "similarity": 0.8570917844772339
+    }
+  ],
+  "rows": [
+    {
+      "id": "f01",
+      "query": "Que formato usa Loto y cuando exporta los registros?",
+      "target": [
+        "explicit:1",
+        "explicit:2"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:2",
+            "explicit:1",
+            "explicit:25"
+          ],
+          "complete": true
+        },
+        "oracle": {
+          "refs": [
+            "explicit:2",
+            "explicit:1",
+            "explicit:25"
+          ],
+          "complete": true
+        },
+        "d1:3b": {
+          "refs": [
+            "explicit:2",
+            "explicit:1",
+            "explicit:25"
+          ],
+          "complete": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "refs": [
+            "explicit:2",
+            "explicit:1",
+            "explicit:25"
+          ],
+          "complete": true
+        },
+        "gemma4:e4b-it-qat": {
+          "refs": [
+            "explicit:2",
+            "explicit:1",
+            "explicit:25"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "id": "f02",
+      "query": "Como usan HTTPS Trufa y Aliso?",
+      "target": [
+        "explicit:3",
+        "explicit:4"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:3",
+            "explicit:4",
+            "explicit:27"
+          ],
+          "complete": true
+        },
+        "oracle": {
+          "refs": [
+            "explicit:3",
+            "explicit:4",
+            "explicit:27"
+          ],
+          "complete": true
+        },
+        "d1:3b": {
+          "refs": [
+            "explicit:3",
+            "explicit:4",
+            "explicit:27"
+          ],
+          "complete": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "refs": [
+            "explicit:3",
+            "explicit:4",
+            "explicit:27"
+          ],
+          "complete": true
+        },
+        "gemma4:e4b-it-qat": {
+          "refs": [
+            "explicit:3",
+            "explicit:4",
+            "explicit:27"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "id": "f03",
+      "query": "Que sabemos del sistema operativo del servidor Loto?",
+      "target": [
+        "explicit:5",
+        "explicit:6"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:6",
+            "explicit:5",
+            "explicit:26"
+          ],
+          "complete": true
+        },
+        "oracle": {
+          "refs": [
+            "explicit:6",
+            "explicit:5",
+            "explicit:26"
+          ],
+          "complete": true
+        },
+        "d1:3b": {
+          "refs": [
+            "explicit:6",
+            "explicit:5",
+            "explicit:26"
+          ],
+          "complete": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "refs": [
+            "explicit:6",
+            "explicit:5",
+            "explicit:26"
+          ],
+          "complete": true
+        },
+        "gemma4:e4b-it-qat": {
+          "refs": [
+            "explicit:6",
+            "explicit:5",
+            "explicit:26"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "id": "f04",
+      "query": "Donde guarda Coral los mensajes y que cambio contempla?",
+      "target": [
+        "explicit:7",
+        "explicit:8"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:8",
+            "explicit:28",
+            "explicit:7"
+          ],
+          "complete": true
+        },
+        "oracle": {
+          "refs": [
+            "explicit:8",
+            "explicit:28",
+            "explicit:7"
+          ],
+          "complete": true
+        },
+        "d1:3b": {
+          "refs": [
+            "explicit:8",
+            "explicit:28",
+            "explicit:7"
+          ],
+          "complete": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "refs": [
+            "explicit:8",
+            "explicit:28",
+            "explicit:7"
+          ],
+          "complete": true
+        },
+        "gemma4:e4b-it-qat": {
+          "refs": [
+            "explicit:8",
+            "explicit:28",
+            "explicit:7"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "id": "f05",
+      "query": "Que pudo pasar con la bateria cuando se apago Arce?",
+      "target": [
+        "explicit:10",
+        "explicit:9"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:10",
+            "explicit:9",
+            "explicit:29"
+          ],
+          "complete": true
+        },
+        "oracle": {
+          "refs": [
+            "explicit:10",
+            "explicit:9",
+            "explicit:29"
+          ],
+          "complete": true
+        },
+        "d1:3b": {
+          "refs": [
+            "explicit:10",
+            "explicit:9",
+            "explicit:29"
+          ],
+          "complete": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "refs": [
+            "explicit:10",
+            "explicit:9",
+            "explicit:29"
+          ],
+          "complete": true
+        },
+        "gemma4:e4b-it-qat": {
+          "refs": [
+            "explicit:10",
+            "explicit:9",
+            "explicit:29"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "id": "f06",
+      "query": "Que editor prefiero y que editor uso para configurar el robot?",
+      "target": [
+        "explicit:11",
+        "explicit:12"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:12",
+            "explicit:11",
+            "explicit:30"
+          ],
+          "complete": true
+        },
+        "oracle": {
+          "refs": [
+            "explicit:12",
+            "explicit:11",
+            "explicit:30"
+          ],
+          "complete": true
+        },
+        "d1:3b": {
+          "refs": [
+            "explicit:12",
+            "explicit:11",
+            "explicit:30"
+          ],
+          "complete": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "refs": [
+            "explicit:12",
+            "explicit:11",
+            "explicit:30"
+          ],
+          "complete": true
+        },
+        "gemma4:e4b-it-qat": {
+          "refs": [
+            "explicit:12",
+            "explicit:11",
+            "explicit:30"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "id": "f09",
+      "query": "En que estado quedo la configuracion HTTPS de Senda?",
+      "target": [
+        "explicit:17",
+        "explicit:18"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:17",
+            "explicit:18",
+            "explicit:31"
+          ],
+          "complete": true
+        },
+        "oracle": {
+          "refs": [
+            "explicit:17",
+            "explicit:18",
+            "explicit:31"
+          ],
+          "complete": true
+        },
+        "d1:3b": {
+          "refs": [
+            "explicit:17",
+            "explicit:18",
+            "explicit:31"
+          ],
+          "complete": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "refs": [
+            "explicit:17",
+            "explicit:18",
+            "explicit:31"
+          ],
+          "complete": true
+        },
+        "gemma4:e4b-it-qat": {
+          "refs": [
+            "explicit:17",
+            "explicit:18",
+            "explicit:31"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "id": "f10",
+      "query": "Compara lo que Olmo y Nardo guardan en SQLite.",
+      "target": [
+        "explicit:19",
+        "explicit:20"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:19",
+            "explicit:20",
+            "explicit:33"
+          ],
+          "complete": true
+        },
+        "oracle": {
+          "refs": [
+            "explicit:19",
+            "explicit:20",
+            "explicit:33"
+          ],
+          "complete": true
+        },
+        "d1:3b": {
+          "refs": [
+            "explicit:19",
+            "explicit:20",
+            "explicit:33"
+          ],
+          "complete": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "refs": [
+            "explicit:19",
+            "explicit:20",
+            "explicit:33"
+          ],
+          "complete": true
+        },
+        "gemma4:e4b-it-qat": {
+          "refs": [
+            "explicit:19",
+            "explicit:20",
+            "explicit:33"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "id": "f11",
+      "query": "En que formato esta el informe Delta y se puede sacar de la red?",
+      "target": [
+        "explicit:21",
+        "explicit:22"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:21",
+            "explicit:22",
+            "explicit:35"
+          ],
+          "complete": true
+        },
+        "oracle": {
+          "refs": [
+            "explicit:21",
+            "explicit:22",
+            "explicit:35"
+          ],
+          "complete": true
+        },
+        "d1:3b": {
+          "refs": [
+            "explicit:21",
+            "explicit:22",
+            "explicit:35"
+          ],
+          "complete": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "refs": [
+            "explicit:21",
+            "explicit:22",
+            "explicit:35"
+          ],
+          "complete": true
+        },
+        "gemma4:e4b-it-qat": {
+          "refs": [
+            "explicit:21",
+            "explicit:22",
+            "explicit:35"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "id": "f12",
+      "query": "Que posible relacion hay entre el DNS y la perdida de conexion de Vela?",
+      "target": [
+        "explicit:23",
+        "explicit:24"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "explicit:24",
+            "explicit:23",
+            "explicit:36"
+          ],
+          "complete": true
+        },
+        "oracle": {
+          "refs": [
+            "explicit:24",
+            "explicit:23",
+            "explicit:36"
+          ],
+          "complete": true
+        },
+        "d1:3b": {
+          "refs": [
+            "explicit:24",
+            "explicit:23",
+            "explicit:36"
+          ],
+          "complete": true
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "refs": [
+            "explicit:24",
+            "explicit:23",
+            "explicit:36"
+          ],
+          "complete": true
+        },
+        "gemma4:e4b-it-qat": {
+          "refs": [
+            "explicit:24",
+            "explicit:23",
+            "explicit:36"
+          ],
+          "complete": true
+        }
+      }
+    }
+  ],
+  "note": "Oracle bundles saved with fixture approval; classifier links frozen from preselected pairs and evaluated in memory only. Candidate discovery evaluated separately. Not answer quality or end-to-end dreaming."
+}

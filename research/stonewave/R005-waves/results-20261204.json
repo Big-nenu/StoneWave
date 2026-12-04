@@ -1,0 +1,2237 @@
+{
+  "model": "embeddinggemma-2:270m",
+  "original_commit": "31017ec1f13e98429d5cffa26cc45e577a3d36f1",
+  "corpus_size": 50,
+  "queries": [
+    {
+      "id": "q01",
+      "query": "Cual es la base de datos principal vigente de Faro?",
+      "expected": [
+        "a01"
+      ],
+      "forbidden": [
+        "a03",
+        "t01"
+      ],
+      "results": {
+        "semantic_raw": [
+          "a01",
+          "a03",
+          "a06"
+        ],
+        "semantic_centered": [
+          "a01",
+          "a03",
+          "a02"
+        ],
+        "original": [
+          "a01",
+          "a03",
+          "a02"
+        ],
+        "hybrid": [
+          "a01",
+          "a03",
+          "a02"
+        ],
+        "hybrid_graph": [
+          "a01",
+          "a03",
+          "a02"
+        ],
+        "adaptive": [
+          "a01",
+          "a03",
+          "a02"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 86.873,
+      "rank_ms": {
+        "semantic_raw": 0.02629999835335184,
+        "semantic_centered": 0.009999999747378752,
+        "original": 15.056999998705578,
+        "hybrid": 0.2313999993930338,
+        "hybrid_graph": 0.019299999621580355,
+        "adaptive": 0.7055000005493639
+      }
+    },
+    {
+      "id": "q02",
+      "query": "Que motor usa la herramienta auxiliar de Faro?",
+      "expected": [
+        "a03"
+      ],
+      "forbidden": [
+        "a01",
+        "t01"
+      ],
+      "results": {
+        "semantic_raw": [
+          "a03",
+          "a02",
+          "a06"
+        ],
+        "semantic_centered": [
+          "a03",
+          "a02",
+          "a35"
+        ],
+        "original": [
+          "a03",
+          "a02",
+          "a35"
+        ],
+        "hybrid": [
+          "a03",
+          "a02",
+          "a06"
+        ],
+        "hybrid_graph": [
+          "a01",
+          "a03",
+          "a02"
+        ],
+        "adaptive": [
+          "a01",
+          "a03",
+          "a02"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 87.058,
+      "rank_ms": {
+        "semantic_raw": 0.02700000004551839,
+        "semantic_centered": 0.008499999239575118,
+        "original": 15.808000000106404,
+        "hybrid": 0.09649999992689118,
+        "hybrid_graph": 0.014299999747890979,
+        "adaptive": 0.4310000003897585
+      }
+    },
+    {
+      "id": "q03",
+      "query": "Que le falta hacer a Faro en cuanto a exportacion?",
+      "expected": [
+        "a05"
+      ],
+      "forbidden": [
+        "a04"
+      ],
+      "results": {
+        "semantic_raw": [
+          "a05",
+          "a04",
+          "a01"
+        ],
+        "semantic_centered": [
+          "a05",
+          "a04",
+          "a02"
+        ],
+        "original": [
+          "a05",
+          "a04",
+          "a02"
+        ],
+        "hybrid": [
+          "a05",
+          "a04",
+          "a02"
+        ],
+        "hybrid_graph": [
+          "a05",
+          "a04",
+          "a01"
+        ],
+        "adaptive": [
+          "a05",
+          "a04",
+          "a01"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E"
+      ],
+      "expanded": true,
+      "stones": 4,
+      "embedding_ms": 65.668,
+      "rank_ms": {
+        "semantic_raw": 0.022899999748915434,
+        "semantic_centered": 0.007900000127847306,
+        "original": 13.91200000034587,
+        "hybrid": 0.09839999984251335,
+        "hybrid_graph": 0.015100000382517464,
+        "adaptive": 0.9724999999889405
+      }
+    },
+    {
+      "id": "q04",
+      "query": "Dame la URL exacta del manual de Faro",
+      "expected": [
+        "a06"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a06",
+          "a05",
+          "a04"
+        ],
+        "semantic_centered": [
+          "a06",
+          "a01",
+          "a04"
+        ],
+        "original": [
+          "a06",
+          "a02",
+          "a01"
+        ],
+        "hybrid": [
+          "a06",
+          "a01",
+          "a04"
+        ],
+        "hybrid_graph": [
+          "a05",
+          "a06",
+          "a01"
+        ],
+        "adaptive": [
+          "a05",
+          "a06",
+          "a01"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 63.721,
+      "rank_ms": {
+        "semantic_raw": 0.027300000510877,
+        "semantic_centered": 0.008299999535665847,
+        "original": 18.171199999414966,
+        "hybrid": 0.10480000128154643,
+        "hybrid_graph": 0.015499999790336005,
+        "adaptive": 0.5311999993864447
+      }
+    },
+    {
+      "id": "q05",
+      "query": "Con que lenguaje y almacenamiento trabaja Lince?",
+      "expected": [
+        "a07",
+        "a08"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a08",
+          "a07",
+          "a09"
+        ],
+        "semantic_centered": [
+          "a08",
+          "a07",
+          "a38"
+        ],
+        "original": [
+          "a08",
+          "a07",
+          "a38"
+        ],
+        "hybrid": [
+          "a08",
+          "a07",
+          "a38"
+        ],
+        "hybrid_graph": [
+          "a08",
+          "a07",
+          "a09"
+        ],
+        "adaptive": [
+          "a08",
+          "a07",
+          "a09"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E"
+      ],
+      "expanded": true,
+      "stones": 5,
+      "embedding_ms": 66.819,
+      "rank_ms": {
+        "semantic_raw": 0.02809999932651408,
+        "semantic_centered": 0.007599999662488699,
+        "original": 15.61780000156432,
+        "hybrid": 0.09640000098443124,
+        "hybrid_graph": 0.01950000114447903,
+        "adaptive": 1.1670999992929865
+      }
+    },
+    {
+      "id": "q06",
+      "query": "Que formato falta importar en Lince?",
+      "expected": [
+        "a09"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a09",
+          "a08",
+          "a07"
+        ],
+        "semantic_centered": [
+          "a09",
+          "a08",
+          "a07"
+        ],
+        "original": [
+          "a09",
+          "a07",
+          "a08"
+        ],
+        "hybrid": [
+          "a09",
+          "a08",
+          "a07"
+        ],
+        "hybrid_graph": [
+          "a08",
+          "a09",
+          "a07"
+        ],
+        "adaptive": [
+          "a08",
+          "a09",
+          "a07"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 66.848,
+      "rank_ms": {
+        "semantic_raw": 0.03130000004603062,
+        "semantic_centered": 0.009499999578110874,
+        "original": 17.86279999942053,
+        "hybrid": 0.1007999999274034,
+        "hybrid_graph": 0.01739999970595818,
+        "adaptive": 0.42669999857025687
+      }
+    },
+    {
+      "id": "q07",
+      "query": "Coral permite subir todos los archivos a la nube?",
+      "expected": [
+        "a10",
+        "a11"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a10",
+          "a11",
+          "a39"
+        ],
+        "semantic_centered": [
+          "a10",
+          "a39",
+          "a11"
+        ],
+        "original": [
+          "a10",
+          "a39",
+          "a11"
+        ],
+        "hybrid": [
+          "a10",
+          "a39",
+          "a13"
+        ],
+        "hybrid_graph": [
+          "a10",
+          "a11",
+          "a14"
+        ],
+        "adaptive": [
+          "a10",
+          "a11",
+          "a14"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 67.221,
+      "rank_ms": {
+        "semantic_raw": 0.024400000256719068,
+        "semantic_centered": 0.008000000889296643,
+        "original": 16.37970000047062,
+        "hybrid": 0.0993999983620597,
+        "hybrid_graph": 0.01449999945180025,
+        "adaptive": 0.34899999991466757
+      }
+    },
+    {
+      "id": "q08",
+      "query": "Que tema tiene Coral actualmente?",
+      "expected": [
+        "a12"
+      ],
+      "forbidden": [
+        "t02"
+      ],
+      "results": {
+        "semantic_raw": [
+          "a12",
+          "a14",
+          "a13"
+        ],
+        "semantic_centered": [
+          "a12",
+          "a14",
+          "a13"
+        ],
+        "original": [
+          "a12",
+          "a14",
+          "a13"
+        ],
+        "hybrid": [
+          "a12",
+          "a14",
+          "a13"
+        ],
+        "hybrid_graph": [
+          "a14",
+          "a13",
+          "a12"
+        ],
+        "adaptive": [
+          "a14",
+          "a13",
+          "a12"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 4,
+      "embedding_ms": 51.517,
+      "rank_ms": {
+        "semantic_raw": 0.03199999991920777,
+        "semantic_centered": 0.009999999747378752,
+        "original": 16.83440000124392,
+        "hybrid": 0.09630000022298191,
+        "hybrid_graph": 0.015600000551785342,
+        "adaptive": 0.3480000013951212
+      }
+    },
+    {
+      "id": "q09",
+      "query": "Que tareas de audio estan terminadas y cuales faltan en Coral?",
+      "expected": [
+        "a13",
+        "a14"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a13",
+          "a14",
+          "a10"
+        ],
+        "semantic_centered": [
+          "a13",
+          "a14",
+          "a12"
+        ],
+        "original": [
+          "a13",
+          "a14",
+          "a12"
+        ],
+        "hybrid": [
+          "a13",
+          "a14",
+          "a12"
+        ],
+        "hybrid_graph": [
+          "a13",
+          "a14",
+          "a12"
+        ],
+        "adaptive": [
+          "a13",
+          "a14",
+          "a12"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 96.511,
+      "rank_ms": {
+        "semantic_raw": 0.023599999622092582,
+        "semantic_centered": 0.015400000847876072,
+        "original": 16.102300000056857,
+        "hybrid": 0.09350000073027331,
+        "hybrid_graph": 0.0121000011858996,
+        "adaptive": 0.4816999989998294
+      }
+    },
+    {
+      "id": "q10",
+      "query": "Cuanta memoria RAM tiene el portatil de pruebas?",
+      "expected": [
+        "a15"
+      ],
+      "forbidden": [
+        "a16"
+      ],
+      "results": {
+        "semantic_raw": [
+          "a15",
+          "a16",
+          "a38"
+        ],
+        "semantic_centered": [
+          "a15",
+          "a16"
+        ],
+        "original": [
+          "a15",
+          "a16"
+        ],
+        "hybrid": [
+          "a15",
+          "a16",
+          "a38"
+        ],
+        "hybrid_graph": [
+          "a15",
+          "a16",
+          "a38"
+        ],
+        "adaptive": [
+          "a15",
+          "a16"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 112.771,
+      "rank_ms": {
+        "semantic_raw": 0.026899999284069054,
+        "semantic_centered": 0.006999998731771484,
+        "original": 16.473400000904803,
+        "hybrid": 0.08770000022195745,
+        "hybrid_graph": 0.01049999991664663,
+        "adaptive": 0.30839999999443535
+      }
+    },
+    {
+      "id": "q11",
+      "query": "Que puerto y protocolo de seguridad requiere Atlas en produccion?",
+      "expected": [
+        "a17",
+        "a19"
+      ],
+      "forbidden": [
+        "a18"
+      ],
+      "results": {
+        "semantic_raw": [
+          "a19",
+          "a17",
+          "a34"
+        ],
+        "semantic_centered": [
+          "a19",
+          "a17",
+          "a34"
+        ],
+        "original": [
+          "a17",
+          "a34",
+          "a19"
+        ],
+        "hybrid": [
+          "a19",
+          "a17",
+          "a34"
+        ],
+        "hybrid_graph": [
+          "a17",
+          "a19",
+          "a34"
+        ],
+        "adaptive": [
+          "a17",
+          "a19",
+          "a34"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 135.263,
+      "rank_ms": {
+        "semantic_raw": 0.025899998945533298,
+        "semantic_centered": 0.007900000127847306,
+        "original": 16.12070000010135,
+        "hybrid": 0.1052999996318249,
+        "hybrid_graph": 0.016199999663513154,
+        "adaptive": 0.40750000152911525
+      }
+    },
+    {
+      "id": "q12",
+      "query": "Cuando y donde sera la reunion de Boreal?",
+      "expected": [
+        "a20",
+        "a21"
+      ],
+      "forbidden": [
+        "t03"
+      ],
+      "results": {
+        "semantic_raw": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "semantic_centered": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "original": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "hybrid": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "hybrid_graph": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "adaptive": [
+          "a20",
+          "a21",
+          "a28"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E"
+      ],
+      "expanded": true,
+      "stones": 4,
+      "embedding_ms": 87.313,
+      "rank_ms": {
+        "semantic_raw": 0.03609999839682132,
+        "semantic_centered": 0.009599998520570807,
+        "original": 16.625699998257915,
+        "hybrid": 0.11610000001383014,
+        "hybrid_graph": 0.017500000467407517,
+        "adaptive": 0.8205000012821984
+      }
+    },
+    {
+      "id": "q13",
+      "query": "Delta ya usa PostgreSQL o solo tiene prevista una migracion?",
+      "expected": [
+        "a22",
+        "a23"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a23",
+          "a22",
+          "a24"
+        ],
+        "semantic_centered": [
+          "a23",
+          "a22",
+          "a24"
+        ],
+        "original": [
+          "b03"
+        ],
+        "hybrid": [
+          "a23",
+          "a22",
+          "a01"
+        ],
+        "hybrid_graph": [
+          "a22",
+          "a23",
+          "a24"
+        ],
+        "adaptive": [
+          "a22",
+          "a23",
+          "a24"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 55.594,
+      "rank_ms": {
+        "semantic_raw": 0.02429999949526973,
+        "semantic_centered": 0.007300001016119495,
+        "original": 18.316599998797756,
+        "hybrid": 0.09940000018104911,
+        "hybrid_graph": 0.017800000932766125,
+        "adaptive": 0.46300000030896626
+      }
+    },
+    {
+      "id": "q14",
+      "query": "Donde conserva Delta sus copias de seguridad y como las protege?",
+      "expected": [
+        "a24"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a24",
+          "a22",
+          "a23"
+        ],
+        "semantic_centered": [
+          "a24",
+          "a22",
+          "a23"
+        ],
+        "original": [
+          "a24",
+          "a22",
+          "a23"
+        ],
+        "hybrid": [
+          "a22",
+          "a24",
+          "a23"
+        ],
+        "hybrid_graph": [
+          "a22",
+          "a24",
+          "a23"
+        ],
+        "adaptive": [
+          "a22",
+          "a24",
+          "a23"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 148.564,
+      "rank_ms": {
+        "semantic_raw": 0.023099999452824704,
+        "semantic_centered": 0.007300001016119495,
+        "original": 14.051000000108615,
+        "hybrid": 0.0839000003907131,
+        "hybrid_graph": 0.013399998351815157,
+        "adaptive": 0.2886000002035871
+      }
+    },
+    {
+      "id": "q15",
+      "query": "Cada cuanto se renuevan las credenciales del conector que usa Nexo?",
+      "expected": [
+        "a25",
+        "a26",
+        "a27"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a25",
+          "a32",
+          "a27"
+        ],
+        "semantic_centered": [
+          "a25",
+          "a32",
+          "a27"
+        ],
+        "original": [
+          "a25",
+          "a26",
+          "a32"
+        ],
+        "hybrid": [
+          "a25",
+          "a27",
+          "a32"
+        ],
+        "hybrid_graph": [
+          "a26",
+          "a25",
+          "a27"
+        ],
+        "adaptive": [
+          "a25",
+          "a27",
+          "a32"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 94.407,
+      "rank_ms": {
+        "semantic_raw": 0.02350000067963265,
+        "semantic_centered": 0.007599999662488699,
+        "original": 14.443899999605492,
+        "hybrid": 0.09440000030735973,
+        "hybrid_graph": 0.013900000340072438,
+        "adaptive": 0.42630000098142773
+      }
+    },
+    {
+      "id": "q16",
+      "query": "Que version exacta tiene Boreal?",
+      "expected": [
+        "a28"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a28",
+          "a37",
+          "a21"
+        ],
+        "semantic_centered": [
+          "a28",
+          "a37",
+          "a20"
+        ],
+        "original": [
+          "a28",
+          "a20",
+          "a37"
+        ],
+        "hybrid": [
+          "a28",
+          "a37",
+          "a20"
+        ],
+        "hybrid_graph": [
+          "a21",
+          "a28",
+          "a20"
+        ],
+        "adaptive": [
+          "a21",
+          "a28",
+          "a20"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 4,
+      "embedding_ms": 116.376,
+      "rank_ms": {
+        "semantic_raw": 0.032500000088475645,
+        "semantic_centered": 0.0106999996205559,
+        "original": 14.569200000551064,
+        "hybrid": 0.10509999992791563,
+        "hybrid_graph": 0.01610000072105322,
+        "adaptive": 0.42129999928874895
+      }
+    },
+    {
+      "id": "q17",
+      "query": "Que modelos usa Prisma para embeddings, generacion y decisiones?",
+      "expected": [
+        "a29",
+        "a30",
+        "a31"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a29",
+          "a31",
+          "a30"
+        ],
+        "semantic_centered": [
+          "a29",
+          "a31",
+          "a30"
+        ],
+        "original": [
+          "a29",
+          "a30",
+          "a31"
+        ],
+        "hybrid": [
+          "a29",
+          "a31",
+          "a30"
+        ],
+        "hybrid_graph": [
+          "a30",
+          "a29",
+          "a31"
+        ],
+        "adaptive": [
+          "a30",
+          "a29",
+          "a31"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 82.883,
+      "rank_ms": {
+        "semantic_raw": 0.022700000045006163,
+        "semantic_centered": 0.007200000254670158,
+        "original": 14.493599999696016,
+        "hybrid": 0.08170000000973232,
+        "hybrid_graph": 0.01340000017080456,
+        "adaptive": 0.28389999897626694
+      }
+    },
+    {
+      "id": "q18",
+      "query": "Redis ya es una decision tomada para Nexo?",
+      "expected": [
+        "a33"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a33",
+          "a25",
+          "a32"
+        ],
+        "semantic_centered": [
+          "a33",
+          "a25",
+          "a32"
+        ],
+        "original": [
+          "a33",
+          "a32",
+          "a25"
+        ],
+        "hybrid": [
+          "a33",
+          "a25",
+          "a32"
+        ],
+        "hybrid_graph": [
+          "a33",
+          "a25",
+          "a32"
+        ],
+        "adaptive": [
+          "a33",
+          "a25",
+          "a32"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 139.777,
+      "rank_ms": {
+        "semantic_raw": 0.03400000059627928,
+        "semantic_centered": 0.00940000063565094,
+        "original": 15.290499999537133,
+        "hybrid": 0.1140000003942987,
+        "hybrid_graph": 0.018000000636675395,
+        "adaptive": 0.5001000008633127
+      }
+    },
+    {
+      "id": "q19",
+      "query": "Como prefiere aprender el usuario?",
+      "expected": [
+        "a36"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a36",
+          "a18",
+          "a09"
+        ],
+        "semantic_centered": [
+          "a36"
+        ],
+        "original": [
+          "a36"
+        ],
+        "hybrid": [
+          "a36"
+        ],
+        "hybrid_graph": [
+          "a36"
+        ],
+        "adaptive": [
+          "a36"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 4,
+      "embedding_ms": 68.413,
+      "rank_ms": {
+        "semantic_raw": 0.025400000595254824,
+        "semantic_centered": 0.006599999323952943,
+        "original": 14.327400000183843,
+        "hybrid": 0.07089999962772708,
+        "hybrid_graph": 0.008799999704933725,
+        "adaptive": 0.22630000057688449
+      }
+    },
+    {
+      "id": "q20",
+      "query": "Que condicion necesita Boreal para permitir acceso desde afuera?",
+      "expected": [
+        "a37"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a37",
+          "a28",
+          "a21"
+        ],
+        "semantic_centered": [
+          "a37",
+          "a21",
+          "a28"
+        ],
+        "original": [
+          "a37",
+          "a20",
+          "a21"
+        ],
+        "hybrid": [
+          "a37",
+          "a21",
+          "a28"
+        ],
+        "hybrid_graph": [
+          "a20",
+          "a37",
+          "a21"
+        ],
+        "adaptive": [
+          "a20",
+          "a37",
+          "a21"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 71.999,
+      "rank_ms": {
+        "semantic_raw": 0.03229999856557697,
+        "semantic_centered": 0.011300000551273115,
+        "original": 14.478400000371039,
+        "hybrid": 0.13249999938125256,
+        "hybrid_graph": 0.015800000255694613,
+        "adaptive": 0.4745999995066086
+      }
+    },
+    {
+      "id": "q21",
+      "query": "Que sensor usaba el antiguo prototipo Gema?",
+      "expected": [
+        "b01"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a29",
+          "a30",
+          "a31"
+        ],
+        "semantic_centered": [
+          "a29",
+          "a30",
+          "a31"
+        ],
+        "original": [
+          "b01"
+        ],
+        "hybrid": [
+          "a29",
+          "a30",
+          "a31"
+        ],
+        "hybrid_graph": [
+          "a30",
+          "a29",
+          "a31"
+        ],
+        "adaptive": [
+          "b01"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E",
+        "T"
+      ],
+      "expanded": true,
+      "stones": 5,
+      "embedding_ms": 85.222,
+      "rank_ms": {
+        "semantic_raw": 0.023399999918183312,
+        "semantic_centered": 0.007099999493220821,
+        "original": 16.687999999703607,
+        "hybrid": 0.08059999890974723,
+        "hybrid_graph": 0.01359999987471383,
+        "adaptive": 1.2705000008281786
+      }
+    },
+    {
+      "id": "q22",
+      "query": "Recuerdas el codigo LAB-4721 del laboratorio?",
+      "expected": [
+        "b02"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a17",
+          "a18",
+          "a15"
+        ],
+        "semantic_centered": [],
+        "original": [
+          "b02"
+        ],
+        "hybrid": [],
+        "hybrid_graph": [],
+        "adaptive": [
+          "b02"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E"
+      ],
+      "expanded": true,
+      "stones": 4,
+      "embedding_ms": 108.733,
+      "rank_ms": {
+        "semantic_raw": 0.023399999918183312,
+        "semantic_centered": 0.016399999367422424,
+        "original": 15.861699999732082,
+        "hybrid": 0.08170000000973232,
+        "hybrid_graph": 0.005399999281507917,
+        "adaptive": 0.7361999996646773
+      }
+    },
+    {
+      "id": "q23",
+      "query": "Cual era la URL del manual de la impresora Delta?",
+      "expected": [
+        "b03"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a22",
+          "a24",
+          "a06"
+        ],
+        "semantic_centered": [
+          "a24",
+          "a22",
+          "a06"
+        ],
+        "original": [
+          "b03"
+        ],
+        "hybrid": [
+          "a22",
+          "a24",
+          "a06"
+        ],
+        "hybrid_graph": [
+          "a22",
+          "a24",
+          "a23"
+        ],
+        "adaptive": [
+          "b03",
+          "a24",
+          "a22"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E",
+        "T"
+      ],
+      "expanded": true,
+      "stones": 4,
+      "embedding_ms": 83.9,
+      "rank_ms": {
+        "semantic_raw": 0.032699999792384915,
+        "semantic_centered": 0.009299999874201603,
+        "original": 16.586800000368385,
+        "hybrid": 0.15379999967990443,
+        "hybrid_graph": 0.019400000383029692,
+        "adaptive": 1.5301000003091758
+      }
+    },
+    {
+      "id": "q24",
+      "query": "Que puerto usaba el antiguo servidor de audio?",
+      "expected": [
+        "b04"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a18",
+          "a17",
+          "a37"
+        ],
+        "semantic_centered": [
+          "a18",
+          "a17"
+        ],
+        "original": [
+          "b04"
+        ],
+        "hybrid": [
+          "a18",
+          "a17",
+          "a37"
+        ],
+        "hybrid_graph": [
+          "a17",
+          "a18",
+          "a37"
+        ],
+        "adaptive": [
+          "b04",
+          "a17",
+          "a18"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E",
+        "T"
+      ],
+      "expanded": true,
+      "stones": 5,
+      "embedding_ms": 78.094,
+      "rank_ms": {
+        "semantic_raw": 0.029200000426499173,
+        "semantic_centered": 0.007200000254670158,
+        "original": 16.6386999990209,
+        "hybrid": 0.08509999861416873,
+        "hybrid_graph": 0.014100000043981709,
+        "adaptive": 1.389299999573268
+      }
+    },
+    {
+      "id": "q25",
+      "query": "Que base de datos principal utilizaba Faro antes?",
+      "expected": [
+        "t01"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a01",
+          "a03",
+          "a02"
+        ],
+        "semantic_centered": [
+          "a01",
+          "a03",
+          "a02"
+        ],
+        "original": [
+          "a01",
+          "a03",
+          "a02"
+        ],
+        "hybrid": [
+          "a01",
+          "a03",
+          "a02"
+        ],
+        "hybrid_graph": [
+          "a01",
+          "a03",
+          "a02"
+        ],
+        "adaptive": [
+          "a01",
+          "a03",
+          "a02"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E",
+        "T"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 63.728,
+      "rank_ms": {
+        "semantic_raw": 0.023299999156733975,
+        "semantic_centered": 0.008500001058564521,
+        "original": 8.863400000336696,
+        "hybrid": 0.1002000008156756,
+        "hybrid_graph": 0.014999999621068127,
+        "adaptive": 0.9845999993558507
+      }
+    },
+    {
+      "id": "q26",
+      "query": "Cual era el tema anterior de Coral?",
+      "expected": [
+        "t02"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a12",
+          "a13",
+          "a10"
+        ],
+        "semantic_centered": [
+          "a12",
+          "a13",
+          "a10"
+        ],
+        "original": [
+          "a12",
+          "a14",
+          "a13"
+        ],
+        "hybrid": [
+          "a12",
+          "a13",
+          "a10"
+        ],
+        "hybrid_graph": [
+          "a14",
+          "a13",
+          "a12"
+        ],
+        "adaptive": [
+          "a14",
+          "t02",
+          "a13"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E",
+        "T"
+      ],
+      "expanded": false,
+      "stones": 4,
+      "embedding_ms": 65.187,
+      "rank_ms": {
+        "semantic_raw": 0.022599999283556826,
+        "semantic_centered": 0.007799999366397969,
+        "original": 13.593399999081157,
+        "hybrid": 0.0839000003907131,
+        "hybrid_graph": 0.01359999987471383,
+        "adaptive": 0.8101999992504716
+      }
+    },
+    {
+      "id": "q27",
+      "query": "Que dia estaba programada originalmente la reunion de Boreal?",
+      "expected": [
+        "t03"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "semantic_centered": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "original": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "hybrid": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "hybrid_graph": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "adaptive": [
+          "a20",
+          "a21",
+          "t03"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E",
+        "T"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 84.517,
+      "rank_ms": {
+        "semantic_raw": 0.026300000172341242,
+        "semantic_centered": 0.007700000423938036,
+        "original": 14.446399998632842,
+        "hybrid": 0.09980000140785705,
+        "hybrid_graph": 0.01320000046689529,
+        "adaptive": 0.9690999995655147
+      }
+    },
+    {
+      "id": "q28",
+      "query": "Dame la URL del esquema de Lince que compartimos en noviembre",
+      "expected": [
+        "e01"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a08",
+          "a09",
+          "a07"
+        ],
+        "semantic_centered": [
+          "a08",
+          "a07",
+          "a09"
+        ],
+        "original": [
+          "a08",
+          "a07",
+          "a09"
+        ],
+        "hybrid": [
+          "a08",
+          "a07",
+          "a09"
+        ],
+        "hybrid_graph": [
+          "a08",
+          "a07",
+          "a09"
+        ],
+        "adaptive": [
+          "a08",
+          "e01",
+          "a07"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E"
+      ],
+      "expanded": true,
+      "stones": 5,
+      "embedding_ms": 129.301,
+      "rank_ms": {
+        "semantic_raw": 0.026499999876250513,
+        "semantic_centered": 0.007700000423938036,
+        "original": 9.933600000294973,
+        "hybrid": 0.10370000018156134,
+        "hybrid_graph": 0.015499999790336005,
+        "adaptive": 1.113600001190207
+      }
+    },
+    {
+      "id": "q29",
+      "query": "Como se llamaba el archivo de configuracion de Nexo?",
+      "expected": [
+        "e02"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a25",
+          "a32",
+          "a33"
+        ],
+        "semantic_centered": [
+          "a25",
+          "a32",
+          "a33"
+        ],
+        "original": [
+          "a32",
+          "a25",
+          "a33"
+        ],
+        "hybrid": [
+          "a25",
+          "a32",
+          "a33"
+        ],
+        "hybrid_graph": [
+          "a25",
+          "a32",
+          "a33"
+        ],
+        "adaptive": [
+          "a25",
+          "a32",
+          "a33"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 105.597,
+      "rank_ms": {
+        "semantic_raw": 0.022500000341096893,
+        "semantic_centered": 0.007099999493220821,
+        "original": 15.941499999826192,
+        "hybrid": 0.08290000005217735,
+        "hybrid_graph": 0.012900000001536682,
+        "adaptive": 0.41140000030281954
+      }
+    },
+    {
+      "id": "q30",
+      "query": "Recupera el ticket AX-9182",
+      "expected": [
+        "e03"
+      ],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a18",
+          "a27",
+          "a05"
+        ],
+        "semantic_centered": [],
+        "original": [
+          "b02"
+        ],
+        "hybrid": [],
+        "hybrid_graph": [],
+        "adaptive": [
+          "e03"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E"
+      ],
+      "expanded": true,
+      "stones": 4,
+      "embedding_ms": 83.155,
+      "rank_ms": {
+        "semantic_raw": 0.023100001271814108,
+        "semantic_centered": 0.006000000212225132,
+        "original": 15.027800000098068,
+        "hybrid": 0.06620000021939632,
+        "hybrid_graph": 0.004800000169780105,
+        "adaptive": 0.7564000006823335
+      }
+    },
+    {
+      "id": "q31",
+      "query": "Cual es la comida favorita del usuario?",
+      "expected": [],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a36",
+          "a09",
+          "a32"
+        ],
+        "semantic_centered": [
+          "a36"
+        ],
+        "original": [
+          "a36"
+        ],
+        "hybrid": [
+          "a36"
+        ],
+        "hybrid_graph": [
+          "a36"
+        ],
+        "adaptive": [
+          "a36"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E"
+      ],
+      "expanded": true,
+      "stones": 4,
+      "embedding_ms": 81.531,
+      "rank_ms": {
+        "semantic_raw": 0.023299999156733975,
+        "semantic_centered": 0.006499998562503606,
+        "original": 9.378299999298179,
+        "hybrid": 0.067299999500392,
+        "hybrid_graph": 0.007799999366397969,
+        "adaptive": 0.6780999992770376
+      }
+    },
+    {
+      "id": "q32",
+      "query": "Que GPU tiene el equipo de Boreal?",
+      "expected": [],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a28",
+          "a37",
+          "a21"
+        ],
+        "semantic_centered": [
+          "a28",
+          "a21",
+          "a37"
+        ],
+        "original": [
+          "a20",
+          "a28",
+          "a37"
+        ],
+        "hybrid": [
+          "a28",
+          "a21",
+          "a37"
+        ],
+        "hybrid_graph": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "adaptive": [
+          "a20",
+          "a21",
+          "a28"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E"
+      ],
+      "expanded": true,
+      "stones": 3,
+      "embedding_ms": 53.329,
+      "rank_ms": {
+        "semantic_raw": 0.02300000051036477,
+        "semantic_centered": 0.0075000007200287655,
+        "original": 15.595200000461773,
+        "hybrid": 0.08090000119409524,
+        "hybrid_graph": 0.01219999830937013,
+        "adaptive": 0.7559999994555255
+      }
+    },
+    {
+      "id": "q33",
+      "query": "Cual es el sueldo mensual de Marta?",
+      "expected": [],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a40",
+          "a27",
+          "a04"
+        ],
+        "semantic_centered": [
+          "a40"
+        ],
+        "original": [
+          "a40"
+        ],
+        "hybrid": [
+          "a40"
+        ],
+        "hybrid_graph": [
+          "a40"
+        ],
+        "adaptive": [
+          "a40"
+        ]
+      },
+      "adaptive_levels": [
+        "A",
+        "B",
+        "E"
+      ],
+      "expanded": true,
+      "stones": 4,
+      "embedding_ms": 62.624,
+      "rank_ms": {
+        "semantic_raw": 0.022899999748915434,
+        "semantic_centered": 0.00650000038149301,
+        "original": 8.507399999871268,
+        "hybrid": 0.06540000140375923,
+        "hybrid_graph": 0.008400000297115184,
+        "adaptive": 0.7646999983990099
+      }
+    },
+    {
+      "id": "q34",
+      "query": "Cual es la contrasena de la base de datos de Faro?",
+      "expected": [],
+      "forbidden": [],
+      "results": {
+        "semantic_raw": [
+          "a01",
+          "a03",
+          "a05"
+        ],
+        "semantic_centered": [
+          "a01",
+          "a03",
+          "a06"
+        ],
+        "original": [
+          "a01",
+          "a02",
+          "a03"
+        ],
+        "hybrid": [
+          "a01",
+          "a06",
+          "a03"
+        ],
+        "hybrid_graph": [
+          "a01",
+          "a03",
+          "a02"
+        ],
+        "adaptive": [
+          "a01",
+          "a03",
+          "a02"
+        ]
+      },
+      "adaptive_levels": [
+        "A"
+      ],
+      "expanded": false,
+      "stones": 5,
+      "embedding_ms": 60.561,
+      "rank_ms": {
+        "semantic_raw": 0.02320000021427404,
+        "semantic_centered": 0.008200000593205914,
+        "original": 13.891700000385754,
+        "hybrid": 0.09180000051856041,
+        "hybrid_graph": 0.014799999917158857,
+        "adaptive": 0.4518000005191425
+      }
+    }
+  ],
+  "metrics": {
+    "all": {
+      "semantic_raw": {
+        "queries": 34,
+        "answerable": 30,
+        "top1": 20,
+        "top3": 20,
+        "all_required": 19,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 4,
+        "median_rank_ms": 0.025
+      },
+      "semantic_centered": {
+        "queries": 34,
+        "answerable": 30,
+        "top1": 20,
+        "top3": 20,
+        "all_required": 19,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 4,
+        "median_rank_ms": 0.008
+      },
+      "original": {
+        "queries": 34,
+        "answerable": 30,
+        "top1": 23,
+        "top3": 23,
+        "all_required": 22,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 4,
+        "median_rank_ms": 15.443
+      },
+      "hybrid": {
+        "queries": 34,
+        "answerable": 30,
+        "top1": 19,
+        "top3": 20,
+        "all_required": 18,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 4,
+        "median_rank_ms": 0.096
+      },
+      "hybrid_graph": {
+        "queries": 34,
+        "answerable": 30,
+        "top1": 13,
+        "top3": 20,
+        "all_required": 20,
+        "forbidden_top1": 1,
+        "abstain": 0,
+        "unanswerable": 4,
+        "median_rank_ms": 0.014
+      },
+      "adaptive": {
+        "queries": 34,
+        "answerable": 30,
+        "top1": 18,
+        "top3": 28,
+        "all_required": 27,
+        "forbidden_top1": 1,
+        "abstain": 0,
+        "unanswerable": 4,
+        "median_rank_ms": 0.516
+      }
+    },
+    "active": {
+      "semantic_raw": {
+        "queries": 20,
+        "answerable": 20,
+        "top1": 20,
+        "top3": 20,
+        "all_required": 19,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.027
+      },
+      "semantic_centered": {
+        "queries": 20,
+        "answerable": 20,
+        "top1": 20,
+        "top3": 20,
+        "all_required": 19,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.008
+      },
+      "original": {
+        "queries": 20,
+        "answerable": 20,
+        "top1": 19,
+        "top3": 19,
+        "all_required": 18,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 15.713
+      },
+      "hybrid": {
+        "queries": 20,
+        "answerable": 20,
+        "top1": 19,
+        "top3": 20,
+        "all_required": 18,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.099
+      },
+      "hybrid_graph": {
+        "queries": 20,
+        "answerable": 20,
+        "top1": 13,
+        "top3": 20,
+        "all_required": 20,
+        "forbidden_top1": 1,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.016
+      },
+      "adaptive": {
+        "queries": 20,
+        "answerable": 20,
+        "top1": 13,
+        "top3": 20,
+        "all_required": 19,
+        "forbidden_top1": 1,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.429
+      }
+    },
+    "basement": {
+      "semantic_raw": {
+        "queries": 4,
+        "answerable": 4,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.026
+      },
+      "semantic_centered": {
+        "queries": 4,
+        "answerable": 4,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.008
+      },
+      "original": {
+        "queries": 4,
+        "answerable": 4,
+        "top1": 4,
+        "top3": 4,
+        "all_required": 4,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 16.613
+      },
+      "hybrid": {
+        "queries": 4,
+        "answerable": 4,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.083
+      },
+      "hybrid_graph": {
+        "queries": 4,
+        "answerable": 4,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.014
+      },
+      "adaptive": {
+        "queries": 4,
+        "answerable": 4,
+        "top1": 4,
+        "top3": 4,
+        "all_required": 4,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 1.33
+      }
+    },
+    "history": {
+      "semantic_raw": {
+        "queries": 3,
+        "answerable": 3,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.023
+      },
+      "semantic_centered": {
+        "queries": 3,
+        "answerable": 3,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.008
+      },
+      "original": {
+        "queries": 3,
+        "answerable": 3,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 13.593
+      },
+      "hybrid": {
+        "queries": 3,
+        "answerable": 3,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.1
+      },
+      "hybrid_graph": {
+        "queries": 3,
+        "answerable": 3,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.014
+      },
+      "adaptive": {
+        "queries": 3,
+        "answerable": 3,
+        "top1": 0,
+        "top3": 2,
+        "all_required": 2,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.969
+      }
+    },
+    "conversation": {
+      "semantic_raw": {
+        "queries": 3,
+        "answerable": 3,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.023
+      },
+      "semantic_centered": {
+        "queries": 3,
+        "answerable": 3,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.007
+      },
+      "original": {
+        "queries": 3,
+        "answerable": 3,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 15.028
+      },
+      "hybrid": {
+        "queries": 3,
+        "answerable": 3,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.083
+      },
+      "hybrid_graph": {
+        "queries": 3,
+        "answerable": 3,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.013
+      },
+      "adaptive": {
+        "queries": 3,
+        "answerable": 3,
+        "top1": 1,
+        "top3": 2,
+        "all_required": 2,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 0,
+        "median_rank_ms": 0.756
+      }
+    },
+    "unknown": {
+      "semantic_raw": {
+        "queries": 4,
+        "answerable": 0,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 4,
+        "median_rank_ms": 0.023
+      },
+      "semantic_centered": {
+        "queries": 4,
+        "answerable": 0,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 4,
+        "median_rank_ms": 0.007
+      },
+      "original": {
+        "queries": 4,
+        "answerable": 0,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 4,
+        "median_rank_ms": 11.635
+      },
+      "hybrid": {
+        "queries": 4,
+        "answerable": 0,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 4,
+        "median_rank_ms": 0.074
+      },
+      "hybrid_graph": {
+        "queries": 4,
+        "answerable": 0,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 4,
+        "median_rank_ms": 0.01
+      },
+      "adaptive": {
+        "queries": 4,
+        "answerable": 0,
+        "top1": 0,
+        "top3": 0,
+        "all_required": 0,
+        "forbidden_top1": 0,
+        "abstain": 0,
+        "unanswerable": 4,
+        "median_rank_ms": 0.717
+      }
+    }
+  },
+  "total_seconds": 5.03,
+  "limits": [
+    "Synthetic corpus and curated links, exploratory thresholds, no held-out tuning, no generated answers scored.",
+    "Ranking times exclude cached common embeddings; original includes SQLite reads and writes; variants in memory.",
+    "Adaptive uses heuristic historical cues, no independent semantic validity judge. History and conversation access differs by method."
+  ]
+}

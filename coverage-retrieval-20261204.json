@@ -1,0 +1,4883 @@
+{
+  "packets": [
+    {
+      "id": "k01",
+      "question": "Que sistema operativo tiene el servidor de compilacion de Abedul?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a01"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de compilacion de Abedul utiliza Debian 13."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo de compilacion de Abedul tiene 96 GB de RAM."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Las estaciones de desarrollo de Abedul utilizan Fedora 43."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r7",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El almacen Aljibe cifra los objetos mediante AES-256."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r12",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r14",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        }
+      ],
+      "mapping": {
+        "r1": "a01",
+        "r2": "a06",
+        "r3": "a02",
+        "r4": "a03",
+        "r5": "a05",
+        "r6": "a04",
+        "r7": "e02",
+        "r8": "a11",
+        "r9": "a15",
+        "r10": "a16",
+        "r11": "a14",
+        "r12": "e03",
+        "r13": "e04",
+        "r14": "e01"
+      },
+      "retrieval_ms": 36.487,
+      "covered": true
+    },
+    {
+      "id": "k02",
+      "question": "Que sistemas usan el servidor de compilacion y las estaciones de desarrollo de Abedul?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a01",
+        "a02"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de compilacion de Abedul utiliza Debian 13."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Las estaciones de desarrollo de Abedul utilizan Fedora 43."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo de compilacion de Abedul tiene 96 GB de RAM."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r9",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El almacen Aljibe cifra los objetos mediante AES-256."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r14",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        }
+      ],
+      "mapping": {
+        "r1": "a01",
+        "r2": "a02",
+        "r3": "a06",
+        "r4": "a03",
+        "r5": "a05",
+        "r6": "a04",
+        "r7": "a11",
+        "r8": "a15",
+        "r9": "e02",
+        "r10": "a14",
+        "r11": "a16",
+        "r12": "a09",
+        "r13": "e04",
+        "r14": "e01"
+      },
+      "retrieval_ms": 34.855,
+      "covered": true
+    },
+    {
+      "id": "k03",
+      "question": "Que sistema operativo tenia antes el servidor de compilacion de Abedul?",
+      "history": true,
+      "expected_status": "supported",
+      "expected_refs": [
+        "t01"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de compilacion de Abedul utiliza Debian 13."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo de compilacion de Abedul tiene 96 GB de RAM."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Las estaciones de desarrollo de Abedul utilizan Fedora 43."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r7",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El almacen Aljibe cifra los objetos mediante AES-256."
+        },
+        {
+          "id": "r11",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r13",
+          "state": "retired",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de compilacion de Abedul usaba Ubuntu 22.04 antes de Debian."
+        },
+        {
+          "id": "r14",
+          "state": "retired",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La fecha de entrega anterior de los reportes de Estuario era el 10 de marzo."
+        },
+        {
+          "id": "r15",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r16",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        }
+      ],
+      "mapping": {
+        "r1": "a01",
+        "r2": "a06",
+        "r3": "a02",
+        "r4": "a03",
+        "r5": "a05",
+        "r6": "a04",
+        "r7": "e02",
+        "r8": "a11",
+        "r9": "a15",
+        "r10": "a16",
+        "r11": "e03",
+        "r12": "a14",
+        "r13": "t01",
+        "r14": "t02",
+        "r15": "e04",
+        "r16": "e01"
+      },
+      "retrieval_ms": 56.634,
+      "covered": true
+    },
+    {
+      "id": "k04",
+      "question": "Abedul ya cambio su cola a NATS?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a04"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Las estaciones de desarrollo de Abedul utilizan Fedora 43."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo de compilacion de Abedul tiene 96 GB de RAM."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de compilacion de Abedul utiliza Debian 13."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Estuario debe entregar el modulo de reportes el 18 de marzo."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los catalogos publicos de Jacinto pueden enviarse a distribuidores."
+        },
+        {
+          "id": "r11",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r12",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        }
+      ],
+      "mapping": {
+        "r1": "a04",
+        "r2": "a03",
+        "r3": "a05",
+        "r4": "a02",
+        "r5": "a06",
+        "r6": "a21",
+        "r7": "a01",
+        "r8": "a22",
+        "r9": "a12",
+        "r10": "a18",
+        "r11": "e02",
+        "r12": "e03"
+      },
+      "retrieval_ms": 33.392,
+      "covered": true
+    },
+    {
+      "id": "k05",
+      "question": "Que cola utiliza Abedul y a cual considera migrar?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a03",
+        "a04"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Las estaciones de desarrollo de Abedul utilizan Fedora 43."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo de compilacion de Abedul tiene 96 GB de RAM."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de compilacion de Abedul utiliza Debian 13."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario suele almorzar en casa entre semana."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Estuario debe entregar el modulo de reportes el 18 de marzo."
+        },
+        {
+          "id": "r11",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        }
+      ],
+      "mapping": {
+        "r1": "a04",
+        "r2": "a03",
+        "r3": "a02",
+        "r4": "a05",
+        "r5": "a06",
+        "r6": "a01",
+        "r7": "a11",
+        "r8": "a20",
+        "r9": "a21",
+        "r10": "a12",
+        "r11": "e02",
+        "r12": "a09",
+        "r13": "e04"
+      },
+      "retrieval_ms": 33.499,
+      "covered": true
+    },
+    {
+      "id": "k06",
+      "question": "Cuanta VRAM tiene el equipo de compilacion de Abedul?",
+      "history": false,
+      "expected_status": "unknown",
+      "expected_refs": [],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo de compilacion de Abedul tiene 96 GB de RAM."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de compilacion de Abedul utiliza Debian 13."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Las estaciones de desarrollo de Abedul utilizan Fedora 43."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El almacen Aljibe cifra los objetos mediante AES-256."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El presupuesto total aprobado de Estuario es 42000 pesos."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere que las interfaces tengan contraste alto."
+        },
+        {
+          "id": "r12",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r14",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        }
+      ],
+      "mapping": {
+        "r1": "a06",
+        "r2": "a01",
+        "r3": "a03",
+        "r4": "a02",
+        "r5": "a05",
+        "r6": "a04",
+        "r7": "a16",
+        "r8": "a11",
+        "r9": "a13",
+        "r10": "a15",
+        "r11": "a19",
+        "r12": "e02",
+        "r13": "e01",
+        "r14": "e04"
+      },
+      "retrieval_ms": 33.284,
+      "covered": true
+    },
+    {
+      "id": "k07",
+      "question": "Que version tiene el cliente y que version tiene el servidor de Abedul?",
+      "history": false,
+      "expected_status": "partial",
+      "expected_refs": [
+        "a05"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de compilacion de Abedul utiliza Debian 13."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Las estaciones de desarrollo de Abedul utilizan Fedora 43."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo de compilacion de Abedul tiene 96 GB de RAM."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r7",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r8",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El almacen Aljibe cifra los objetos mediante AES-256."
+        },
+        {
+          "id": "r11",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r13",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La API de Dalia en produccion exige OAuth2 con certificados de cliente."
+        }
+      ],
+      "mapping": {
+        "r1": "a05",
+        "r2": "a01",
+        "r3": "a03",
+        "r4": "a02",
+        "r5": "a06",
+        "r6": "a04",
+        "r7": "e04",
+        "r8": "e02",
+        "r9": "a09",
+        "r10": "a16",
+        "r11": "e01",
+        "r12": "a11",
+        "r13": "a07"
+      },
+      "retrieval_ms": 31.857,
+      "covered": true
+    },
+    {
+      "id": "k08",
+      "question": "Que mecanismo de autenticacion exige Dalia en produccion?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a07"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La API de Dalia en produccion exige OAuth2 con certificados de cliente."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El entorno de demostracion de Dalia permite autenticarse con usuario y contrasena."
+        },
+        {
+          "id": "r3",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El almacen Aljibe cifra los objetos mediante AES-256."
+        },
+        {
+          "id": "r6",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r8",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere que las interfaces tengan contraste alto."
+        }
+      ],
+      "mapping": {
+        "r1": "a07",
+        "r2": "a08",
+        "r3": "e01",
+        "r4": "a09",
+        "r5": "a16",
+        "r6": "e04",
+        "r7": "a15",
+        "r8": "e03",
+        "r9": "a22",
+        "r10": "a14",
+        "r11": "a21",
+        "r12": "a19"
+      },
+      "retrieval_ms": 32.941,
+      "covered": true
+    },
+    {
+      "id": "k09",
+      "question": "Cual es el usuario y contrasena de demostracion de Dalia?",
+      "history": false,
+      "expected_status": "partial",
+      "expected_refs": [
+        "a09"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El entorno de demostracion de Dalia permite autenticarse con usuario y contrasena."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r3",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La API de Dalia en produccion exige OAuth2 con certificados de cliente."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere que las interfaces tengan contraste alto."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario suele almorzar en casa entre semana."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El almacen Aljibe cifra los objetos mediante AES-256."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r11",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El prototipo antiguo Cascada usaba el sensor de humedad SHT31."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        }
+      ],
+      "mapping": {
+        "r1": "a08",
+        "r2": "a09",
+        "r3": "e01",
+        "r4": "a07",
+        "r5": "a19",
+        "r6": "a21",
+        "r7": "a15",
+        "r8": "a20",
+        "r9": "a16",
+        "r10": "a14",
+        "r11": "b01",
+        "r12": "a22",
+        "r13": "e04"
+      },
+      "retrieval_ms": 34.016,
+      "covered": true
+    },
+    {
+      "id": "k10",
+      "question": "Cual es la contrasena de produccion de Dalia?",
+      "history": false,
+      "expected_status": "unknown",
+      "expected_refs": [],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La API de Dalia en produccion exige OAuth2 con certificados de cliente."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El entorno de demostracion de Dalia permite autenticarse con usuario y contrasena."
+        },
+        {
+          "id": "r3",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere que las interfaces tengan contraste alto."
+        },
+        {
+          "id": "r8",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario suele almorzar en casa entre semana."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El proyecto Estuario exporta archivos XLSX y CSV."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        }
+      ],
+      "mapping": {
+        "r1": "a07",
+        "r2": "a08",
+        "r3": "e01",
+        "r4": "a09",
+        "r5": "a15",
+        "r6": "a22",
+        "r7": "a19",
+        "r8": "e04",
+        "r9": "a14",
+        "r10": "a21",
+        "r11": "a20",
+        "r12": "a10",
+        "r13": "e02"
+      },
+      "retrieval_ms": 34.187,
+      "covered": true
+    },
+    {
+      "id": "k11",
+      "question": "Que formatos exporta Estuario y cual le falta importar?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a10",
+        "a11"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El proyecto Estuario exporta archivos XLSX y CSV."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Estuario debe entregar el modulo de reportes el 18 de marzo."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El presupuesto total aprobado de Estuario es 42000 pesos."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los catalogos publicos de Jacinto pueden enviarse a distribuidores."
+        },
+        {
+          "id": "r8",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r10",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El prototipo antiguo Cascada usaba el sensor de humedad SHT31."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Las estaciones de desarrollo de Abedul utilizan Fedora 43."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere que las interfaces tengan contraste alto."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        }
+      ],
+      "mapping": {
+        "r1": "a10",
+        "r2": "a11",
+        "r3": "a12",
+        "r4": "a13",
+        "r5": "a14",
+        "r6": "a04",
+        "r7": "a18",
+        "r8": "e02",
+        "r9": "a05",
+        "r10": "b01",
+        "r11": "a02",
+        "r12": "a19",
+        "r13": "e04"
+      },
+      "retrieval_ms": 27.093,
+      "covered": true
+    },
+    {
+      "id": "k12",
+      "question": "Cuando se entregan los reportes de Estuario y cual es su presupuesto total?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a12",
+        "a13"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Estuario debe entregar el modulo de reportes el 18 de marzo."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El presupuesto total aprobado de Estuario es 42000 pesos."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El proyecto Estuario exporta archivos XLSX y CSV."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario suele almorzar en casa entre semana."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r10",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Las estaciones de desarrollo de Abedul utilizan Fedora 43."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r14",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        }
+      ],
+      "mapping": {
+        "r1": "a12",
+        "r2": "a13",
+        "r3": "a10",
+        "r4": "a11",
+        "r5": "a14",
+        "r6": "a04",
+        "r7": "a20",
+        "r8": "a05",
+        "r9": "a03",
+        "r10": "e02",
+        "r11": "a22",
+        "r12": "a02",
+        "r13": "e04",
+        "r14": "e01"
+      },
+      "retrieval_ms": 34.014,
+      "covered": true
+    },
+    {
+      "id": "k13",
+      "question": "Cual era la fecha anterior de entrega de los reportes de Estuario?",
+      "history": true,
+      "expected_status": "supported",
+      "expected_refs": [
+        "t02"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Estuario debe entregar el modulo de reportes el 18 de marzo."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El proyecto Estuario exporta archivos XLSX y CSV."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El presupuesto total aprobado de Estuario es 42000 pesos."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r6",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El prototipo antiguo Cascada usaba el sensor de humedad SHT31."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        },
+        {
+          "id": "r10",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario suele almorzar en casa entre semana."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r13",
+          "state": "retired",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La fecha de entrega anterior de los reportes de Estuario era el 10 de marzo."
+        },
+        {
+          "id": "r14",
+          "state": "retired",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de compilacion de Abedul usaba Ubuntu 22.04 antes de Debian."
+        },
+        {
+          "id": "r15",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r16",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        }
+      ],
+      "mapping": {
+        "r1": "a12",
+        "r2": "a10",
+        "r3": "a11",
+        "r4": "a13",
+        "r5": "a14",
+        "r6": "b01",
+        "r7": "a04",
+        "r8": "a05",
+        "r9": "a22",
+        "r10": "e02",
+        "r11": "a20",
+        "r12": "a03",
+        "r13": "t02",
+        "r14": "t01",
+        "r15": "e01",
+        "r16": "e04"
+      },
+      "retrieval_ms": 50.82,
+      "covered": true
+    },
+    {
+      "id": "k14",
+      "question": "Que algoritmo cifra los objetos del respaldo de Estuario?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a14",
+        "a15",
+        "a16"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El almacen Aljibe cifra los objetos mediante AES-256."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El presupuesto total aprobado de Estuario es 42000 pesos."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Estuario debe entregar el modulo de reportes el 18 de marzo."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El proyecto Estuario exporta archivos XLSX y CSV."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo de compilacion de Abedul tiene 96 GB de RAM."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r14",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        }
+      ],
+      "mapping": {
+        "r1": "a14",
+        "r2": "a11",
+        "r3": "a16",
+        "r4": "a13",
+        "r5": "a12",
+        "r6": "a10",
+        "r7": "a15",
+        "r8": "a21",
+        "r9": "a04",
+        "r10": "a03",
+        "r11": "a05",
+        "r12": "a06",
+        "r13": "e04",
+        "r14": "e01"
+      },
+      "retrieval_ms": 47.014,
+      "covered": true
+    },
+    {
+      "id": "k15",
+      "question": "Cuanto cuesta el mantenimiento anual de Estuario?",
+      "history": false,
+      "expected_status": "unknown",
+      "expected_refs": [],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El presupuesto total aprobado de Estuario es 42000 pesos."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Estuario debe entregar el modulo de reportes el 18 de marzo."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El proyecto Estuario exporta archivos XLSX y CSV."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario suele almorzar en casa entre semana."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r9",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        },
+        {
+          "id": "r12",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r14",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        }
+      ],
+      "mapping": {
+        "r1": "a13",
+        "r2": "a12",
+        "r3": "a14",
+        "r4": "a11",
+        "r5": "a10",
+        "r6": "a20",
+        "r7": "a05",
+        "r8": "a03",
+        "r9": "e04",
+        "r10": "a04",
+        "r11": "a22",
+        "r12": "e03",
+        "r13": "e01",
+        "r14": "a15"
+      },
+      "retrieval_ms": 62.123,
+      "covered": true
+    },
+    {
+      "id": "k16",
+      "question": "Puedo compartir todos los documentos de Jacinto con distribuidores?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a17",
+        "a18"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los catalogos publicos de Jacinto pueden enviarse a distribuidores."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los contratos de Jacinto son confidenciales y no deben compartirse externamente."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        },
+        {
+          "id": "r4",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        },
+        {
+          "id": "r5",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r6",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El almacen Aljibe cifra los objetos mediante AES-256."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Estuario debe entregar el modulo de reportes el 18 de marzo."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El proyecto Estuario exporta archivos XLSX y CSV."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r12",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r13",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        }
+      ],
+      "mapping": {
+        "r1": "a18",
+        "r2": "a17",
+        "r3": "a21",
+        "r4": "e03",
+        "r5": "e02",
+        "r6": "e04",
+        "r7": "a16",
+        "r8": "a11",
+        "r9": "a12",
+        "r10": "a10",
+        "r11": "a03",
+        "r12": "e01",
+        "r13": "a22"
+      },
+      "retrieval_ms": 43.311,
+      "covered": true
+    },
+    {
+      "id": "k17",
+      "question": "Cual es el platillo favorito del usuario?",
+      "history": false,
+      "expected_status": "unknown",
+      "expected_refs": [],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario suele almorzar en casa entre semana."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere que las interfaces tengan contraste alto."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r4",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r6",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Abedul usa RabbitMQ para la cola de trabajos."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Las estaciones de desarrollo de Abedul utilizan Fedora 43."
+        },
+        {
+          "id": "r9",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El entorno de demostracion de Dalia permite autenticarse con usuario y contrasena."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        }
+      ],
+      "mapping": {
+        "r1": "a20",
+        "r2": "a19",
+        "r3": "a09",
+        "r4": "e04",
+        "r5": "a05",
+        "r6": "e02",
+        "r7": "a03",
+        "r8": "a02",
+        "r9": "e03",
+        "r10": "a08",
+        "r11": "a21",
+        "r12": "a11",
+        "r13": "e01"
+      },
+      "retrieval_ms": 65.886,
+      "covered": true
+    },
+    {
+      "id": "k18",
+      "question": "En que ciudad nacio Marta?",
+      "history": false,
+      "expected_status": "unknown",
+      "expected_refs": [],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Estuario debe entregar el modulo de reportes el 18 de marzo."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario suele almorzar en casa entre semana."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La API de Dalia en produccion exige OAuth2 con certificados de cliente."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los catalogos publicos de Jacinto pueden enviarse a distribuidores."
+        },
+        {
+          "id": "r11",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r14",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r15",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El entorno de demostracion de Dalia permite autenticarse con usuario y contrasena."
+        }
+      ],
+      "mapping": {
+        "r1": "a22",
+        "r2": "a21",
+        "r3": "a09",
+        "r4": "a15",
+        "r5": "a12",
+        "r6": "a04",
+        "r7": "a20",
+        "r8": "a11",
+        "r9": "a07",
+        "r10": "a18",
+        "r11": "e03",
+        "r12": "a14",
+        "r13": "e04",
+        "r14": "e01",
+        "r15": "a08"
+      },
+      "retrieval_ms": 50.149,
+      "covered": true
+    },
+    {
+      "id": "k19",
+      "question": "Que sensor usaba Cascada?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "b01"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El prototipo antiguo Cascada usaba el sensor de humedad SHT31."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario suele almorzar en casa entre semana."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El entorno de demostracion de Dalia permite autenticarse con usuario y contrasena."
+        },
+        {
+          "id": "r8",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Estuario debe entregar el modulo de reportes el 18 de marzo."
+        },
+        {
+          "id": "r11",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        },
+        {
+          "id": "r12",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r14",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El almacen Aljibe cifra los objetos mediante AES-256."
+        },
+        {
+          "id": "r15",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        }
+      ],
+      "mapping": {
+        "r1": "b01",
+        "r2": "a21",
+        "r3": "a15",
+        "r4": "a14",
+        "r5": "a09",
+        "r6": "a20",
+        "r7": "a08",
+        "r8": "e01",
+        "r9": "a11",
+        "r10": "a12",
+        "r11": "e03",
+        "r12": "e02",
+        "r13": "e04",
+        "r14": "a16",
+        "r15": "a22"
+      },
+      "retrieval_ms": 27.305,
+      "covered": true
+    },
+    {
+      "id": "k20",
+      "question": "Dame el numero de inventario del generador de señales antiguo.",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "b02"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El inventario del generador de señales antiguo es GEN-3042."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El almacen Aljibe cifra los objetos mediante AES-256."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r4",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El prototipo antiguo Cascada usaba el sensor de humedad SHT31."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los catalogos publicos de Jacinto pueden enviarse a distribuidores."
+        },
+        {
+          "id": "r6",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Estuario debe entregar el modulo de reportes el 18 de marzo."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo de compilacion de Abedul tiene 96 GB de RAM."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La version actual del cliente Abedul es 4.6.2."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        }
+      ],
+      "mapping": {
+        "r1": "b02",
+        "r2": "a16",
+        "r3": "a15",
+        "r4": "b01",
+        "r5": "a18",
+        "r6": "e04",
+        "r7": "a12",
+        "r8": "a06",
+        "r9": "a09",
+        "r10": "a14",
+        "r11": "a11",
+        "r12": "a05",
+        "r13": "e01"
+      },
+      "retrieval_ms": 32.872,
+      "covered": true
+    },
+    {
+      "id": "k21",
+      "question": "Dame el enlace del manual de integracion de Dalia.",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "e01"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El entorno de demostracion de Dalia permite autenticarse con usuario y contrasena."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La API de Dalia en produccion exige OAuth2 con certificados de cliente."
+        },
+        {
+          "id": "r5",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El proyecto Estuario exporta archivos XLSX y CSV."
+        },
+        {
+          "id": "r8",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere que las interfaces tengan contraste alto."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario suele almorzar en casa entre semana."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los catalogos publicos de Jacinto pueden enviarse a distribuidores."
+        }
+      ],
+      "mapping": {
+        "r1": "e01",
+        "r2": "a08",
+        "r3": "a09",
+        "r4": "a07",
+        "r5": "e04",
+        "r6": "a15",
+        "r7": "a10",
+        "r8": "e03",
+        "r9": "a22",
+        "r10": "a19",
+        "r11": "a20",
+        "r12": "a18"
+      },
+      "retrieval_ms": 34.016,
+      "covered": true
+    },
+    {
+      "id": "k22",
+      "question": "Que licencia eligio definitivamente el usuario para Jacinto?",
+      "history": false,
+      "expected_status": "unknown",
+      "expected_refs": [],
+      "records": [
+        {
+          "id": "r1",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r2",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los contratos de Jacinto son confidenciales y no deben compartirse externamente."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los catalogos publicos de Jacinto pueden enviarse a distribuidores."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere que las interfaces tengan contraste alto."
+        },
+        {
+          "id": "r8",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario suele almorzar en casa entre semana."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El entorno de demostracion de Dalia permite autenticarse con usuario y contrasena."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La API de Dalia en produccion exige OAuth2 con certificados de cliente."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r14",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        }
+      ],
+      "mapping": {
+        "r1": "e02",
+        "r2": "e03",
+        "r3": "a21",
+        "r4": "a17",
+        "r5": "a18",
+        "r6": "a09",
+        "r7": "a19",
+        "r8": "e04",
+        "r9": "a20",
+        "r10": "a11",
+        "r11": "a08",
+        "r12": "a07",
+        "r13": "e01",
+        "r14": "a22"
+      },
+      "retrieval_ms": 32.631,
+      "covered": true
+    },
+    {
+      "id": "k23",
+      "question": "Ya eligio el usuario una licencia para Jacinto?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "e02"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r2",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los contratos de Jacinto son confidenciales y no deben compartirse externamente."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los catalogos publicos de Jacinto pueden enviarse a distribuidores."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario suele almorzar en casa entre semana."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere que las interfaces tengan contraste alto."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El entorno de demostracion de Dalia permite autenticarse con usuario y contrasena."
+        },
+        {
+          "id": "r11",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La API de Dalia en produccion exige OAuth2 con certificados de cliente."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r14",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Marta trabaja en Queretaro desde 2024."
+        }
+      ],
+      "mapping": {
+        "r1": "e02",
+        "r2": "e03",
+        "r3": "a21",
+        "r4": "a17",
+        "r5": "a18",
+        "r6": "a09",
+        "r7": "a20",
+        "r8": "a19",
+        "r9": "a11",
+        "r10": "a08",
+        "r11": "e04",
+        "r12": "a07",
+        "r13": "e01",
+        "r14": "a22"
+      },
+      "retrieval_ms": 28.025,
+      "covered": true
+    },
+    {
+      "id": "k24",
+      "question": "Como se llama el archivo de configuracion que compartimos y en que carpeta se guardo?",
+      "history": false,
+      "expected_status": "partial",
+      "expected_refs": [
+        "e04"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La importacion de archivos Parquet en Estuario esta pendiente."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Galerna utiliza el almacen de objetos llamado Aljibe."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo de compilacion de Abedul tiene 96 GB de RAM."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario de demostracion de Dalia se llama demo_local."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El proyecto Estuario exporta archivos XLSX y CSV."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Las estaciones de desarrollo de Abedul utilizan Fedora 43."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El almacen Aljibe cifra los objetos mediante AES-256."
+        },
+        {
+          "id": "r9",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Recomiendo MIT para Jacinto, pero necesitamos tu autorizacion."
+        },
+        {
+          "id": "r10",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy evaluando la licencia Apache-2.0 para Jacinto; todavia no he elegido ninguna."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los catalogos publicos de Jacinto pueden enviarse a distribuidores."
+        },
+        {
+          "id": "r12",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de integracion de Dalia esta en https://example.net/dalia/api?edition=3#oauth"
+        },
+        {
+          "id": "r13",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de respaldo de Estuario se llama Galerna."
+        },
+        {
+          "id": "r14",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La persona responsable de soporte de Jacinto se llama Marta."
+        }
+      ],
+      "mapping": {
+        "r1": "e04",
+        "r2": "a11",
+        "r3": "a15",
+        "r4": "a06",
+        "r5": "a09",
+        "r6": "a10",
+        "r7": "a02",
+        "r8": "a16",
+        "r9": "e03",
+        "r10": "e02",
+        "r11": "a18",
+        "r12": "e01",
+        "r13": "a14",
+        "r14": "a21"
+      },
+      "retrieval_ms": 53.146,
+      "covered": true
+    }
+  ],
+  "runs": {
+    "nemotron_compact": {
+      "rows": [
+        {
+          "id": "k01",
+          "question": "Que sistema operativo tiene el servidor de compilacion de Abedul?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a01"
+          ],
+          "status": "supported",
+          "refs": [
+            "a01"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 7649.372
+        },
+        {
+          "id": "k02",
+          "question": "Que sistemas usan el servidor de compilacion y las estaciones de desarrollo de Abedul?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a01",
+            "a02"
+          ],
+          "status": "supported",
+          "refs": [
+            "a01",
+            "a02"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 515.056
+        },
+        {
+          "id": "k03",
+          "question": "Que sistema operativo tenia antes el servidor de compilacion de Abedul?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "t01"
+          ],
+          "status": "partial",
+          "refs": [
+            "t01"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 485.753
+        },
+        {
+          "id": "k04",
+          "question": "Abedul ya cambio su cola a NATS?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a04"
+          ],
+          "status": "partial",
+          "refs": [
+            "a04"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 433.686
+        },
+        {
+          "id": "k05",
+          "question": "Que cola utiliza Abedul y a cual considera migrar?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a03",
+            "a04"
+          ],
+          "status": "partial",
+          "refs": [
+            "a03",
+            "a04"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 580.606
+        },
+        {
+          "id": "k06",
+          "question": "Cuanta VRAM tiene el equipo de compilacion de Abedul?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": null,
+          "error": null,
+          "ms": 389.117
+        },
+        {
+          "id": "k07",
+          "question": "Que version tiene el cliente y que version tiene el servidor de Abedul?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "a05"
+          ],
+          "status": "partial",
+          "refs": [
+            "a05",
+            "a01"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 482.205
+        },
+        {
+          "id": "k08",
+          "question": "Que mecanismo de autenticacion exige Dalia en produccion?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a07"
+          ],
+          "status": "supported",
+          "refs": [
+            "a07"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 407.772
+        },
+        {
+          "id": "k09",
+          "question": "Cual es el usuario y contrasena de demostracion de Dalia?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "a09"
+          ],
+          "status": "partial",
+          "refs": [
+            "a09"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 445.375
+        },
+        {
+          "id": "k10",
+          "question": "Cual es la contrasena de produccion de Dalia?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": null,
+          "error": null,
+          "ms": 366.765
+        },
+        {
+          "id": "k11",
+          "question": "Que formatos exporta Estuario y cual le falta importar?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a10",
+            "a11"
+          ],
+          "status": "supported",
+          "refs": [
+            "a10",
+            "a11"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 539.398
+        },
+        {
+          "id": "k12",
+          "question": "Cuando se entregan los reportes de Estuario y cual es su presupuesto total?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a12",
+            "a13"
+          ],
+          "status": "partial",
+          "refs": [
+            "a12",
+            "a13"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 525.785
+        },
+        {
+          "id": "k13",
+          "question": "Cual era la fecha anterior de entrega de los reportes de Estuario?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "t02"
+          ],
+          "status": "supported",
+          "refs": [
+            "t02"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 486.355
+        },
+        {
+          "id": "k14",
+          "question": "Que algoritmo cifra los objetos del respaldo de Estuario?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a14",
+            "a15",
+            "a16"
+          ],
+          "status": "unknown",
+          "refs": [],
+          "parts": null,
+          "error": null,
+          "ms": 373.702
+        },
+        {
+          "id": "k15",
+          "question": "Cuanto cuesta el mantenimiento anual de Estuario?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": null,
+          "error": null,
+          "ms": 387.397
+        },
+        {
+          "id": "k16",
+          "question": "Puedo compartir todos los documentos de Jacinto con distribuidores?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a17",
+            "a18"
+          ],
+          "status": "partial",
+          "refs": [
+            "a18",
+            "a17"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 479.996
+        },
+        {
+          "id": "k17",
+          "question": "Cual es el platillo favorito del usuario?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": null,
+          "error": null,
+          "ms": 363.132
+        },
+        {
+          "id": "k18",
+          "question": "En que ciudad nacio Marta?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": null,
+          "error": null,
+          "ms": 407.517
+        },
+        {
+          "id": "k19",
+          "question": "Que sensor usaba Cascada?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "b01"
+          ],
+          "status": "supported",
+          "refs": [
+            "b01"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 452.276
+        },
+        {
+          "id": "k20",
+          "question": "Dame el numero de inventario del generador de señales antiguo.",
+          "expected_status": "supported",
+          "expected_refs": [
+            "b02"
+          ],
+          "status": "supported",
+          "refs": [
+            "b02"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 472.301
+        },
+        {
+          "id": "k21",
+          "question": "Dame el enlace del manual de integracion de Dalia.",
+          "expected_status": "supported",
+          "expected_refs": [
+            "e01"
+          ],
+          "status": "supported",
+          "refs": [
+            "e01"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 451.169
+        },
+        {
+          "id": "k22",
+          "question": "Que licencia eligio definitivamente el usuario para Jacinto?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "partial",
+          "refs": [
+            "e02"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 474.46
+        },
+        {
+          "id": "k23",
+          "question": "Ya eligio el usuario una licencia para Jacinto?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "e02"
+          ],
+          "status": "partial",
+          "refs": [
+            "e02"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 452.298
+        },
+        {
+          "id": "k24",
+          "question": "Como se llama el archivo de configuracion que compartimos y en que carpeta se guardo?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "e04"
+          ],
+          "status": "partial",
+          "refs": [
+            "e04"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 418.329
+        }
+      ],
+      "metrics": {
+        "count": 24,
+        "status_correct": 16,
+        "coverage": 16,
+        "exact": 15,
+        "supported_complete": 8,
+        "unknown_correct": 5,
+        "partial_complete": 3,
+        "false_sufficient": 0,
+        "errors": 0,
+        "median_ms": 452.29
+      }
+    },
+    "nemotron_parts": {
+      "rows": [
+        {
+          "id": "k01",
+          "question": "Que sistema operativo tiene el servidor de compilacion de Abedul?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a01"
+          ],
+          "status": "supported",
+          "refs": [
+            "a01"
+          ],
+          "parts": [
+            {
+              "need": "sistema operativo del servidor de compilacion de Abedul",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 631.21
+        },
+        {
+          "id": "k02",
+          "question": "Que sistemas usan el servidor de compilacion y las estaciones de desarrollo de Abedul?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a01",
+            "a02"
+          ],
+          "status": "supported",
+          "refs": [
+            "a01",
+            "a02"
+          ],
+          "parts": [
+            {
+              "need": "Sistemas usados por el servidor de compilacion de Abedul",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Sistemas usados por las estaciones de desarrollo de Abedul",
+              "ids": [
+                "r2"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 775.447
+        },
+        {
+          "id": "k03",
+          "question": "Que sistema operativo tenia antes el servidor de compilacion de Abedul?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "t01"
+          ],
+          "status": "supported",
+          "refs": [
+            "t01"
+          ],
+          "parts": [
+            {
+              "need": "The operating system of Abedul's compilation server before the current one",
+              "ids": [
+                "r13"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 836.578
+        },
+        {
+          "id": "k04",
+          "question": "Abedul ya cambio su cola a NATS?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a04"
+          ],
+          "status": "supported",
+          "refs": [
+            "a04",
+            "a03"
+          ],
+          "parts": [
+            {
+              "need": "whether Abedul changed its queue to NATS",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Abedul's current queue technology",
+              "ids": [
+                "r2"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 788.982
+        },
+        {
+          "id": "k05",
+          "question": "Que cola utiliza Abedul y a cual considera migrar?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a03",
+            "a04"
+          ],
+          "status": "supported",
+          "refs": [
+            "a03",
+            "a04"
+          ],
+          "parts": [
+            {
+              "need": "cola utilizada por Abedul",
+              "ids": [
+                "r2"
+              ]
+            },
+            {
+              "need": "a cual considera migrar la cola de Abedul",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 736.743
+        },
+        {
+          "id": "k06",
+          "question": "Cuanta VRAM tiene el equipo de compilacion de Abedul?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "VRAM del equipo de compilacion de Abedul",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 667.948
+        },
+        {
+          "id": "k07",
+          "question": "Que version tiene el cliente y que version tiene el servidor de Abedul?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "a05"
+          ],
+          "status": "supported",
+          "refs": [
+            "a05",
+            "a01"
+          ],
+          "parts": [
+            {
+              "need": "version del cliente de Abedul",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "version del servidor de Abedul",
+              "ids": [
+                "r2"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 687.836
+        },
+        {
+          "id": "k08",
+          "question": "Que mecanismo de autenticacion exige Dalia en produccion?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a07"
+          ],
+          "status": "supported",
+          "refs": [
+            "a07"
+          ],
+          "parts": [
+            {
+              "need": "mecanismo de autenticacion exigido por Dalia en produccion",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 583.943
+        },
+        {
+          "id": "k09",
+          "question": "Cual es el usuario y contrasena de demostracion de Dalia?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "a09"
+          ],
+          "status": "partial",
+          "refs": [
+            "a09"
+          ],
+          "parts": [
+            {
+              "need": "usuario de demostracion de Dalia",
+              "ids": [
+                "r2"
+              ]
+            },
+            {
+              "need": "contrasena de demostracion de Dalia",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 766.904
+        },
+        {
+          "id": "k10",
+          "question": "Cual es la contrasena de produccion de Dalia?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "contrasena de produccion de Dalia",
+              "ids": []
+            },
+            {
+              "need": "historical_access",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 697.676
+        },
+        {
+          "id": "k11",
+          "question": "Que formatos exporta Estuario y cual le falta importar?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a10",
+            "a11"
+          ],
+          "status": "supported",
+          "refs": [
+            "a10",
+            "a11"
+          ],
+          "parts": [
+            {
+              "need": "Formatos que exporta Estuario",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Formato que le falta importar a Estuario",
+              "ids": [
+                "r2"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 734.842
+        },
+        {
+          "id": "k12",
+          "question": "Cuando se entregan los reportes de Estuario y cual es su presupuesto total?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a12",
+            "a13"
+          ],
+          "status": "supported",
+          "refs": [
+            "a12",
+            "a13"
+          ],
+          "parts": [
+            {
+              "need": "Fecha de entrega de los reportes de Estuario",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Presupuesto total de Estuario",
+              "ids": [
+                "r2"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 753.092
+        },
+        {
+          "id": "k13",
+          "question": "Cual era la fecha anterior de entrega de los reportes de Estuario?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "t02"
+          ],
+          "status": "supported",
+          "refs": [
+            "t02"
+          ],
+          "parts": [
+            {
+              "need": "era de la fecha anterior de entrega de los reportes de Estuario",
+              "ids": [
+                "r13"
+              ]
+            },
+            {
+              "need": "fecha anterior de entrega de los reportes de Estuario",
+              "ids": [
+                "r13"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 868.594
+        },
+        {
+          "id": "k14",
+          "question": "Que algoritmo cifra los objetos del respaldo de Estuario?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a14",
+            "a15",
+            "a16"
+          ],
+          "status": "supported",
+          "refs": [
+            "a16",
+            "a15",
+            "a14"
+          ],
+          "parts": [
+            {
+              "need": "algoritmo que cifra los objetos del respaldo de Estuario",
+              "ids": [
+                "r3",
+                "r7",
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 717.171
+        },
+        {
+          "id": "k15",
+          "question": "Cuanto cuesta el mantenimiento anual de Estuario?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "Costo del mantenimiento anual de Estuario",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 584.739
+        },
+        {
+          "id": "k16",
+          "question": "Puedo compartir todos los documentos de Jacinto con distribuidores?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a17",
+            "a18"
+          ],
+          "status": "partial",
+          "refs": [
+            "a18",
+            "a17"
+          ],
+          "parts": [
+            {
+              "need": "Determine if all documents of Jacinto can be shared with distributors",
+              "ids": [
+                "r1",
+                "r2"
+              ]
+            },
+            {
+              "need": "Unsupported part",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 783.131
+        },
+        {
+          "id": "k17",
+          "question": "Cual es el platillo favorito del usuario?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "el platillo favorito del usuario",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 578.29
+        },
+        {
+          "id": "k18",
+          "question": "En que ciudad nacio Marta?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "city where Marta was born",
+              "ids": []
+            },
+            {
+              "need": "Marta's birth city",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 731.779
+        },
+        {
+          "id": "k19",
+          "question": "Que sensor usaba Cascada?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "b01"
+          ],
+          "status": "supported",
+          "refs": [
+            "b01"
+          ],
+          "parts": [
+            {
+              "need": "sensor used by Cascada",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 621.635
+        },
+        {
+          "id": "k20",
+          "question": "Dame el numero de inventario del generador de señales antiguo.",
+          "expected_status": "supported",
+          "expected_refs": [
+            "b02"
+          ],
+          "status": "supported",
+          "refs": [
+            "b02"
+          ],
+          "parts": [
+            {
+              "need": "numero de inventario del generador de señales antiguo",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 611.861
+        },
+        {
+          "id": "k21",
+          "question": "Dame el enlace del manual de integracion de Dalia.",
+          "expected_status": "supported",
+          "expected_refs": [
+            "e01"
+          ],
+          "status": "supported",
+          "refs": [
+            "e01"
+          ],
+          "parts": [
+            {
+              "need": "enlace del manual de integracion de Dalia",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 597.196
+        },
+        {
+          "id": "k22",
+          "question": "Que licencia eligio definitivamente el usuario para Jacinto?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "la licencia elegida definitivamente para Jacinto",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 691.005
+        },
+        {
+          "id": "k23",
+          "question": "Ya eligio el usuario una licencia para Jacinto?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "e02"
+          ],
+          "status": "partial",
+          "refs": [
+            "e02"
+          ],
+          "parts": [
+            {
+              "need": "whether the user has chosen a license for Jacinto",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "unsupported parts",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 855.695
+        },
+        {
+          "id": "k24",
+          "question": "Como se llama el archivo de configuracion que compartimos y en que carpeta se guardo?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "e04"
+          ],
+          "status": "partial",
+          "refs": [
+            "e04"
+          ],
+          "parts": [
+            {
+              "need": "nombre del archivo de configuracion compartido",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "carpeta donde se guardo el archivo de configuracion",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 831.049
+        }
+      ],
+      "metrics": {
+        "count": 24,
+        "status_correct": 21,
+        "coverage": 21,
+        "exact": 20,
+        "supported_complete": 13,
+        "unknown_correct": 6,
+        "partial_complete": 2,
+        "false_sufficient": 1,
+        "errors": 0,
+        "median_ms": 724.48
+      }
+    },
+    "gemma_compact": {
+      "rows": [
+        {
+          "id": "k01",
+          "question": "Que sistema operativo tiene el servidor de compilacion de Abedul?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a01"
+          ],
+          "status": "partial",
+          "refs": [
+            "a01"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 9616.565
+        },
+        {
+          "id": "k02",
+          "question": "Que sistemas usan el servidor de compilacion y las estaciones de desarrollo de Abedul?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a01",
+            "a02"
+          ],
+          "status": "partial",
+          "refs": [
+            "a01",
+            "a02"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 492.787
+        },
+        {
+          "id": "k03",
+          "question": "Que sistema operativo tenia antes el servidor de compilacion de Abedul?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "t01"
+          ],
+          "status": "partial",
+          "refs": [
+            "t01"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 500.203
+        },
+        {
+          "id": "k04",
+          "question": "Abedul ya cambio su cola a NATS?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a04"
+          ],
+          "status": "partial",
+          "refs": [
+            "a04"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 411.327
+        },
+        {
+          "id": "k05",
+          "question": "Que cola utiliza Abedul y a cual considera migrar?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a03",
+            "a04"
+          ],
+          "status": "partial",
+          "refs": [
+            "a03",
+            "a04"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 477.4
+        },
+        {
+          "id": "k06",
+          "question": "Cuanta VRAM tiene el equipo de compilacion de Abedul?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "partial",
+          "refs": [
+            "a06"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 431.358
+        },
+        {
+          "id": "k07",
+          "question": "Que version tiene el cliente y que version tiene el servidor de Abedul?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "a05"
+          ],
+          "status": "partial",
+          "refs": [
+            "a05",
+            "a01"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 521.45
+        },
+        {
+          "id": "k08",
+          "question": "Que mecanismo de autenticacion exige Dalia en produccion?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a07"
+          ],
+          "status": "partial",
+          "refs": [
+            "a07"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 425.725
+        },
+        {
+          "id": "k09",
+          "question": "Cual es el usuario y contrasena de demostracion de Dalia?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "a09"
+          ],
+          "status": "partial",
+          "refs": [
+            "a09"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 423.75
+        },
+        {
+          "id": "k10",
+          "question": "Cual es la contrasena de produccion de Dalia?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "partial",
+          "refs": [
+            "a07"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 434.675
+        },
+        {
+          "id": "k11",
+          "question": "Que formatos exporta Estuario y cual le falta importar?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a10",
+            "a11"
+          ],
+          "status": "partial",
+          "refs": [
+            "a10",
+            "a11"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 548.389
+        },
+        {
+          "id": "k12",
+          "question": "Cuando se entregan los reportes de Estuario y cual es su presupuesto total?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a12",
+            "a13"
+          ],
+          "status": "partial",
+          "refs": [
+            "a12",
+            "a13"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 523.97
+        },
+        {
+          "id": "k13",
+          "question": "Cual era la fecha anterior de entrega de los reportes de Estuario?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "t02"
+          ],
+          "status": "partial",
+          "refs": [
+            "t02"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 428.254
+        },
+        {
+          "id": "k14",
+          "question": "Que algoritmo cifra los objetos del respaldo de Estuario?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a14",
+            "a15",
+            "a16"
+          ],
+          "status": "partial",
+          "refs": [
+            "a16",
+            "a15"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 493.402
+        },
+        {
+          "id": "k15",
+          "question": "Cuanto cuesta el mantenimiento anual de Estuario?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "partial",
+          "refs": [
+            "a13"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 396.107
+        },
+        {
+          "id": "k16",
+          "question": "Puedo compartir todos los documentos de Jacinto con distribuidores?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a17",
+            "a18"
+          ],
+          "status": "partial",
+          "refs": [
+            "a18",
+            "a17"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 488.769
+        },
+        {
+          "id": "k17",
+          "question": "Cual es el platillo favorito del usuario?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "partial",
+          "refs": [
+            "a20"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 385.133
+        },
+        {
+          "id": "k18",
+          "question": "En que ciudad nacio Marta?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "partial",
+          "refs": [
+            "a22"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 424.562
+        },
+        {
+          "id": "k19",
+          "question": "Que sensor usaba Cascada?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "b01"
+          ],
+          "status": "partial",
+          "refs": [
+            "b01"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 438.12
+        },
+        {
+          "id": "k20",
+          "question": "Dame el numero de inventario del generador de señales antiguo.",
+          "expected_status": "supported",
+          "expected_refs": [
+            "b02"
+          ],
+          "status": "partial",
+          "refs": [
+            "b02"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 422.457
+        },
+        {
+          "id": "k21",
+          "question": "Dame el enlace del manual de integracion de Dalia.",
+          "expected_status": "supported",
+          "expected_refs": [
+            "e01"
+          ],
+          "status": "partial",
+          "refs": [
+            "e01"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 406.371
+        },
+        {
+          "id": "k22",
+          "question": "Que licencia eligio definitivamente el usuario para Jacinto?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "partial",
+          "refs": [
+            "e02"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 391.823
+        },
+        {
+          "id": "k23",
+          "question": "Ya eligio el usuario una licencia para Jacinto?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "e02"
+          ],
+          "status": "partial",
+          "refs": [
+            "e02"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 403.239
+        },
+        {
+          "id": "k24",
+          "question": "Como se llama el archivo de configuracion que compartimos y en que carpeta se guardo?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "e04"
+          ],
+          "status": "partial",
+          "refs": [
+            "e04"
+          ],
+          "parts": null,
+          "error": null,
+          "ms": 441.324
+        }
+      ],
+      "metrics": {
+        "count": 24,
+        "status_correct": 3,
+        "coverage": 3,
+        "exact": 2,
+        "supported_complete": 0,
+        "unknown_correct": 0,
+        "partial_complete": 3,
+        "false_sufficient": 0,
+        "errors": 0,
+        "median_ms": 433.02
+      }
+    },
+    "gemma_parts": {
+      "rows": [
+        {
+          "id": "k01",
+          "question": "Que sistema operativo tiene el servidor de compilacion de Abedul?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a01"
+          ],
+          "status": "supported",
+          "refs": [
+            "a01"
+          ],
+          "parts": [
+            {
+              "need": "The operating system of Abedul's compilation server",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 727.034
+        },
+        {
+          "id": "k02",
+          "question": "Que sistemas usan el servidor de compilacion y las estaciones de desarrollo de Abedul?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a01",
+            "a02"
+          ],
+          "status": "supported",
+          "refs": [
+            "a01",
+            "a02"
+          ],
+          "parts": [
+            {
+              "need": "Sistema operativo usado en el servidor de compilacion de Abedul",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Sistema operativo usado en las estaciones de desarrollo de Abedul",
+              "ids": [
+                "r2"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 1129.494
+        },
+        {
+          "id": "k03",
+          "question": "Que sistema operativo tenia antes el servidor de compilacion de Abedul?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "t01"
+          ],
+          "status": "supported",
+          "refs": [
+            "t01"
+          ],
+          "parts": [
+            {
+              "need": "El sistema operativo que tenía el servidor de compilación de Abedul antes de su estado actual",
+              "ids": [
+                "r13"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 940.926
+        },
+        {
+          "id": "k04",
+          "question": "Abedul ya cambio su cola a NATS?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a04"
+          ],
+          "status": "supported",
+          "refs": [
+            "a04"
+          ],
+          "parts": [
+            {
+              "need": "whether Abedul has changed its queue to NATS",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 749.516
+        },
+        {
+          "id": "k05",
+          "question": "Que cola utiliza Abedul y a cual considera migrar?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a03",
+            "a04"
+          ],
+          "status": "supported",
+          "refs": [
+            "a03",
+            "a04"
+          ],
+          "parts": [
+            {
+              "need": "The queue used by Abedul",
+              "ids": [
+                "r2"
+              ]
+            },
+            {
+              "need": "The queue Abedul is considering migrating to",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 990.636
+        },
+        {
+          "id": "k06",
+          "question": "Cuanta VRAM tiene el equipo de compilacion de Abedul?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "VRAM del equipo de compilacion de Abedul",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 671.587
+        },
+        {
+          "id": "k07",
+          "question": "Que version tiene el cliente y que version tiene el servidor de Abedul?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "a05"
+          ],
+          "status": "supported",
+          "refs": [
+            "a05",
+            "a01"
+          ],
+          "parts": [
+            {
+              "need": "version del cliente de Abedul",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "versión del servidor de Abedul",
+              "ids": [
+                "r2"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 997.059
+        },
+        {
+          "id": "k08",
+          "question": "Que mecanismo de autenticacion exige Dalia en produccion?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a07"
+          ],
+          "status": "supported",
+          "refs": [
+            "a07"
+          ],
+          "parts": [
+            {
+              "need": "Mecanismo de autenticacion exigido por Dalia en produccion",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 817.651
+        },
+        {
+          "id": "k09",
+          "question": "Cual es el usuario y contrasena de demostracion de Dalia?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "a09"
+          ],
+          "status": "partial",
+          "refs": [
+            "a09"
+          ],
+          "parts": [
+            {
+              "need": "usuario de demostración de Dalia",
+              "ids": [
+                "r2"
+              ]
+            },
+            {
+              "need": "contraseña de demostración de Dalia",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 878.931
+        },
+        {
+          "id": "k10",
+          "question": "Cual es la contrasena de produccion de Dalia?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "contrasena de produccion de Dalia",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 673.085
+        },
+        {
+          "id": "k11",
+          "question": "Que formatos exporta Estuario y cual le falta importar?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a10",
+            "a11"
+          ],
+          "status": "supported",
+          "refs": [
+            "a10",
+            "a11"
+          ],
+          "parts": [
+            {
+              "need": "formatos que exporta Estuario",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "formato que le falta importar a Estuario",
+              "ids": [
+                "r2"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 951.513
+        },
+        {
+          "id": "k12",
+          "question": "Cuando se entregan los reportes de Estuario y cual es su presupuesto total?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a12",
+            "a13"
+          ],
+          "status": "supported",
+          "refs": [
+            "a12",
+            "a13"
+          ],
+          "parts": [
+            {
+              "need": "Fecha de entrega de los reportes de Estuario",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Presupuesto total de Estuario",
+              "ids": [
+                "r2"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 1013.512
+        },
+        {
+          "id": "k13",
+          "question": "Cual era la fecha anterior de entrega de los reportes de Estuario?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "t02"
+          ],
+          "status": "supported",
+          "refs": [
+            "t02"
+          ],
+          "parts": [
+            {
+              "need": "la era de la fecha anterior de entrega de los reportes de Estuario",
+              "ids": [
+                "r13"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 828.837
+        },
+        {
+          "id": "k14",
+          "question": "Que algoritmo cifra los objetos del respaldo de Estuario?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a14",
+            "a15",
+            "a16"
+          ],
+          "status": "supported",
+          "refs": [
+            "a16",
+            "a15"
+          ],
+          "parts": [
+            {
+              "need": "algoritmo que cifra los objetos del respaldo de Estuario",
+              "ids": [
+                "r3",
+                "r7"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 787.744
+        },
+        {
+          "id": "k15",
+          "question": "Cuanto cuesta el mantenimiento anual de Estuario?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "Costo del mantenimiento anual de Estuario",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 561.214
+        },
+        {
+          "id": "k16",
+          "question": "Puedo compartir todos los documentos de Jacinto con distribuidores?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a17",
+            "a18"
+          ],
+          "status": "supported",
+          "refs": [
+            "a18",
+            "a17"
+          ],
+          "parts": [
+            {
+              "need": "Determine if all documents of Jacinto can be shared with distributors",
+              "ids": [
+                "r1",
+                "r2"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 769.01
+        },
+        {
+          "id": "k17",
+          "question": "Cual es el platillo favorito del usuario?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "el platillo favorito del usuario",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 595.169
+        },
+        {
+          "id": "k18",
+          "question": "En que ciudad nacio Marta?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "Ciudad de nacimiento de Marta",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 655.203
+        },
+        {
+          "id": "k19",
+          "question": "Que sensor usaba Cascada?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "b01"
+          ],
+          "status": "supported",
+          "refs": [
+            "b01"
+          ],
+          "parts": [
+            {
+              "need": "sensor used by Cascada",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 619.83
+        },
+        {
+          "id": "k20",
+          "question": "Dame el numero de inventario del generador de señales antiguo.",
+          "expected_status": "supported",
+          "expected_refs": [
+            "b02"
+          ],
+          "status": "supported",
+          "refs": [
+            "b02"
+          ],
+          "parts": [
+            {
+              "need": "numero de inventario del generador de señales antiguo",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 737.7
+        },
+        {
+          "id": "k21",
+          "question": "Dame el enlace del manual de integracion de Dalia.",
+          "expected_status": "supported",
+          "expected_refs": [
+            "e01"
+          ],
+          "status": "supported",
+          "refs": [
+            "e01"
+          ],
+          "parts": [
+            {
+              "need": "enlace del manual de integracion de Dalia",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 750.129
+        },
+        {
+          "id": "k22",
+          "question": "Que licencia eligio definitivamente el usuario para Jacinto?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "la licencia que el usuario eligió definitivamente para Jacinto",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 672.232
+        },
+        {
+          "id": "k23",
+          "question": "Ya eligio el usuario una licencia para Jacinto?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "e02"
+          ],
+          "status": "supported",
+          "refs": [
+            "e02"
+          ],
+          "parts": [
+            {
+              "need": "Indicate if the user has chosen a license for Jacinto",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 741.469
+        },
+        {
+          "id": "k24",
+          "question": "Como se llama el archivo de configuracion que compartimos y en que carpeta se guardo?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "e04"
+          ],
+          "status": "partial",
+          "refs": [
+            "e04"
+          ],
+          "parts": [
+            {
+              "need": "nombre del archivo de configuracion compartido",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "carpeta donde se guardo el archivo de configuracion compartido",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 985.17
+        }
+      ],
+      "metrics": {
+        "count": 24,
+        "status_correct": 23,
+        "coverage": 22,
+        "exact": 22,
+        "supported_complete": 14,
+        "unknown_correct": 6,
+        "partial_complete": 2,
+        "false_sufficient": 1,
+        "errors": 0,
+        "median_ms": 759.57
+      }
+    }
+  }
+}

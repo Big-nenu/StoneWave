@@ -1,0 +1,1005 @@
+{
+  "model": "embeddinggemma-2:270m|task: search result | query: |title: none | text: ",
+  "counts": {
+    "cal": 48,
+    "test": 60,
+    "novel": 8,
+    "multi": 6,
+    "ambiguous": 6
+  },
+  "embedding_ms": 4843.903299999511,
+  "results": {
+    "semantic": {
+      "threshold": 0.7499999999999999,
+      "semantic_weight": 1.0,
+      "calibration": {
+        "clusters": 8,
+        "precision": 0.9712230215827338,
+        "recall": 0.8035714285714286,
+        "f1": 0.8794788273615635,
+        "purity": 0.9375,
+        "composition": [
+          {
+            "Cedro": 8
+          },
+          {
+            "Prisma": 8
+          },
+          {
+            "Abedul": 7
+          },
+          {
+            "Jade": 6
+          },
+          {
+            "Nacar": 6
+          },
+          {
+            "Abedul": 1,
+            "Jade": 1,
+            "Nacar": 1
+          },
+          {
+            "Alondra": 8
+          },
+          {
+            "Nacar": 1,
+            "Jade": 1
+          }
+        ]
+      },
+      "test": {
+        "clusters": 12,
+        "precision": 0.9191919191919192,
+        "recall": 0.674074074074074,
+        "f1": 0.7777777777777779,
+        "purity": 0.9333333333333333,
+        "composition": [
+          {
+            "Olmo": 1
+          },
+          {
+            "Duna": 9
+          },
+          {
+            "Vela": 8
+          },
+          {
+            "Mirlo": 1
+          },
+          {
+            "Mirlo": 7,
+            "Faro": 1
+          },
+          {
+            "Faro": 6
+          },
+          {
+            "Lirio": 10
+          },
+          {
+            "Olmo": 9
+          },
+          {
+            "Mirlo": 1,
+            "Vela": 1,
+            "Faro": 2,
+            "Duna": 1
+          },
+          {
+            "Faro": 1
+          },
+          {
+            "Vela": 1
+          },
+          {
+            "Mirlo": 1
+          }
+        ]
+      },
+      "after_novel": {
+        "clusters": 13,
+        "precision": 0.9292035398230089,
+        "recall": 0.7046979865771812,
+        "f1": 0.8015267175572519,
+        "purity": 0.9411764705882353,
+        "composition": [
+          {
+            "Olmo": 1
+          },
+          {
+            "Duna": 9
+          },
+          {
+            "Vela": 8
+          },
+          {
+            "Mirlo": 1
+          },
+          {
+            "Mirlo": 7,
+            "Faro": 1
+          },
+          {
+            "Faro": 6
+          },
+          {
+            "Lirio": 10
+          },
+          {
+            "Olmo": 9
+          },
+          {
+            "Mirlo": 1,
+            "Vela": 1,
+            "Faro": 2,
+            "Duna": 1
+          },
+          {
+            "Faro": 1
+          },
+          {
+            "Vela": 1
+          },
+          {
+            "Mirlo": 1
+          },
+          {
+            "Niebla": 8
+          }
+        ]
+      },
+      "novel": {
+        "new_clusters": 1,
+        "novel_in_pure_groups": 8,
+        "largest_pure_novel_group": 8
+      },
+      "stream": [
+        {
+          "text": "El usuario de Niebla puede marcar recetas favoritas.",
+          "created": true,
+          "score": 0.7330646514892578,
+          "group": 12
+        },
+        {
+          "text": "Niebla ajusta cantidades de comida segun las porciones.",
+          "created": false,
+          "score": 0.8253136277198792,
+          "group": 12
+        },
+        {
+          "text": "Las recetas de Niebla se guardan en SQLite.",
+          "created": false,
+          "score": 0.8222264051437378,
+          "group": 12
+        },
+        {
+          "text": "Niebla permite buscar platos por ingredientes disponibles.",
+          "created": false,
+          "score": 0.8687899708747864,
+          "group": 12
+        },
+        {
+          "text": "El cliente movil de Niebla utiliza Flutter.",
+          "created": false,
+          "score": 0.7719032168388367,
+          "group": 12
+        },
+        {
+          "text": "El plan semanal de Niebla evita repetir comidas.",
+          "created": false,
+          "score": 0.8094459772109985,
+          "group": 12
+        },
+        {
+          "text": "Niebla crea una lista de ingredientes a comprar.",
+          "created": false,
+          "score": 0.8512184023857117,
+          "group": 12
+        },
+        {
+          "text": "Niebla organiza recetas de cocina para toda la semana.",
+          "created": false,
+          "score": 0.8525075912475586,
+          "group": 12
+        }
+      ],
+      "cross_topic": {
+        "both": 5,
+        "ambiguous_activated": 2,
+        "rows": [
+          {
+            "text": "Faro ofrece memoria a Mirlo mediante MCP.",
+            "expected": [
+              "Faro",
+              "Mirlo"
+            ],
+            "active": [
+              {
+                "label": "Faro",
+                "score": 0.7893009185791016
+              },
+              {
+                "label": "Mirlo",
+                "score": 0.782906174659729
+              }
+            ]
+          },
+          {
+            "text": "Vela y Faro sincronizan conversaciones entre dispositivos.",
+            "expected": [
+              "Faro",
+              "Vela"
+            ],
+            "active": [
+              {
+                "label": "Vela",
+                "score": 0.7956583499908447
+              },
+              {
+                "label": "Faro",
+                "score": 0.7848846912384033
+              }
+            ]
+          },
+          {
+            "text": "Mirlo envia comandos al robot Olmo para mover el servo.",
+            "expected": [
+              "Mirlo",
+              "Olmo"
+            ],
+            "active": [
+              {
+                "label": "Olmo",
+                "score": 0.8282980918884277
+              },
+              {
+                "label": "Olmo",
+                "score": 0.8079655170440674
+              }
+            ]
+          },
+          {
+            "text": "Duna y Vela comparten una interfaz escrita en Flutter.",
+            "expected": [
+              "Duna",
+              "Vela"
+            ],
+            "active": [
+              {
+                "label": "Duna",
+                "score": 0.7844091057777405
+              },
+              {
+                "label": "Vela",
+                "score": 0.7775741815567017
+              }
+            ]
+          },
+          {
+            "text": "El curso Lirio incluye un ejemplo del almacenamiento de Faro.",
+            "expected": [
+              "Lirio",
+              "Faro"
+            ],
+            "active": [
+              {
+                "label": "Lirio",
+                "score": 0.7990775108337402
+              },
+              {
+                "label": "Faro",
+                "score": 0.7786442637443542
+              }
+            ]
+          },
+          {
+            "text": "Python es el lenguaje compartido por Faro y Mirlo.",
+            "expected": [
+              "Faro",
+              "Mirlo"
+            ],
+            "active": [
+              {
+                "label": "Mirlo",
+                "score": 0.7527227401733398
+              },
+              {
+                "label": "Faro",
+                "score": 0.7512349486351013
+              }
+            ]
+          },
+          {
+            "text": "El archivo ya esta listo.",
+            "expected": [],
+            "active": [
+              {
+                "label": "Faro",
+                "score": 0.7657278180122375
+              },
+              {
+                "label": "Mirlo",
+                "score": 0.7635492086410522
+              }
+            ]
+          },
+          {
+            "text": "El modelo funciona mejor que ayer.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "Tenemos que revisar la base de datos.",
+            "expected": [],
+            "active": [
+              {
+                "label": "Faro",
+                "score": 0.7664024233818054
+              }
+            ]
+          },
+          {
+            "text": "Lo probamos el fin de semana.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "Quiero cambiar el color.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "Ya termino la descarga.",
+            "expected": [],
+            "active": []
+          }
+        ]
+      }
+    },
+    "entities": {
+      "threshold": 0.175,
+      "semantic_weight": 0.0,
+      "calibration": {
+        "clusters": 6,
+        "precision": 0.9526627218934911,
+        "recall": 0.9583333333333334,
+        "f1": 0.9554896142433236,
+        "purity": 0.9791666666666666,
+        "composition": [
+          {
+            "Cedro": 8
+          },
+          {
+            "Prisma": 8
+          },
+          {
+            "Abedul": 8
+          },
+          {
+            "Jade": 8,
+            "Nacar": 1
+          },
+          {
+            "Nacar": 7
+          },
+          {
+            "Alondra": 8
+          }
+        ]
+      },
+      "test": {
+        "clusters": 12,
+        "precision": 0.9174311926605505,
+        "recall": 0.7407407407407407,
+        "f1": 0.819672131147541,
+        "purity": 0.9666666666666667,
+        "composition": [
+          {
+            "Olmo": 1
+          },
+          {
+            "Duna": 9,
+            "Vela": 1
+          },
+          {
+            "Vela": 8
+          },
+          {
+            "Mirlo": 9,
+            "Faro": 1
+          },
+          {
+            "Faro": 8
+          },
+          {
+            "Lirio": 9
+          },
+          {
+            "Olmo": 9
+          },
+          {
+            "Vela": 1
+          },
+          {
+            "Duna": 1
+          },
+          {
+            "Faro": 1
+          },
+          {
+            "Lirio": 1
+          },
+          {
+            "Mirlo": 1
+          }
+        ]
+      },
+      "after_novel": {
+        "clusters": 13,
+        "precision": 0.926829268292683,
+        "recall": 0.7651006711409396,
+        "f1": 0.8382352941176472,
+        "purity": 0.9705882352941176,
+        "composition": [
+          {
+            "Olmo": 1
+          },
+          {
+            "Duna": 9,
+            "Vela": 1
+          },
+          {
+            "Vela": 8
+          },
+          {
+            "Mirlo": 9,
+            "Faro": 1
+          },
+          {
+            "Faro": 8
+          },
+          {
+            "Lirio": 9
+          },
+          {
+            "Olmo": 9
+          },
+          {
+            "Vela": 1
+          },
+          {
+            "Duna": 1
+          },
+          {
+            "Faro": 1
+          },
+          {
+            "Lirio": 1
+          },
+          {
+            "Mirlo": 1
+          },
+          {
+            "Niebla": 8
+          }
+        ]
+      },
+      "novel": {
+        "new_clusters": 1,
+        "novel_in_pure_groups": 8,
+        "largest_pure_novel_group": 8
+      },
+      "stream": [
+        {
+          "text": "El usuario de Niebla puede marcar recetas favoritas.",
+          "created": true,
+          "score": 0.0,
+          "group": 12
+        },
+        {
+          "text": "Niebla ajusta cantidades de comida segun las porciones.",
+          "created": false,
+          "score": 1.0,
+          "group": 12
+        },
+        {
+          "text": "Las recetas de Niebla se guardan en SQLite.",
+          "created": false,
+          "score": 0.5283950567245483,
+          "group": 12
+        },
+        {
+          "text": "Niebla permite buscar platos por ingredientes disponibles.",
+          "created": false,
+          "score": 0.8377070426940918,
+          "group": 12
+        },
+        {
+          "text": "El cliente movil de Niebla utiliza Flutter.",
+          "created": false,
+          "score": 0.4340311884880066,
+          "group": 12
+        },
+        {
+          "text": "El plan semanal de Niebla evita repetir comidas.",
+          "created": false,
+          "score": 0.7897821664810181,
+          "group": 12
+        },
+        {
+          "text": "Niebla crea una lista de ingredientes a comprar.",
+          "created": false,
+          "score": 0.8213998675346375,
+          "group": 12
+        },
+        {
+          "text": "Niebla organiza recetas de cocina para toda la semana.",
+          "created": false,
+          "score": 0.8442595601081848,
+          "group": 12
+        }
+      ],
+      "cross_topic": {
+        "both": 6,
+        "ambiguous_activated": 0,
+        "rows": [
+          {
+            "text": "Faro ofrece memoria a Mirlo mediante MCP.",
+            "expected": [
+              "Faro",
+              "Mirlo"
+            ],
+            "active": [
+              {
+                "label": "Mirlo",
+                "score": 0.36235588788986206
+              },
+              {
+                "label": "Faro",
+                "score": 0.2774633467197418
+              }
+            ]
+          },
+          {
+            "text": "Vela y Faro sincronizan conversaciones entre dispositivos.",
+            "expected": [
+              "Faro",
+              "Vela"
+            ],
+            "active": [
+              {
+                "label": "Vela",
+                "score": 0.47640886902809143
+              },
+              {
+                "label": "Faro",
+                "score": 0.45116811990737915
+              }
+            ]
+          },
+          {
+            "text": "Mirlo envia comandos al robot Olmo para mover el servo.",
+            "expected": [
+              "Mirlo",
+              "Olmo"
+            ],
+            "active": [
+              {
+                "label": "Olmo",
+                "score": 0.477563738822937
+              },
+              {
+                "label": "Mirlo",
+                "score": 0.38987141847610474
+              }
+            ]
+          },
+          {
+            "text": "Duna y Vela comparten una interfaz escrita en Flutter.",
+            "expected": [
+              "Duna",
+              "Vela"
+            ],
+            "active": [
+              {
+                "label": "Duna",
+                "score": 0.37487301230430603
+              },
+              {
+                "label": "Vela",
+                "score": 0.29489004611968994
+              }
+            ]
+          },
+          {
+            "text": "El curso Lirio incluye un ejemplo del almacenamiento de Faro.",
+            "expected": [
+              "Lirio",
+              "Faro"
+            ],
+            "active": [
+              {
+                "label": "Lirio",
+                "score": 0.45319312810897827
+              },
+              {
+                "label": "Faro",
+                "score": 0.45116811990737915
+              }
+            ]
+          },
+          {
+            "text": "Python es el lenguaje compartido por Faro y Mirlo.",
+            "expected": [
+              "Faro",
+              "Mirlo"
+            ],
+            "active": [
+              {
+                "label": "Faro",
+                "score": 0.3435913026332855
+              },
+              {
+                "label": "Mirlo",
+                "score": 0.3171350359916687
+              }
+            ]
+          },
+          {
+            "text": "El archivo ya esta listo.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "El modelo funciona mejor que ayer.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "Tenemos que revisar la base de datos.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "Lo probamos el fin de semana.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "Quiero cambiar el color.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "Ya termino la descarga.",
+            "expected": [],
+            "active": []
+          }
+        ]
+      }
+    },
+    "hybrid": {
+      "threshold": 0.32499999999999996,
+      "semantic_weight": 0.25,
+      "calibration": {
+        "clusters": 6,
+        "precision": 0.9526627218934911,
+        "recall": 0.9583333333333334,
+        "f1": 0.9554896142433236,
+        "purity": 0.9791666666666666,
+        "composition": [
+          {
+            "Cedro": 8
+          },
+          {
+            "Prisma": 8
+          },
+          {
+            "Abedul": 8
+          },
+          {
+            "Jade": 8,
+            "Nacar": 1
+          },
+          {
+            "Nacar": 7
+          },
+          {
+            "Alondra": 8
+          }
+        ]
+      },
+      "test": {
+        "clusters": 12,
+        "precision": 0.9174311926605505,
+        "recall": 0.7407407407407407,
+        "f1": 0.819672131147541,
+        "purity": 0.9666666666666667,
+        "composition": [
+          {
+            "Olmo": 1
+          },
+          {
+            "Duna": 8
+          },
+          {
+            "Vela": 9,
+            "Duna": 1
+          },
+          {
+            "Mirlo": 9,
+            "Faro": 1
+          },
+          {
+            "Faro": 8
+          },
+          {
+            "Lirio": 9
+          },
+          {
+            "Olmo": 9
+          },
+          {
+            "Vela": 1
+          },
+          {
+            "Duna": 1
+          },
+          {
+            "Faro": 1
+          },
+          {
+            "Lirio": 1
+          },
+          {
+            "Mirlo": 1
+          }
+        ]
+      },
+      "after_novel": {
+        "clusters": 13,
+        "precision": 0.926829268292683,
+        "recall": 0.7651006711409396,
+        "f1": 0.8382352941176472,
+        "purity": 0.9705882352941176,
+        "composition": [
+          {
+            "Olmo": 1
+          },
+          {
+            "Duna": 8
+          },
+          {
+            "Vela": 9,
+            "Duna": 1
+          },
+          {
+            "Mirlo": 9,
+            "Faro": 1
+          },
+          {
+            "Faro": 8
+          },
+          {
+            "Lirio": 9
+          },
+          {
+            "Olmo": 9
+          },
+          {
+            "Vela": 1
+          },
+          {
+            "Duna": 1
+          },
+          {
+            "Faro": 1
+          },
+          {
+            "Lirio": 1
+          },
+          {
+            "Mirlo": 1
+          },
+          {
+            "Niebla": 8
+          }
+        ]
+      },
+      "novel": {
+        "new_clusters": 1,
+        "novel_in_pure_groups": 8,
+        "largest_pure_novel_group": 8
+      },
+      "stream": [
+        {
+          "text": "El usuario de Niebla puede marcar recetas favoritas.",
+          "created": true,
+          "score": 0.18519572913646698,
+          "group": 12
+        },
+        {
+          "text": "Niebla ajusta cantidades de comida segun las porciones.",
+          "created": false,
+          "score": 0.9563283920288086,
+          "group": 12
+        },
+        {
+          "text": "Las recetas de Niebla se guardan en SQLite.",
+          "created": false,
+          "score": 0.6018528938293457,
+          "group": 12
+        },
+        {
+          "text": "Niebla permite buscar platos por ingredientes disponibles.",
+          "created": false,
+          "score": 0.845477819442749,
+          "group": 12
+        },
+        {
+          "text": "El cliente movil de Niebla utiliza Flutter.",
+          "created": false,
+          "score": 0.5184991359710693,
+          "group": 12
+        },
+        {
+          "text": "El plan semanal de Niebla evita repetir comidas.",
+          "created": false,
+          "score": 0.7946981191635132,
+          "group": 12
+        },
+        {
+          "text": "Niebla crea una lista de ingredientes a comprar.",
+          "created": false,
+          "score": 0.8288543820381165,
+          "group": 12
+        },
+        {
+          "text": "Niebla organiza recetas de cocina para toda la semana.",
+          "created": false,
+          "score": 0.8463215827941895,
+          "group": 12
+        }
+      ],
+      "cross_topic": {
+        "both": 6,
+        "ambiguous_activated": 0,
+        "rows": [
+          {
+            "text": "Faro ofrece memoria a Mirlo mediante MCP.",
+            "expected": [
+              "Faro",
+              "Mirlo"
+            ],
+            "active": [
+              {
+                "label": "Mirlo",
+                "score": 0.46643543243408203
+              },
+              {
+                "label": "Faro",
+                "score": 0.40337803959846497
+              }
+            ]
+          },
+          {
+            "text": "Vela y Faro sincronizan conversaciones entre dispositivos.",
+            "expected": [
+              "Faro",
+              "Vela"
+            ],
+            "active": [
+              {
+                "label": "Faro",
+                "score": 0.5329270362854004
+              },
+              {
+                "label": "Vela",
+                "score": 0.5039717555046082
+              }
+            ]
+          },
+          {
+            "text": "Mirlo envia comandos al robot Olmo para mover el servo.",
+            "expected": [
+              "Mirlo",
+              "Olmo"
+            ],
+            "active": [
+              {
+                "label": "Olmo",
+                "score": 0.560164213180542
+              },
+              {
+                "label": "Mirlo",
+                "score": 0.4821607172489166
+              }
+            ]
+          },
+          {
+            "text": "Duna y Vela comparten una interfaz escrita en Flutter.",
+            "expected": [
+              "Duna",
+              "Vela"
+            ],
+            "active": [
+              {
+                "label": "Vela",
+                "score": 0.47773608565330505
+              },
+              {
+                "label": "Duna",
+                "score": 0.41418740153312683
+              }
+            ]
+          },
+          {
+            "text": "El curso Lirio incluye un ejemplo del almacenamiento de Faro.",
+            "expected": [
+              "Lirio",
+              "Faro"
+            ],
+            "active": [
+              {
+                "label": "Lirio",
+                "score": 0.5419051051139832
+              },
+              {
+                "label": "Faro",
+                "score": 0.5319980382919312
+              }
+            ]
+          },
+          {
+            "text": "Python es el lenguaje compartido por Faro y Mirlo.",
+            "expected": [
+              "Faro",
+              "Mirlo"
+            ],
+            "active": [
+              {
+                "label": "Faro",
+                "score": 0.44279053807258606
+              },
+              {
+                "label": "Mirlo",
+                "score": 0.42437252402305603
+              }
+            ]
+          },
+          {
+            "text": "El archivo ya esta listo.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "El modelo funciona mejor que ayer.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "Tenemos que revisar la base de datos.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "Lo probamos el fin de semana.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "Quiero cambiar el color.",
+            "expected": [],
+            "active": []
+          },
+          {
+            "text": "Ya termino la descarga.",
+            "expected": [],
+            "active": []
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,8011 @@
+{
+  "previous": {
+    "rows": [
+      {
+        "id": "q01",
+        "question": "Cual es la base de datos principal vigente de Faro?",
+        "expected": [
+          "a01"
+        ],
+        "forbidden": [
+          "a03",
+          "t01"
+        ],
+        "primary": [
+          "a01",
+          "a03",
+          "a06",
+          "a05",
+          "a04",
+          "a02",
+          "a35",
+          "a08",
+          "a22",
+          "a40",
+          "a24",
+          "a26"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a01",
+          "a03",
+          "a06"
+        ],
+        "pool": [
+          "a01",
+          "a03",
+          "a06",
+          "a05",
+          "a04",
+          "a02",
+          "a35",
+          "a08",
+          "a22",
+          "a40",
+          "a24",
+          "a26",
+          "e02",
+          "e01",
+          "e03"
+        ],
+        "ms": 27.102,
+        "count": 15,
+        "history": false,
+        "cold_ms": 38.278,
+        "profile": {
+          "vector_search_ms": 0.059,
+          "lexical_search_ms": 0.121,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.136,
+          "embedding_ms": 20.004
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.028,
+          "lexical_search_ms": 0.119,
+          "cache_hit": false,
+          "catalog_load_ms": 1.221,
+          "vector_prepare_ms": 7.53,
+          "fts_build_ms": 0.529,
+          "fact_count": 44,
+          "episode_ms": 6.393,
+          "embedding_ms": 20.134
+        },
+        "parity": true
+      },
+      {
+        "id": "q02",
+        "question": "Que motor usa la herramienta auxiliar de Faro?",
+        "expected": [
+          "a03"
+        ],
+        "forbidden": [
+          "a01",
+          "t01"
+        ],
+        "primary": [
+          "a03",
+          "a02",
+          "a06",
+          "a35",
+          "a01",
+          "a04",
+          "a05",
+          "a40",
+          "b01",
+          "a17",
+          "a18",
+          "a25"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a03",
+          "a02",
+          "a06"
+        ],
+        "pool": [
+          "a03",
+          "a02",
+          "a06",
+          "a35",
+          "a01",
+          "a04",
+          "a05",
+          "a40",
+          "b01",
+          "a17",
+          "a18",
+          "a25",
+          "e03",
+          "e02",
+          "e01"
+        ],
+        "ms": 28.579,
+        "count": 15,
+        "history": false,
+        "cold_ms": 45.566,
+        "profile": {
+          "vector_search_ms": 0.041,
+          "lexical_search_ms": 0.077,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.267,
+          "embedding_ms": 21.755
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.027,
+          "lexical_search_ms": 0.086,
+          "cache_hit": false,
+          "catalog_load_ms": 1.287,
+          "vector_prepare_ms": 7.176,
+          "fts_build_ms": 0.389,
+          "fact_count": 44,
+          "episode_ms": 5.323,
+          "embedding_ms": 29.639
+        },
+        "parity": true
+      },
+      {
+        "id": "q03",
+        "question": "Que le falta hacer a Faro en cuanto a exportacion?",
+        "expected": [
+          "a05"
+        ],
+        "forbidden": [
+          "a04"
+        ],
+        "primary": [
+          "a05",
+          "a04",
+          "a01",
+          "a02",
+          "a06",
+          "a35",
+          "a03",
+          "a14",
+          "a09",
+          "a13",
+          "a17",
+          "a19"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a05",
+          "a04",
+          "a01"
+        ],
+        "pool": [
+          "a05",
+          "a04",
+          "a01",
+          "a02",
+          "a06",
+          "a35",
+          "a03",
+          "a14",
+          "a09",
+          "a13",
+          "a17",
+          "a19",
+          "e03",
+          "e02",
+          "e01"
+        ],
+        "ms": 51.74,
+        "count": 15,
+        "history": false,
+        "cold_ms": 43.472,
+        "profile": {
+          "vector_search_ms": 0.05,
+          "lexical_search_ms": 0.104,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.336,
+          "embedding_ms": 44.637
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.036,
+          "lexical_search_ms": 0.146,
+          "cache_hit": false,
+          "catalog_load_ms": 1.337,
+          "vector_prepare_ms": 9.42,
+          "fts_build_ms": 0.619,
+          "fact_count": 44,
+          "episode_ms": 5.097,
+          "embedding_ms": 25.135
+        },
+        "parity": true
+      },
+      {
+        "id": "q04",
+        "question": "Dame la URL exacta del manual de Faro",
+        "expected": [
+          "a06"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a06",
+          "a05",
+          "a04",
+          "a01",
+          "a03",
+          "b03",
+          "a02",
+          "a35",
+          "e01",
+          "a11",
+          "a26",
+          "a18"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a06",
+          "a05",
+          "a04"
+        ],
+        "pool": [
+          "a06",
+          "a05",
+          "a04",
+          "a01",
+          "a03",
+          "b03",
+          "a02",
+          "a35",
+          "e01",
+          "a11",
+          "a26",
+          "a18",
+          "e02",
+          "e03"
+        ],
+        "ms": 26.928,
+        "count": 14,
+        "history": false,
+        "cold_ms": 43.423,
+        "profile": {
+          "vector_search_ms": 0.042,
+          "lexical_search_ms": 0.088,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 4.894,
+          "embedding_ms": 20.394
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.028,
+          "lexical_search_ms": 0.092,
+          "cache_hit": false,
+          "catalog_load_ms": 1.052,
+          "vector_prepare_ms": 7.258,
+          "fts_build_ms": 0.396,
+          "fact_count": 44,
+          "episode_ms": 6.29,
+          "embedding_ms": 26.511
+        },
+        "parity": true
+      },
+      {
+        "id": "q05",
+        "question": "Con que lenguaje y almacenamiento trabaja Lince?",
+        "expected": [
+          "a07",
+          "a08"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a08",
+          "a07",
+          "a09",
+          "a38",
+          "e01",
+          "a22",
+          "a03",
+          "a25",
+          "a24",
+          "a02",
+          "a10",
+          "a16"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a08",
+          "a07",
+          "a09"
+        ],
+        "pool": [
+          "a08",
+          "a07",
+          "a09",
+          "a38",
+          "e01",
+          "a22",
+          "a03",
+          "a25",
+          "a24",
+          "a02",
+          "a10",
+          "a16",
+          "e03"
+        ],
+        "ms": 28.779,
+        "count": 13,
+        "history": false,
+        "cold_ms": 62.694,
+        "profile": {
+          "vector_search_ms": 0.037,
+          "lexical_search_ms": 0.203,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.088,
+          "embedding_ms": 21.327
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.037,
+          "lexical_search_ms": 0.314,
+          "cache_hit": false,
+          "catalog_load_ms": 0.855,
+          "vector_prepare_ms": 7.634,
+          "fts_build_ms": 0.542,
+          "fact_count": 44,
+          "episode_ms": 6.11,
+          "embedding_ms": 44.957
+        },
+        "parity": true
+      },
+      {
+        "id": "q06",
+        "question": "Que formato falta importar en Lince?",
+        "expected": [
+          "a09"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a09",
+          "a08",
+          "a07",
+          "e01",
+          "a38",
+          "a05",
+          "a04",
+          "a14",
+          "a03",
+          "a22",
+          "a32",
+          "a23"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a09",
+          "a08",
+          "a07"
+        ],
+        "pool": [
+          "a09",
+          "a08",
+          "a07",
+          "e01",
+          "a38",
+          "a05",
+          "a04",
+          "a14",
+          "a03",
+          "a22",
+          "a32",
+          "a23",
+          "e03",
+          "e02"
+        ],
+        "ms": 26.944,
+        "count": 14,
+        "history": false,
+        "cold_ms": 59.157,
+        "profile": {
+          "vector_search_ms": 0.053,
+          "lexical_search_ms": 0.083,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 4.668,
+          "embedding_ms": 20.132
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.027,
+          "lexical_search_ms": 0.083,
+          "cache_hit": false,
+          "catalog_load_ms": 0.846,
+          "vector_prepare_ms": 5.852,
+          "fts_build_ms": 0.406,
+          "fact_count": 44,
+          "episode_ms": 4.983,
+          "embedding_ms": 45.407
+        },
+        "parity": true
+      },
+      {
+        "id": "q07",
+        "question": "Coral permite subir todos los archivos a la nube?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a10",
+          "a11",
+          "a39",
+          "a13",
+          "a12",
+          "a14",
+          "a25",
+          "a28",
+          "a04",
+          "a37",
+          "a05",
+          "a19"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a10",
+          "a11",
+          "a39"
+        ],
+        "pool": [
+          "a10",
+          "a11",
+          "a39",
+          "a13",
+          "a12",
+          "a14",
+          "a25",
+          "a28",
+          "a04",
+          "a37",
+          "a05",
+          "a19",
+          "e02",
+          "e01"
+        ],
+        "ms": 43.932,
+        "count": 14,
+        "history": false,
+        "cold_ms": 77.607,
+        "profile": {
+          "vector_search_ms": 0.042,
+          "lexical_search_ms": 0.085,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.281,
+          "embedding_ms": 36.851
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.038,
+          "lexical_search_ms": 0.139,
+          "cache_hit": false,
+          "catalog_load_ms": 0.925,
+          "vector_prepare_ms": 6.942,
+          "fts_build_ms": 0.622,
+          "fact_count": 44,
+          "episode_ms": 4.392,
+          "embedding_ms": 62.652
+        },
+        "parity": true
+      },
+      {
+        "id": "q08",
+        "question": "Que tema tiene Coral actualmente?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [
+          "t02"
+        ],
+        "primary": [
+          "a12",
+          "a14",
+          "a13",
+          "a10",
+          "a39",
+          "a11",
+          "a28",
+          "a21",
+          "a32",
+          "a05",
+          "a20",
+          "a22"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a12",
+          "a14",
+          "a13"
+        ],
+        "pool": [
+          "a12",
+          "a14",
+          "a13",
+          "a10",
+          "a39",
+          "a11",
+          "a28",
+          "a21",
+          "a32",
+          "a05",
+          "a20",
+          "a22",
+          "e03"
+        ],
+        "ms": 30.002,
+        "count": 13,
+        "history": false,
+        "cold_ms": 79.289,
+        "profile": {
+          "vector_search_ms": 0.053,
+          "lexical_search_ms": 0.088,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.517,
+          "embedding_ms": 22.421
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.029,
+          "lexical_search_ms": 0.089,
+          "cache_hit": false,
+          "catalog_load_ms": 1.155,
+          "vector_prepare_ms": 7.325,
+          "fts_build_ms": 0.412,
+          "fact_count": 44,
+          "episode_ms": 4.885,
+          "embedding_ms": 63.638
+        },
+        "parity": true
+      },
+      {
+        "id": "q09",
+        "question": "Que tareas de audio estan terminadas y cuales faltan en Coral?",
+        "expected": [
+          "a13",
+          "a14"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a13",
+          "a14",
+          "a10",
+          "a12",
+          "a39",
+          "a11",
+          "a28",
+          "b04",
+          "a18",
+          "a17",
+          "a05",
+          "a38"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a13",
+          "a14",
+          "a10"
+        ],
+        "pool": [
+          "a13",
+          "a14",
+          "a10",
+          "a12",
+          "a39",
+          "a11",
+          "a28",
+          "b04",
+          "a18",
+          "a17",
+          "a05",
+          "a38",
+          "e03",
+          "e02",
+          "e01"
+        ],
+        "ms": 28.986,
+        "count": 15,
+        "history": false,
+        "cold_ms": 44.238,
+        "profile": {
+          "vector_search_ms": 0.042,
+          "lexical_search_ms": 0.081,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.222,
+          "embedding_ms": 22.151
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.038,
+          "lexical_search_ms": 0.116,
+          "cache_hit": false,
+          "catalog_load_ms": 1.321,
+          "vector_prepare_ms": 7.089,
+          "fts_build_ms": 0.395,
+          "fact_count": 44,
+          "episode_ms": 5.313,
+          "embedding_ms": 28.269
+        },
+        "parity": true
+      },
+      {
+        "id": "q10",
+        "question": "Cuanta memoria RAM tiene el portatil de pruebas?",
+        "expected": [
+          "a15"
+        ],
+        "forbidden": [
+          "a16"
+        ],
+        "primary": [
+          "a15",
+          "a16",
+          "b02",
+          "a38",
+          "b04",
+          "a18",
+          "a24",
+          "a08",
+          "a27",
+          "a09",
+          "a17",
+          "a19"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a15",
+          "a16",
+          "b02"
+        ],
+        "pool": [
+          "a15",
+          "a16",
+          "b02",
+          "a38",
+          "b04",
+          "a18",
+          "a24",
+          "a08",
+          "a27",
+          "a09",
+          "a17",
+          "a19",
+          "e02",
+          "e03",
+          "e01"
+        ],
+        "ms": 27.631,
+        "count": 15,
+        "history": false,
+        "cold_ms": 61.351,
+        "profile": {
+          "vector_search_ms": 0.044,
+          "lexical_search_ms": 0.077,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.11,
+          "embedding_ms": 20.536
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.03,
+          "lexical_search_ms": 0.092,
+          "cache_hit": false,
+          "catalog_load_ms": 1.371,
+          "vector_prepare_ms": 7.948,
+          "fts_build_ms": 0.408,
+          "fact_count": 44,
+          "episode_ms": 5.16,
+          "embedding_ms": 44.743
+        },
+        "parity": true
+      },
+      {
+        "id": "q11",
+        "question": "Que puerto y protocolo de seguridad requiere Atlas en produccion?",
+        "expected": [
+          "a17",
+          "a19"
+        ],
+        "forbidden": [
+          "a18"
+        ],
+        "primary": [
+          "a19",
+          "a17",
+          "a34",
+          "a18",
+          "a40",
+          "a22",
+          "a05",
+          "a26",
+          "a14",
+          "a24",
+          "a23",
+          "a01"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a19",
+          "a17",
+          "a34"
+        ],
+        "pool": [
+          "a19",
+          "a17",
+          "a34",
+          "a18",
+          "a40",
+          "a22",
+          "a05",
+          "a26",
+          "a14",
+          "a24",
+          "a23",
+          "a01",
+          "b04",
+          "e03",
+          "e02",
+          "e01"
+        ],
+        "ms": 30.228,
+        "count": 16,
+        "history": false,
+        "cold_ms": 87.2,
+        "profile": {
+          "vector_search_ms": 0.051,
+          "lexical_search_ms": 0.08,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 6.452,
+          "embedding_ms": 22.086
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.037,
+          "lexical_search_ms": 0.104,
+          "cache_hit": false,
+          "catalog_load_ms": 1.431,
+          "vector_prepare_ms": 7.868,
+          "fts_build_ms": 0.428,
+          "fact_count": 44,
+          "episode_ms": 5.593,
+          "embedding_ms": 69.888
+        },
+        "parity": true
+      },
+      {
+        "id": "q12",
+        "question": "Cuando y donde sera la reunion de Boreal?",
+        "expected": [
+          "a20",
+          "a21"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "primary": [
+          "a20",
+          "a21",
+          "a28",
+          "a37",
+          "e01",
+          "a27",
+          "a11",
+          "a14",
+          "e03",
+          "a18",
+          "e02",
+          "a17"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "pool": [
+          "a20",
+          "a21",
+          "a28",
+          "a37",
+          "e01",
+          "a27",
+          "a11",
+          "a14",
+          "e03",
+          "a18",
+          "e02",
+          "a17"
+        ],
+        "ms": 33.517,
+        "count": 12,
+        "history": false,
+        "cold_ms": 44.075,
+        "profile": {
+          "vector_search_ms": 0.051,
+          "lexical_search_ms": 0.082,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.288,
+          "embedding_ms": 26.225
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.029,
+          "lexical_search_ms": 0.083,
+          "cache_hit": false,
+          "catalog_load_ms": 1.361,
+          "vector_prepare_ms": 8.084,
+          "fts_build_ms": 0.484,
+          "fact_count": 44,
+          "episode_ms": 5.668,
+          "embedding_ms": 26.48
+        },
+        "parity": true
+      },
+      {
+        "id": "q13",
+        "question": "Delta ya usa PostgreSQL o solo tiene prevista una migracion?",
+        "expected": [
+          "a22",
+          "a23"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a23",
+          "a22",
+          "a24",
+          "a01",
+          "a08",
+          "b03",
+          "a19",
+          "a04",
+          "e01",
+          "a18",
+          "a27",
+          "a14"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a23",
+          "a22",
+          "a24"
+        ],
+        "pool": [
+          "a23",
+          "a22",
+          "a24",
+          "a01",
+          "a08",
+          "b03",
+          "a19",
+          "a04",
+          "e01",
+          "a18",
+          "a27",
+          "a14",
+          "a37",
+          "e03"
+        ],
+        "ms": 31.136,
+        "count": 14,
+        "history": false,
+        "cold_ms": 60.903,
+        "profile": {
+          "vector_search_ms": 0.065,
+          "lexical_search_ms": 0.1,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.933,
+          "embedding_ms": 23.312
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.029,
+          "lexical_search_ms": 0.096,
+          "cache_hit": false,
+          "catalog_load_ms": 1.179,
+          "vector_prepare_ms": 6.501,
+          "fts_build_ms": 0.39,
+          "fact_count": 44,
+          "episode_ms": 5.276,
+          "embedding_ms": 45.738
+        },
+        "parity": true
+      },
+      {
+        "id": "q14",
+        "question": "Donde conserva Delta sus copias de seguridad y como las protege?",
+        "expected": [
+          "a24"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a24",
+          "a22",
+          "b03",
+          "a23",
+          "a08",
+          "a11",
+          "a19",
+          "a10",
+          "a27",
+          "a26",
+          "a25",
+          "a18"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a24",
+          "a22",
+          "b03"
+        ],
+        "pool": [
+          "a24",
+          "a22",
+          "b03",
+          "a23",
+          "a08",
+          "a11",
+          "a19",
+          "a10",
+          "a27",
+          "a26",
+          "a25",
+          "a18",
+          "e02",
+          "e03",
+          "e01"
+        ],
+        "ms": 32.789,
+        "count": 15,
+        "history": false,
+        "cold_ms": 49.074,
+        "profile": {
+          "vector_search_ms": 0.053,
+          "lexical_search_ms": 0.117,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 7.158,
+          "embedding_ms": 23.577
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.04,
+          "lexical_search_ms": 0.123,
+          "cache_hit": false,
+          "catalog_load_ms": 1.396,
+          "vector_prepare_ms": 9.799,
+          "fts_build_ms": 0.425,
+          "fact_count": 44,
+          "episode_ms": 5.908,
+          "embedding_ms": 29.183
+        },
+        "parity": true
+      },
+      {
+        "id": "q15",
+        "question": "Cada cuanto se renuevan las credenciales del conector que usa Nexo?",
+        "expected": [
+          "a25",
+          "a26",
+          "a27"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a25",
+          "a32",
+          "a27",
+          "e02",
+          "a33",
+          "a26",
+          "a05",
+          "b04",
+          "a37",
+          "a23",
+          "a19",
+          "e03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a25",
+          "a32",
+          "a27"
+        ],
+        "pool": [
+          "a25",
+          "a32",
+          "a27",
+          "e02",
+          "a33",
+          "a26",
+          "a05",
+          "b04",
+          "a37",
+          "a23",
+          "a19",
+          "e03",
+          "e01"
+        ],
+        "ms": 30.283,
+        "count": 13,
+        "history": false,
+        "cold_ms": 47.59,
+        "profile": {
+          "vector_search_ms": 0.051,
+          "lexical_search_ms": 0.098,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.148,
+          "embedding_ms": 22.978
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.041,
+          "lexical_search_ms": 0.127,
+          "cache_hit": false,
+          "catalog_load_ms": 1.449,
+          "vector_prepare_ms": 8.442,
+          "fts_build_ms": 0.629,
+          "fact_count": 44,
+          "episode_ms": 6.408,
+          "embedding_ms": 27.892
+        },
+        "parity": true
+      },
+      {
+        "id": "q16",
+        "question": "Que version exacta tiene Boreal?",
+        "expected": [
+          "a28"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a28",
+          "a37",
+          "a21",
+          "a20",
+          "a12",
+          "a14",
+          "a13",
+          "a10",
+          "a11",
+          "b03",
+          "a40",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a28",
+          "a37",
+          "a21"
+        ],
+        "pool": [
+          "a28",
+          "a37",
+          "a21",
+          "a20",
+          "a12",
+          "a14",
+          "a13",
+          "a10",
+          "a11",
+          "b03",
+          "a40",
+          "a06",
+          "e03"
+        ],
+        "ms": 29.321,
+        "count": 13,
+        "history": false,
+        "cold_ms": 66.271,
+        "profile": {
+          "vector_search_ms": 0.039,
+          "lexical_search_ms": 0.058,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.353,
+          "embedding_ms": 22.343
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.042,
+          "lexical_search_ms": 0.125,
+          "cache_hit": false,
+          "catalog_load_ms": 0.839,
+          "vector_prepare_ms": 9.63,
+          "fts_build_ms": 0.598,
+          "fact_count": 44,
+          "episode_ms": 4.542,
+          "embedding_ms": 48.433
+        },
+        "parity": true
+      },
+      {
+        "id": "q17",
+        "question": "Que modelos usa Prisma para embeddings, generacion y decisiones?",
+        "expected": [
+          "a29",
+          "a30",
+          "a31"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a29",
+          "a31",
+          "a30",
+          "a22",
+          "a01",
+          "b01",
+          "a33",
+          "a36",
+          "a23",
+          "a26",
+          "a08",
+          "a28"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a29",
+          "a31",
+          "a30"
+        ],
+        "pool": [
+          "a29",
+          "a31",
+          "a30",
+          "a22",
+          "a01",
+          "b01",
+          "a33",
+          "a36",
+          "a23",
+          "a26",
+          "a08",
+          "a28",
+          "e03"
+        ],
+        "ms": 28.67,
+        "count": 13,
+        "history": false,
+        "cold_ms": 43.667,
+        "profile": {
+          "vector_search_ms": 0.047,
+          "lexical_search_ms": 0.084,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.011,
+          "embedding_ms": 22.017
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.039,
+          "lexical_search_ms": 0.125,
+          "cache_hit": false,
+          "catalog_load_ms": 1.286,
+          "vector_prepare_ms": 7.757,
+          "fts_build_ms": 0.624,
+          "fact_count": 44,
+          "episode_ms": 4.808,
+          "embedding_ms": 26.767
+        },
+        "parity": true
+      },
+      {
+        "id": "q18",
+        "question": "Redis ya es una decision tomada para Nexo?",
+        "expected": [
+          "a33"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a33",
+          "a25",
+          "a32",
+          "e02",
+          "a08",
+          "a23",
+          "a19",
+          "a30",
+          "a22",
+          "a31",
+          "a05",
+          "a29"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a33",
+          "a25",
+          "a32"
+        ],
+        "pool": [
+          "a33",
+          "a25",
+          "a32",
+          "e02",
+          "a08",
+          "a23",
+          "a19",
+          "a30",
+          "a22",
+          "a31",
+          "a05",
+          "a29",
+          "a04",
+          "e03",
+          "a26"
+        ],
+        "ms": 28.862,
+        "count": 15,
+        "history": false,
+        "cold_ms": 42.519,
+        "profile": {
+          "vector_search_ms": 0.05,
+          "lexical_search_ms": 0.084,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.418,
+          "embedding_ms": 21.655
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.027,
+          "lexical_search_ms": 0.085,
+          "cache_hit": false,
+          "catalog_load_ms": 1.115,
+          "vector_prepare_ms": 7.665,
+          "fts_build_ms": 0.395,
+          "fact_count": 44,
+          "episode_ms": 5.509,
+          "embedding_ms": 25.79
+        },
+        "parity": true
+      },
+      {
+        "id": "q19",
+        "question": "Como prefiere aprender el usuario?",
+        "expected": [
+          "a36"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a36",
+          "a18",
+          "a09",
+          "a31",
+          "a26",
+          "a32",
+          "a06",
+          "a29",
+          "e01",
+          "a12",
+          "a08",
+          "a40"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a36",
+          "a18",
+          "a09"
+        ],
+        "pool": [
+          "a36",
+          "a18",
+          "a09",
+          "a31",
+          "a26",
+          "a32",
+          "a06",
+          "a29",
+          "e01",
+          "a12",
+          "a08",
+          "a40",
+          "e03",
+          "e02"
+        ],
+        "ms": 34.086,
+        "count": 14,
+        "history": false,
+        "cold_ms": 52.095,
+        "profile": {
+          "vector_search_ms": 0.044,
+          "lexical_search_ms": 0.059,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 6.206,
+          "embedding_ms": 26.072
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.045,
+          "lexical_search_ms": 0.121,
+          "cache_hit": false,
+          "catalog_load_ms": 1.239,
+          "vector_prepare_ms": 7.41,
+          "fts_build_ms": 0.66,
+          "fact_count": 44,
+          "episode_ms": 5.665,
+          "embedding_ms": 34.437
+        },
+        "parity": true
+      },
+      {
+        "id": "q20",
+        "question": "Que condicion necesita Boreal para permitir acceso desde afuera?",
+        "expected": [
+          "a37"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a37",
+          "a28",
+          "a21",
+          "a20",
+          "a14",
+          "a11",
+          "a26",
+          "a10",
+          "a09",
+          "a27",
+          "a19",
+          "b02"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a37",
+          "a28",
+          "a21"
+        ],
+        "pool": [
+          "a37",
+          "a28",
+          "a21",
+          "a20",
+          "a14",
+          "a11",
+          "a26",
+          "a10",
+          "a09",
+          "a27",
+          "a19",
+          "b02",
+          "e03"
+        ],
+        "ms": 44.764,
+        "count": 13,
+        "history": false,
+        "cold_ms": 47.344,
+        "profile": {
+          "vector_search_ms": 0.051,
+          "lexical_search_ms": 0.09,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 4.725,
+          "embedding_ms": 37.917
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.029,
+          "lexical_search_ms": 0.088,
+          "cache_hit": false,
+          "catalog_load_ms": 1.16,
+          "vector_prepare_ms": 6.293,
+          "fts_build_ms": 0.46,
+          "fact_count": 44,
+          "episode_ms": 5.255,
+          "embedding_ms": 32.389
+        },
+        "parity": true
+      },
+      {
+        "id": "q21",
+        "question": "Que sensor usaba el antiguo prototipo Gema?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b01",
+          "a29",
+          "a30",
+          "a31",
+          "b03",
+          "a18",
+          "b04",
+          "a35",
+          "a22",
+          "b02",
+          "a32",
+          "a05"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b01",
+          "a29",
+          "a30"
+        ],
+        "pool": [
+          "b01",
+          "a29",
+          "a30",
+          "a31",
+          "b03",
+          "a18",
+          "b04",
+          "a35",
+          "a22",
+          "b02",
+          "a32",
+          "a05",
+          "t01",
+          "t02",
+          "t03",
+          "e03",
+          "e02"
+        ],
+        "ms": 26.658,
+        "count": 17,
+        "history": true,
+        "cold_ms": 38.962,
+        "profile": {
+          "vector_search_ms": 0.046,
+          "lexical_search_ms": 0.078,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 47,
+          "episode_ms": 5.778,
+          "embedding_ms": 18.922
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.046,
+          "lexical_search_ms": 0.111,
+          "cache_hit": false,
+          "catalog_load_ms": 1.087,
+          "vector_prepare_ms": 8.388,
+          "fts_build_ms": 0.614,
+          "fact_count": 47,
+          "episode_ms": 6.695,
+          "embedding_ms": 20.353
+        },
+        "parity": true
+      },
+      {
+        "id": "q22",
+        "question": "Recuerdas el codigo LAB-4721 del laboratorio?",
+        "expected": [
+          "b02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b02",
+          "a17",
+          "a18",
+          "e03",
+          "a15",
+          "a05",
+          "a14",
+          "a19",
+          "a06",
+          "a27",
+          "b04",
+          "a08"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "b02",
+          "a17",
+          "a18"
+        ],
+        "pool": [
+          "b02",
+          "a17",
+          "a18",
+          "e03",
+          "a15",
+          "a05",
+          "a14",
+          "a19",
+          "a06",
+          "a27",
+          "b04",
+          "a08",
+          "e01",
+          "e02",
+          "a34"
+        ],
+        "ms": 28.705,
+        "count": 15,
+        "history": false,
+        "cold_ms": 44.733,
+        "profile": {
+          "vector_search_ms": 0.049,
+          "lexical_search_ms": 0.082,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.775,
+          "embedding_ms": 20.691
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.037,
+          "lexical_search_ms": 0.125,
+          "cache_hit": false,
+          "catalog_load_ms": 1.149,
+          "vector_prepare_ms": 8.035,
+          "fts_build_ms": 0.615,
+          "fact_count": 44,
+          "episode_ms": 5.677,
+          "embedding_ms": 27.204
+        },
+        "parity": true
+      },
+      {
+        "id": "q23",
+        "question": "Cual era la URL del manual de la impresora Delta?",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b03",
+          "a22",
+          "a24",
+          "a06",
+          "a23",
+          "e01",
+          "a18",
+          "a11",
+          "a08",
+          "b04",
+          "a04",
+          "a25"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b03",
+          "a22",
+          "a24"
+        ],
+        "pool": [
+          "b03",
+          "a22",
+          "a24",
+          "a06",
+          "a23",
+          "e01",
+          "a18",
+          "a11",
+          "a08",
+          "b04",
+          "a04",
+          "a25",
+          "t01",
+          "t02",
+          "t03",
+          "e03",
+          "e02"
+        ],
+        "ms": 30.591,
+        "count": 17,
+        "history": true,
+        "cold_ms": 44.713,
+        "profile": {
+          "vector_search_ms": 0.039,
+          "lexical_search_ms": 0.067,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 47,
+          "episode_ms": 5.385,
+          "embedding_ms": 23.004
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.029,
+          "lexical_search_ms": 0.086,
+          "cache_hit": false,
+          "catalog_load_ms": 1.327,
+          "vector_prepare_ms": 8.382,
+          "fts_build_ms": 0.407,
+          "fact_count": 47,
+          "episode_ms": 5.598,
+          "embedding_ms": 27.302
+        },
+        "parity": true
+      },
+      {
+        "id": "q24",
+        "question": "Que puerto usaba el antiguo servidor de audio?",
+        "expected": [
+          "b04"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b04",
+          "a18",
+          "a17",
+          "a37",
+          "b03",
+          "a15",
+          "e03",
+          "a13",
+          "b02",
+          "a34",
+          "a25",
+          "a19"
+        ],
+        "historical": [
+          "t01",
+          "t03",
+          "t02"
+        ],
+        "top3_diagnostic": [
+          "b04",
+          "a18",
+          "a17"
+        ],
+        "pool": [
+          "b04",
+          "a18",
+          "a17",
+          "a37",
+          "b03",
+          "a15",
+          "e03",
+          "a13",
+          "b02",
+          "a34",
+          "a25",
+          "a19",
+          "t01",
+          "t03",
+          "t02",
+          "b01",
+          "e02",
+          "e01"
+        ],
+        "ms": 31.329,
+        "count": 18,
+        "history": true,
+        "cold_ms": 41.943,
+        "profile": {
+          "vector_search_ms": 0.062,
+          "lexical_search_ms": 0.106,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 47,
+          "episode_ms": 7.002,
+          "embedding_ms": 22.46
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.029,
+          "lexical_search_ms": 0.097,
+          "cache_hit": false,
+          "catalog_load_ms": 1.537,
+          "vector_prepare_ms": 7.06,
+          "fts_build_ms": 0.418,
+          "fact_count": 47,
+          "episode_ms": 5.509,
+          "embedding_ms": 25.707
+        },
+        "parity": true
+      },
+      {
+        "id": "q25",
+        "question": "Que base de datos principal utilizaba Faro antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a01",
+          "a03",
+          "a02",
+          "a04",
+          "a05",
+          "a06",
+          "a35",
+          "a22",
+          "a08",
+          "a18",
+          "a23",
+          "b01"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "pool": [
+          "a01",
+          "a03",
+          "a02",
+          "a04",
+          "a05",
+          "a06",
+          "a35",
+          "a22",
+          "a08",
+          "a18",
+          "a23",
+          "b01",
+          "t01",
+          "t02",
+          "t03",
+          "e03",
+          "e02",
+          "e01"
+        ],
+        "ms": 27.463,
+        "count": 18,
+        "history": true,
+        "cold_ms": 37.801,
+        "profile": {
+          "vector_search_ms": 0.045,
+          "lexical_search_ms": 0.081,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 47,
+          "episode_ms": 5.542,
+          "embedding_ms": 20.139
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.034,
+          "lexical_search_ms": 0.107,
+          "cache_hit": false,
+          "catalog_load_ms": 1.164,
+          "vector_prepare_ms": 6.98,
+          "fts_build_ms": 0.438,
+          "fact_count": 47,
+          "episode_ms": 5.711,
+          "embedding_ms": 21.328
+        },
+        "parity": true
+      },
+      {
+        "id": "q26",
+        "question": "Cual era el tema anterior de Coral?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a12",
+          "a13",
+          "a10",
+          "a14",
+          "a39",
+          "a11",
+          "a28",
+          "a32",
+          "a21",
+          "a20",
+          "a05",
+          "e01"
+        ],
+        "historical": [
+          "t02",
+          "t03",
+          "t01"
+        ],
+        "top3_diagnostic": [
+          "t02",
+          "t03",
+          "t01"
+        ],
+        "pool": [
+          "a12",
+          "a13",
+          "a10",
+          "a14",
+          "a39",
+          "a11",
+          "a28",
+          "a32",
+          "a21",
+          "a20",
+          "a05",
+          "e01",
+          "t02",
+          "t03",
+          "t01",
+          "e03",
+          "e02"
+        ],
+        "ms": 33.496,
+        "count": 17,
+        "history": true,
+        "cold_ms": 43.488,
+        "profile": {
+          "vector_search_ms": 0.092,
+          "lexical_search_ms": 0.156,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 47,
+          "episode_ms": 7.86,
+          "embedding_ms": 22.887
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.03,
+          "lexical_search_ms": 0.085,
+          "cache_hit": false,
+          "catalog_load_ms": 1.365,
+          "vector_prepare_ms": 7.064,
+          "fts_build_ms": 0.411,
+          "fact_count": 47,
+          "episode_ms": 5.287,
+          "embedding_ms": 27.556
+        },
+        "parity": true
+      },
+      {
+        "id": "q27",
+        "question": "Que dia estaba programada originalmente la reunion de Boreal?",
+        "expected": [
+          "t03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a20",
+          "a21",
+          "a28",
+          "a37",
+          "a27",
+          "e01",
+          "e03",
+          "a14",
+          "a23",
+          "a11",
+          "e02",
+          "a10"
+        ],
+        "historical": [
+          "t03",
+          "t02",
+          "t01"
+        ],
+        "top3_diagnostic": [
+          "t03",
+          "t02",
+          "t01"
+        ],
+        "pool": [
+          "a20",
+          "a21",
+          "a28",
+          "a37",
+          "a27",
+          "e01",
+          "e03",
+          "a14",
+          "a23",
+          "a11",
+          "e02",
+          "a10",
+          "t03",
+          "t02",
+          "t01",
+          "b03"
+        ],
+        "ms": 32.826,
+        "count": 16,
+        "history": true,
+        "cold_ms": 49.081,
+        "profile": {
+          "vector_search_ms": 0.072,
+          "lexical_search_ms": 0.131,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 47,
+          "episode_ms": 6.27,
+          "embedding_ms": 24.601
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.036,
+          "lexical_search_ms": 0.135,
+          "cache_hit": false,
+          "catalog_load_ms": 1.328,
+          "vector_prepare_ms": 11.804,
+          "fts_build_ms": 0.647,
+          "fact_count": 47,
+          "episode_ms": 5.615,
+          "embedding_ms": 27.161
+        },
+        "parity": true
+      },
+      {
+        "id": "q28",
+        "question": "Dame la URL del esquema de Lince que compartimos en noviembre",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e01",
+          "a08",
+          "a09",
+          "a07",
+          "b03",
+          "a38",
+          "a06",
+          "a23",
+          "a11",
+          "a27",
+          "a04",
+          "a05"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e01",
+          "a08",
+          "a09"
+        ],
+        "pool": [
+          "e01",
+          "a08",
+          "a09",
+          "a07",
+          "b03",
+          "a38",
+          "a06",
+          "a23",
+          "a11",
+          "a27",
+          "a04",
+          "a05",
+          "e03",
+          "e02"
+        ],
+        "ms": 31.75,
+        "count": 14,
+        "history": false,
+        "cold_ms": 48.077,
+        "profile": {
+          "vector_search_ms": 0.057,
+          "lexical_search_ms": 0.108,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 6.224,
+          "embedding_ms": 23.179
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.027,
+          "lexical_search_ms": 0.084,
+          "cache_hit": false,
+          "catalog_load_ms": 1.746,
+          "vector_prepare_ms": 7.843,
+          "fts_build_ms": 0.421,
+          "fact_count": 44,
+          "episode_ms": 6.239,
+          "embedding_ms": 29.349
+        },
+        "parity": true
+      },
+      {
+        "id": "q29",
+        "question": "Como se llamaba el archivo de configuracion de Nexo?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e02",
+          "a25",
+          "a32",
+          "a33",
+          "b04",
+          "a05",
+          "a03",
+          "e03",
+          "a39",
+          "a06",
+          "b03",
+          "a10"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e02",
+          "a25",
+          "a32"
+        ],
+        "pool": [
+          "e02",
+          "a25",
+          "a32",
+          "a33",
+          "b04",
+          "a05",
+          "a03",
+          "e03",
+          "a39",
+          "a06",
+          "b03",
+          "a10",
+          "e01",
+          "a26"
+        ],
+        "ms": 29.677,
+        "count": 14,
+        "history": false,
+        "cold_ms": 42.473,
+        "profile": {
+          "vector_search_ms": 0.045,
+          "lexical_search_ms": 0.1,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.985,
+          "embedding_ms": 21.382
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.059,
+          "lexical_search_ms": 0.138,
+          "cache_hit": false,
+          "catalog_load_ms": 1.205,
+          "vector_prepare_ms": 10.663,
+          "fts_build_ms": 0.803,
+          "fact_count": 44,
+          "episode_ms": 6.819,
+          "embedding_ms": 20.072
+        },
+        "parity": true
+      },
+      {
+        "id": "q30",
+        "question": "Recupera el ticket AX-9182",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e03",
+          "a18",
+          "b02",
+          "b04",
+          "a27",
+          "b03",
+          "a05",
+          "a26",
+          "a03",
+          "a04",
+          "a34",
+          "a17"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e03",
+          "a18",
+          "b02"
+        ],
+        "pool": [
+          "e03",
+          "a18",
+          "b02",
+          "b04",
+          "a27",
+          "b03",
+          "a05",
+          "a26",
+          "a03",
+          "a04",
+          "a34",
+          "a17",
+          "e02"
+        ],
+        "ms": 36.497,
+        "count": 13,
+        "history": false,
+        "cold_ms": 47.887,
+        "profile": {
+          "vector_search_ms": 0.057,
+          "lexical_search_ms": 0.057,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 6.879,
+          "embedding_ms": 27.201
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.035,
+          "lexical_search_ms": 0.057,
+          "cache_hit": false,
+          "catalog_load_ms": 1.392,
+          "vector_prepare_ms": 9.216,
+          "fts_build_ms": 0.441,
+          "fact_count": 44,
+          "episode_ms": 5.974,
+          "embedding_ms": 28.456
+        },
+        "parity": true
+      },
+      {
+        "id": "q31",
+        "question": "Cual es la comida favorita del usuario?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a36",
+          "a09",
+          "a32",
+          "a01",
+          "a05",
+          "a08",
+          "a12",
+          "a17",
+          "a18",
+          "e02",
+          "a29",
+          "a03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a36",
+          "a09",
+          "a32"
+        ],
+        "pool": [
+          "a36",
+          "a09",
+          "a32",
+          "a01",
+          "a05",
+          "a08",
+          "a12",
+          "a17",
+          "a18",
+          "e02",
+          "a29",
+          "a03",
+          "e01"
+        ],
+        "ms": 31.68,
+        "count": 13,
+        "history": false,
+        "cold_ms": 69.527,
+        "profile": {
+          "vector_search_ms": 0.044,
+          "lexical_search_ms": 0.06,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 6.352,
+          "embedding_ms": 23.705
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.037,
+          "lexical_search_ms": 0.095,
+          "cache_hit": false,
+          "catalog_load_ms": 0.858,
+          "vector_prepare_ms": 8.205,
+          "fts_build_ms": 0.675,
+          "fact_count": 44,
+          "episode_ms": 5.486,
+          "embedding_ms": 52.253
+        },
+        "parity": true
+      },
+      {
+        "id": "q32",
+        "question": "Que GPU tiene el equipo de Boreal?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a28",
+          "a37",
+          "a21",
+          "a20",
+          "a15",
+          "a16",
+          "a40",
+          "a14",
+          "a10",
+          "e03",
+          "a09",
+          "a18"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a28",
+          "a37",
+          "a21"
+        ],
+        "pool": [
+          "a28",
+          "a37",
+          "a21",
+          "a20",
+          "a15",
+          "a16",
+          "a40",
+          "a14",
+          "a10",
+          "e03",
+          "a09",
+          "a18",
+          "a35",
+          "a33",
+          "e02",
+          "e01"
+        ],
+        "ms": 29.013,
+        "count": 16,
+        "history": false,
+        "cold_ms": 60.342,
+        "profile": {
+          "vector_search_ms": 0.05,
+          "lexical_search_ms": 0.084,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.418,
+          "embedding_ms": 21.616
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.03,
+          "lexical_search_ms": 0.084,
+          "cache_hit": false,
+          "catalog_load_ms": 1.207,
+          "vector_prepare_ms": 6.677,
+          "fts_build_ms": 0.409,
+          "fact_count": 44,
+          "episode_ms": 5.27,
+          "embedding_ms": 44.904
+        },
+        "parity": true
+      },
+      {
+        "id": "q33",
+        "question": "Cual es el sueldo mensual de Marta?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a40",
+          "a27",
+          "a04",
+          "a20",
+          "a39",
+          "a05",
+          "a36",
+          "a21",
+          "a08",
+          "e03",
+          "a09",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a40",
+          "a27",
+          "a04"
+        ],
+        "pool": [
+          "a40",
+          "a27",
+          "a04",
+          "a20",
+          "a39",
+          "a05",
+          "a36",
+          "a21",
+          "a08",
+          "e03",
+          "a09",
+          "a06",
+          "e02",
+          "e01",
+          "a26"
+        ],
+        "ms": 27.479,
+        "count": 15,
+        "history": false,
+        "cold_ms": 37.24,
+        "profile": {
+          "vector_search_ms": 0.047,
+          "lexical_search_ms": 0.068,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.169,
+          "embedding_ms": 20.303
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.032,
+          "lexical_search_ms": 0.075,
+          "cache_hit": false,
+          "catalog_load_ms": 1.289,
+          "vector_prepare_ms": 6.943,
+          "fts_build_ms": 0.413,
+          "fact_count": 44,
+          "episode_ms": 5.273,
+          "embedding_ms": 21.545
+        },
+        "parity": true
+      },
+      {
+        "id": "q34",
+        "question": "Cual es la contrasena de la base de datos de Faro?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a01",
+          "a03",
+          "a05",
+          "a06",
+          "a04",
+          "a35",
+          "a02",
+          "a08",
+          "a40",
+          "a23",
+          "a22",
+          "a24"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a01",
+          "a03",
+          "a05"
+        ],
+        "pool": [
+          "a01",
+          "a03",
+          "a05",
+          "a06",
+          "a04",
+          "a35",
+          "a02",
+          "a08",
+          "a40",
+          "a23",
+          "a22",
+          "a24",
+          "e02",
+          "e01",
+          "e03"
+        ],
+        "ms": 29.591,
+        "count": 15,
+        "history": false,
+        "cold_ms": 76.869,
+        "profile": {
+          "vector_search_ms": 0.049,
+          "lexical_search_ms": 0.092,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 44,
+          "episode_ms": 5.429,
+          "embedding_ms": 22.456
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.048,
+          "lexical_search_ms": 0.147,
+          "cache_hit": false,
+          "catalog_load_ms": 1.337,
+          "vector_prepare_ms": 8.497,
+          "fts_build_ms": 0.632,
+          "fact_count": 44,
+          "episode_ms": 6.221,
+          "embedding_ms": 57.93
+        },
+        "parity": true
+      }
+    ],
+    "metrics": {
+      "queries": 34,
+      "answerable": 30,
+      "top3_diagnostic_complete": 29,
+      "candidate_hit": 30,
+      "candidate_complete": 30,
+      "forbidden_in_pool": 5,
+      "unknown": 4,
+      "empty_unknown": 0,
+      "median_ms": 29.84,
+      "median_candidates": 15.0,
+      "max_candidates": 18,
+      "cold_median_ms": 47.47,
+      "parity": 34,
+      "cold_profile_median": {
+        "catalog_load_ms": 1.26,
+        "vector_prepare_ms": 7.71,
+        "fts_build_ms": 0.44,
+        "vector_search_ms": 0.03,
+        "lexical_search_ms": 0.1,
+        "embedding_ms": 28.36,
+        "episode_ms": 5.55
+      },
+      "warm_profile_median": {
+        "vector_search_ms": 0.05,
+        "lexical_search_ms": 0.08,
+        "embedding_ms": 22.38,
+        "episode_ms": 5.42
+      }
+    }
+  },
+  "independent": {
+    "rows": [
+      {
+        "id": "n01",
+        "question": "Que base principal usa Bruma y cual usa su respaldo?",
+        "expected": [
+          "a01",
+          "a03"
+        ],
+        "forbidden": [
+          "t01"
+        ],
+        "primary": [
+          "a03",
+          "a02",
+          "a01",
+          "a05",
+          "a19",
+          "a04",
+          "e01",
+          "e02",
+          "a09",
+          "a20",
+          "a06",
+          "b02"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a03",
+          "a02",
+          "a01"
+        ],
+        "pool": [
+          "a03",
+          "a02",
+          "a01",
+          "a05",
+          "a19",
+          "a04",
+          "e01",
+          "e02",
+          "a09",
+          "a20",
+          "a06",
+          "b02"
+        ],
+        "ms": 26.529,
+        "count": 12,
+        "history": false,
+        "cold_ms": 31.673,
+        "profile": {
+          "vector_search_ms": 0.033,
+          "lexical_search_ms": 0.062,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 6.028,
+          "embedding_ms": 18.984
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.036,
+          "lexical_search_ms": 0.117,
+          "cache_hit": false,
+          "catalog_load_ms": 0.778,
+          "vector_prepare_ms": 3.166,
+          "fts_build_ms": 0.534,
+          "fact_count": 23,
+          "episode_ms": 5.214,
+          "embedding_ms": 19.757
+        },
+        "parity": true
+      },
+      {
+        "id": "n02",
+        "question": "Que formatos de Bruma ya funcionan y cuales faltan?",
+        "expected": [
+          "a04",
+          "a05"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a05",
+          "a02",
+          "a04",
+          "a03",
+          "a01",
+          "e01",
+          "a19",
+          "a20",
+          "b02",
+          "a17",
+          "e02",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a05",
+          "a02",
+          "a04"
+        ],
+        "pool": [
+          "a05",
+          "a02",
+          "a04",
+          "a03",
+          "a01",
+          "e01",
+          "a19",
+          "a20",
+          "b02",
+          "a17",
+          "e02",
+          "a06",
+          "e03"
+        ],
+        "ms": 30.152,
+        "count": 13,
+        "history": false,
+        "cold_ms": 34.45,
+        "profile": {
+          "vector_search_ms": 0.04,
+          "lexical_search_ms": 0.079,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 5.353,
+          "embedding_ms": 22.678
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.036,
+          "lexical_search_ms": 0.147,
+          "cache_hit": false,
+          "catalog_load_ms": 0.803,
+          "vector_prepare_ms": 4.773,
+          "fts_build_ms": 0.674,
+          "fact_count": 23,
+          "episode_ms": 5.217,
+          "embedding_ms": 20.539
+        },
+        "parity": true
+      },
+      {
+        "id": "n03",
+        "question": "Ya migro Vela a CockroachDB?",
+        "expected": [
+          "a06",
+          "a07"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a07",
+          "a06",
+          "a20",
+          "a09",
+          "e02",
+          "a08",
+          "a03",
+          "a01",
+          "a12",
+          "a05",
+          "a04",
+          "e01"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a07",
+          "a06",
+          "a20"
+        ],
+        "pool": [
+          "a07",
+          "a06",
+          "a20",
+          "a09",
+          "e02",
+          "a08",
+          "a03",
+          "a01",
+          "a12",
+          "a05",
+          "a04",
+          "e01"
+        ],
+        "ms": 31.253,
+        "count": 12,
+        "history": false,
+        "cold_ms": 45.449,
+        "profile": {
+          "vector_search_ms": 0.042,
+          "lexical_search_ms": 0.085,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 6.431,
+          "embedding_ms": 22.143
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.024,
+          "lexical_search_ms": 0.083,
+          "cache_hit": false,
+          "catalog_load_ms": 0.531,
+          "vector_prepare_ms": 4.424,
+          "fts_build_ms": 0.385,
+          "fact_count": 23,
+          "episode_ms": 6.113,
+          "embedding_ms": 32.244
+        },
+        "parity": true
+      },
+      {
+        "id": "n04",
+        "question": "Vela permite entrar a produccion con contrasena?",
+        "expected": [
+          "a08"
+        ],
+        "forbidden": [
+          "a09"
+        ],
+        "primary": [
+          "a09",
+          "a06",
+          "a20",
+          "e02",
+          "a08",
+          "a07",
+          "a05",
+          "a04",
+          "a03",
+          "a01",
+          "a16",
+          "a19"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a09",
+          "a06",
+          "a20"
+        ],
+        "pool": [
+          "a09",
+          "a06",
+          "a20",
+          "e02",
+          "a08",
+          "a07",
+          "a05",
+          "a04",
+          "a03",
+          "a01",
+          "a16",
+          "a19",
+          "a10"
+        ],
+        "ms": 28.154,
+        "count": 13,
+        "history": false,
+        "cold_ms": 33.557,
+        "profile": {
+          "vector_search_ms": 0.046,
+          "lexical_search_ms": 0.112,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 5.888,
+          "embedding_ms": 19.895
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.029,
+          "lexical_search_ms": 0.113,
+          "cache_hit": false,
+          "catalog_load_ms": 0.571,
+          "vector_prepare_ms": 4.669,
+          "fts_build_ms": 0.52,
+          "fact_count": 23,
+          "episode_ms": 5.326,
+          "embedding_ms": 20.417
+        },
+        "parity": true
+      },
+      {
+        "id": "n05",
+        "question": "Puedo publicar cualquier archivo de Arco en internet?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a10",
+          "a11",
+          "a13",
+          "a12",
+          "a16",
+          "e01",
+          "a17",
+          "a04",
+          "a18",
+          "a20",
+          "a08",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a10",
+          "a11",
+          "a13"
+        ],
+        "pool": [
+          "a10",
+          "a11",
+          "a13",
+          "a12",
+          "a16",
+          "e01",
+          "a17",
+          "a04",
+          "a18",
+          "a20",
+          "a08",
+          "a06",
+          "e02",
+          "e03"
+        ],
+        "ms": 28.796,
+        "count": 14,
+        "history": false,
+        "cold_ms": 33.516,
+        "profile": {
+          "vector_search_ms": 0.047,
+          "lexical_search_ms": 0.098,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 7.079,
+          "embedding_ms": 19.303
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.031,
+          "lexical_search_ms": 0.115,
+          "cache_hit": false,
+          "catalog_load_ms": 0.875,
+          "vector_prepare_ms": 3.278,
+          "fts_build_ms": 0.555,
+          "fact_count": 23,
+          "episode_ms": 6.329,
+          "embedding_ms": 20.148
+        },
+        "parity": true
+      },
+      {
+        "id": "n06",
+        "question": "Redis ya fue autorizado para Arco?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a12",
+          "a10",
+          "a13",
+          "a11",
+          "a04",
+          "a03",
+          "e01",
+          "e02",
+          "a16",
+          "a17",
+          "a05",
+          "a09"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a12",
+          "a10",
+          "a13"
+        ],
+        "pool": [
+          "a12",
+          "a10",
+          "a13",
+          "a11",
+          "a04",
+          "a03",
+          "e01",
+          "e02",
+          "a16",
+          "a17",
+          "a05",
+          "a09"
+        ],
+        "ms": 28.057,
+        "count": 12,
+        "history": false,
+        "cold_ms": 51.4,
+        "profile": {
+          "vector_search_ms": 0.042,
+          "lexical_search_ms": 0.086,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 5.278,
+          "embedding_ms": 21.122
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.028,
+          "lexical_search_ms": 0.117,
+          "cache_hit": false,
+          "catalog_load_ms": 0.589,
+          "vector_prepare_ms": 4.315,
+          "fts_build_ms": 0.538,
+          "fact_count": 23,
+          "episode_ms": 4.677,
+          "embedding_ms": 39.246
+        },
+        "parity": true
+      },
+      {
+        "id": "n07",
+        "question": "Cuando y donde sera la reunion de Cauce?",
+        "expected": [
+          "a14",
+          "a15"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "primary": [
+          "a14",
+          "a15",
+          "a16",
+          "e01",
+          "a05",
+          "e02",
+          "a07",
+          "a11",
+          "a20",
+          "a09",
+          "a13",
+          "a04"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a14",
+          "a15",
+          "a16"
+        ],
+        "pool": [
+          "a14",
+          "a15",
+          "a16",
+          "e01",
+          "a05",
+          "e02",
+          "a07",
+          "a11",
+          "a20",
+          "a09",
+          "a13",
+          "a04",
+          "e03",
+          "a17"
+        ],
+        "ms": 27.536,
+        "count": 14,
+        "history": false,
+        "cold_ms": 65.143,
+        "profile": {
+          "vector_search_ms": 0.035,
+          "lexical_search_ms": 0.061,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 5.206,
+          "embedding_ms": 20.572
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.022,
+          "lexical_search_ms": 0.075,
+          "cache_hit": false,
+          "catalog_load_ms": 0.484,
+          "vector_prepare_ms": 3.391,
+          "fts_build_ms": 0.347,
+          "fact_count": 23,
+          "episode_ms": 4.635,
+          "embedding_ms": 54.554
+        },
+        "parity": true
+      },
+      {
+        "id": "n08",
+        "question": "Como se verifica la integridad de los archivos comprimidos que sube Cauce?",
+        "expected": [
+          "a16",
+          "a17",
+          "a18"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a16",
+          "a17",
+          "a15",
+          "a18",
+          "a09",
+          "a03",
+          "a14",
+          "a10",
+          "a19",
+          "e01",
+          "a11",
+          "a05"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a16",
+          "a17",
+          "a15"
+        ],
+        "pool": [
+          "a16",
+          "a17",
+          "a15",
+          "a18",
+          "a09",
+          "a03",
+          "a14",
+          "a10",
+          "a19",
+          "e01",
+          "a11",
+          "a05",
+          "e02",
+          "e03"
+        ],
+        "ms": 31.232,
+        "count": 14,
+        "history": false,
+        "cold_ms": 38.777,
+        "profile": {
+          "vector_search_ms": 0.043,
+          "lexical_search_ms": 0.09,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 5.787,
+          "embedding_ms": 23.222
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.024,
+          "lexical_search_ms": 0.086,
+          "cache_hit": false,
+          "catalog_load_ms": 0.864,
+          "vector_prepare_ms": 5.454,
+          "fts_build_ms": 0.487,
+          "fact_count": 23,
+          "episode_ms": 4.847,
+          "embedding_ms": 25.014
+        },
+        "parity": true
+      },
+      {
+        "id": "n09",
+        "question": "Que sensor tenia el antiguo dispositivo Loto?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b01",
+          "b03",
+          "b02",
+          "a19",
+          "a04",
+          "a03",
+          "a16",
+          "e01",
+          "a05",
+          "a06",
+          "a09",
+          "a13"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b01",
+          "b03",
+          "b02"
+        ],
+        "pool": [
+          "b01",
+          "b03",
+          "b02",
+          "a19",
+          "a04",
+          "a03",
+          "a16",
+          "e01",
+          "a05",
+          "a06",
+          "a09",
+          "a13",
+          "t01",
+          "t02",
+          "t03",
+          "e03",
+          "e02"
+        ],
+        "ms": 28.212,
+        "count": 17,
+        "history": true,
+        "cold_ms": 39.704,
+        "profile": {
+          "vector_search_ms": 0.036,
+          "lexical_search_ms": 0.061,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 26,
+          "episode_ms": 5.532,
+          "embedding_ms": 21.698
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.023,
+          "lexical_search_ms": 0.103,
+          "cache_hit": false,
+          "catalog_load_ms": 0.846,
+          "vector_prepare_ms": 6.339,
+          "fts_build_ms": 0.53,
+          "fact_count": 26,
+          "episode_ms": 4.616,
+          "embedding_ms": 25.97
+        },
+        "parity": true
+      },
+      {
+        "id": "n10",
+        "question": "Recupera INV-3907",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b03",
+          "a04",
+          "b02",
+          "a05",
+          "a20",
+          "e03",
+          "a07",
+          "a10",
+          "e01",
+          "a17",
+          "a16",
+          "a12"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "b03",
+          "a04",
+          "b02"
+        ],
+        "pool": [
+          "b03",
+          "a04",
+          "b02",
+          "a05",
+          "a20",
+          "e03",
+          "a07",
+          "a10",
+          "e01",
+          "a17",
+          "a16",
+          "a12"
+        ],
+        "ms": 48.969,
+        "count": 12,
+        "history": false,
+        "cold_ms": 50.753,
+        "profile": {
+          "vector_search_ms": 0.034,
+          "lexical_search_ms": 0.053,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 4.534,
+          "embedding_ms": 42.365
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.023,
+          "lexical_search_ms": 0.072,
+          "cache_hit": false,
+          "catalog_load_ms": 0.736,
+          "vector_prepare_ms": 2.759,
+          "fts_build_ms": 0.356,
+          "fact_count": 23,
+          "episode_ms": 5.688,
+          "embedding_ms": 38.572
+        },
+        "parity": true
+      },
+      {
+        "id": "n11",
+        "question": "Que base principal tenia Bruma antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a05",
+          "a03",
+          "a02",
+          "a01",
+          "a19",
+          "a04",
+          "e01",
+          "e02",
+          "b02",
+          "a09",
+          "a07",
+          "a15"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "pool": [
+          "a05",
+          "a03",
+          "a02",
+          "a01",
+          "a19",
+          "a04",
+          "e01",
+          "e02",
+          "b02",
+          "a09",
+          "a07",
+          "a15",
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "ms": 46.102,
+        "count": 15,
+        "history": true,
+        "cold_ms": 33.26,
+        "profile": {
+          "vector_search_ms": 0.055,
+          "lexical_search_ms": 0.12,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 26,
+          "episode_ms": 6.725,
+          "embedding_ms": 37.066
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.027,
+          "lexical_search_ms": 0.107,
+          "cache_hit": false,
+          "catalog_load_ms": 0.746,
+          "vector_prepare_ms": 4.909,
+          "fts_build_ms": 0.359,
+          "fact_count": 26,
+          "episode_ms": 5.104,
+          "embedding_ms": 20.426
+        },
+        "parity": true
+      },
+      {
+        "id": "n12",
+        "question": "Que color tenia anteriormente Arco?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a13",
+          "a11",
+          "a10",
+          "a12",
+          "a04",
+          "b03",
+          "b02",
+          "a17",
+          "e01",
+          "b01",
+          "a16",
+          "a05"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "pool": [
+          "a13",
+          "a11",
+          "a10",
+          "a12",
+          "a04",
+          "b03",
+          "b02",
+          "a17",
+          "e01",
+          "b01",
+          "a16",
+          "a05",
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "ms": 46.629,
+        "count": 15,
+        "history": true,
+        "cold_ms": 60.183,
+        "profile": {
+          "vector_search_ms": 0.196,
+          "lexical_search_ms": 0.082,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 26,
+          "episode_ms": 5.11,
+          "embedding_ms": 39.335
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.029,
+          "lexical_search_ms": 0.106,
+          "cache_hit": false,
+          "catalog_load_ms": 0.536,
+          "vector_prepare_ms": 3.752,
+          "fts_build_ms": 0.483,
+          "fact_count": 26,
+          "episode_ms": 4.594,
+          "embedding_ms": 48.496
+        },
+        "parity": true
+      },
+      {
+        "id": "n13",
+        "question": "Dame el enlace al esquema YAML que compartimos en agosto",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e01",
+          "a05",
+          "a20",
+          "e02",
+          "a03",
+          "a18",
+          "a17",
+          "a04",
+          "a11",
+          "a06",
+          "a01",
+          "a07"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e01",
+          "a05",
+          "a20"
+        ],
+        "pool": [
+          "e01",
+          "a05",
+          "a20",
+          "e02",
+          "a03",
+          "a18",
+          "a17",
+          "a04",
+          "a11",
+          "a06",
+          "a01",
+          "a07",
+          "e03"
+        ],
+        "ms": 30.898,
+        "count": 13,
+        "history": false,
+        "cold_ms": 40.91,
+        "profile": {
+          "vector_search_ms": 0.047,
+          "lexical_search_ms": 0.086,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 6.29,
+          "embedding_ms": 22.753
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.022,
+          "lexical_search_ms": 0.076,
+          "cache_hit": false,
+          "catalog_load_ms": 0.783,
+          "vector_prepare_ms": 5.044,
+          "fts_build_ms": 0.367,
+          "fact_count": 23,
+          "episode_ms": 5.728,
+          "embedding_ms": 26.969
+        },
+        "parity": true
+      },
+      {
+        "id": "n14",
+        "question": "Cual es el nombre exacto del archivo de configuracion de Vela?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e02",
+          "a20",
+          "a09",
+          "a07",
+          "a08",
+          "a06",
+          "a16",
+          "a04",
+          "a17",
+          "a05",
+          "b03",
+          "e01"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e02",
+          "a20",
+          "a09"
+        ],
+        "pool": [
+          "e02",
+          "a20",
+          "a09",
+          "a07",
+          "a08",
+          "a06",
+          "a16",
+          "a04",
+          "a17",
+          "a05",
+          "b03",
+          "e01",
+          "e03"
+        ],
+        "ms": 29.27,
+        "count": 13,
+        "history": false,
+        "cold_ms": 40.343,
+        "profile": {
+          "vector_search_ms": 0.047,
+          "lexical_search_ms": 0.098,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 5.982,
+          "embedding_ms": 21.13
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.024,
+          "lexical_search_ms": 0.085,
+          "cache_hit": false,
+          "catalog_load_ms": 0.568,
+          "vector_prepare_ms": 4.247,
+          "fts_build_ms": 0.418,
+          "fact_count": 23,
+          "episode_ms": 5.382,
+          "embedding_ms": 27.918
+        },
+        "parity": true
+      },
+      {
+        "id": "n15",
+        "question": "Cual era el numero del ticket QZ-7849?",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e03",
+          "a17",
+          "b03",
+          "a18",
+          "b02",
+          "a04",
+          "a13",
+          "e01",
+          "a09",
+          "e02",
+          "a07",
+          "a16"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "e03",
+          "a17",
+          "b03"
+        ],
+        "pool": [
+          "e03",
+          "a17",
+          "b03",
+          "a18",
+          "b02",
+          "a04",
+          "a13",
+          "e01",
+          "a09",
+          "e02",
+          "a07",
+          "a16",
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "ms": 27.696,
+        "count": 15,
+        "history": true,
+        "cold_ms": 32.291,
+        "profile": {
+          "vector_search_ms": 0.046,
+          "lexical_search_ms": 0.078,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 26,
+          "episode_ms": 5.063,
+          "embedding_ms": 20.532
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.023,
+          "lexical_search_ms": 0.072,
+          "cache_hit": false,
+          "catalog_load_ms": 0.969,
+          "vector_prepare_ms": 3.93,
+          "fts_build_ms": 0.443,
+          "fact_count": 26,
+          "episode_ms": 5.653,
+          "embedding_ms": 19.562
+        },
+        "parity": true
+      },
+      {
+        "id": "n16",
+        "question": "Que GPU usa la maquina de pruebas de Bruma?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a19",
+          "a02",
+          "a03",
+          "a01",
+          "a05",
+          "a04",
+          "e01",
+          "a09",
+          "b02",
+          "b01",
+          "a06",
+          "a16"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a19",
+          "a02",
+          "a03"
+        ],
+        "pool": [
+          "a19",
+          "a02",
+          "a03",
+          "a01",
+          "a05",
+          "a04",
+          "e01",
+          "a09",
+          "b02",
+          "b01",
+          "a06",
+          "a16",
+          "e02",
+          "e03"
+        ],
+        "ms": 52.358,
+        "count": 14,
+        "history": false,
+        "cold_ms": 54.399,
+        "profile": {
+          "vector_search_ms": 0.041,
+          "lexical_search_ms": 0.084,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 5.033,
+          "embedding_ms": 45.415
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.024,
+          "lexical_search_ms": 0.12,
+          "cache_hit": false,
+          "catalog_load_ms": 0.754,
+          "vector_prepare_ms": 3.477,
+          "fts_build_ms": 0.361,
+          "fact_count": 23,
+          "episode_ms": 4.794,
+          "embedding_ms": 42.784
+        },
+        "parity": true
+      },
+      {
+        "id": "n17",
+        "question": "Cual es la direccion postal del equipo de Arco?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a11",
+          "a13",
+          "a10",
+          "a12",
+          "a04",
+          "a19",
+          "a16",
+          "a17",
+          "e01",
+          "a03",
+          "a20",
+          "b03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a11",
+          "a13",
+          "a10"
+        ],
+        "pool": [
+          "a11",
+          "a13",
+          "a10",
+          "a12",
+          "a04",
+          "a19",
+          "a16",
+          "a17",
+          "e01",
+          "a03",
+          "a20",
+          "b03",
+          "e02",
+          "e03"
+        ],
+        "ms": 28.914,
+        "count": 14,
+        "history": false,
+        "cold_ms": 54.966,
+        "profile": {
+          "vector_search_ms": 0.038,
+          "lexical_search_ms": 0.08,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 5.621,
+          "embedding_ms": 21.642
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.029,
+          "lexical_search_ms": 0.116,
+          "cache_hit": false,
+          "catalog_load_ms": 0.64,
+          "vector_prepare_ms": 2.85,
+          "fts_build_ms": 0.528,
+          "fact_count": 23,
+          "episode_ms": 4.998,
+          "embedding_ms": 43.739
+        },
+        "parity": true
+      },
+      {
+        "id": "n18",
+        "question": "Cual es el presupuesto anual de Cauce?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a16",
+          "a14",
+          "a15",
+          "a05",
+          "a11",
+          "a03",
+          "a13",
+          "a19",
+          "e02",
+          "e01",
+          "a04",
+          "b03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a16",
+          "a14",
+          "a15"
+        ],
+        "pool": [
+          "a16",
+          "a14",
+          "a15",
+          "a05",
+          "a11",
+          "a03",
+          "a13",
+          "a19",
+          "e02",
+          "e01",
+          "a04",
+          "b03",
+          "e03",
+          "a17"
+        ],
+        "ms": 50.274,
+        "count": 14,
+        "history": false,
+        "cold_ms": 65.865,
+        "profile": {
+          "vector_search_ms": 0.041,
+          "lexical_search_ms": 0.072,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 23,
+          "episode_ms": 5.044,
+          "embedding_ms": 43.267
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.022,
+          "lexical_search_ms": 0.073,
+          "cache_hit": false,
+          "catalog_load_ms": 0.749,
+          "vector_prepare_ms": 3.759,
+          "fts_build_ms": 0.371,
+          "fact_count": 23,
+          "episode_ms": 5.157,
+          "embedding_ms": 54.148
+        },
+        "parity": true
+      }
+    ],
+    "metrics": {
+      "queries": 18,
+      "answerable": 15,
+      "top3_diagnostic_complete": 13,
+      "candidate_hit": 15,
+      "candidate_complete": 15,
+      "forbidden_in_pool": 1,
+      "unknown": 3,
+      "empty_unknown": 0,
+      "median_ms": 29.71,
+      "median_candidates": 14.0,
+      "max_candidates": 17,
+      "cold_median_ms": 40.63,
+      "parity": 18,
+      "cold_profile_median": {
+        "catalog_load_ms": 0.75,
+        "vector_prepare_ms": 4.09,
+        "fts_build_ms": 0.46,
+        "vector_search_ms": 0.02,
+        "lexical_search_ms": 0.1,
+        "embedding_ms": 27.44,
+        "episode_ms": 5.19
+      },
+      "warm_profile_median": {
+        "vector_search_ms": 0.04,
+        "lexical_search_ms": 0.08,
+        "embedding_ms": 21.92,
+        "episode_ms": 5.58
+      }
+    }
+  },
+  "adaptive": {
+    "rows": [
+      {
+        "id": "z01",
+        "question": "Que lenguaje usa Marea?",
+        "expected": [
+          "a01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a01",
+          "a05",
+          "a03",
+          "a18",
+          "a02",
+          "a04",
+          "e01",
+          "a12",
+          "a16",
+          "a20",
+          "a15",
+          "a21"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a01",
+          "a05",
+          "a03"
+        ],
+        "pool": [
+          "a01",
+          "a05",
+          "a03",
+          "a18",
+          "a02",
+          "a04",
+          "e01",
+          "a12",
+          "a16",
+          "a20",
+          "a15",
+          "a21"
+        ],
+        "ms": 25.354,
+        "count": 12,
+        "history": false,
+        "cold_ms": 32.166,
+        "profile": {
+          "vector_search_ms": 0.045,
+          "lexical_search_ms": 0.093,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 4.68,
+          "embedding_ms": 18.812
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.028,
+          "lexical_search_ms": 0.105,
+          "cache_hit": false,
+          "catalog_load_ms": 0.793,
+          "vector_prepare_ms": 4.666,
+          "fts_build_ms": 0.36,
+          "fact_count": 25,
+          "episode_ms": 5.297,
+          "embedding_ms": 19.341
+        },
+        "parity": true
+      },
+      {
+        "id": "z02",
+        "question": "Que base principal usa Marea y cual utiliza la herramienta de analisis?",
+        "expected": [
+          "a01",
+          "a02"
+        ],
+        "forbidden": [
+          "t01"
+        ],
+        "primary": [
+          "a02",
+          "a01",
+          "a03",
+          "a05",
+          "a18",
+          "a04",
+          "e01",
+          "a12",
+          "a21",
+          "a20",
+          "a15",
+          "a07"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a02",
+          "a01",
+          "a03"
+        ],
+        "pool": [
+          "a02",
+          "a01",
+          "a03",
+          "a05",
+          "a18",
+          "a04",
+          "e01",
+          "a12",
+          "a21",
+          "a20",
+          "a15",
+          "a07",
+          "e02",
+          "e03"
+        ],
+        "ms": 29.832,
+        "count": 14,
+        "history": false,
+        "cold_ms": 41.018,
+        "profile": {
+          "vector_search_ms": 0.032,
+          "lexical_search_ms": 0.069,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.651,
+          "embedding_ms": 22.321
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.04,
+          "lexical_search_ms": 0.126,
+          "cache_hit": false,
+          "catalog_load_ms": 0.637,
+          "vector_prepare_ms": 4.709,
+          "fts_build_ms": 0.662,
+          "fact_count": 25,
+          "episode_ms": 6.126,
+          "embedding_ms": 26.794
+        },
+        "parity": true
+      },
+      {
+        "id": "z03",
+        "question": "Que formatos ya exporta Marea y cuales le faltan importar?",
+        "expected": [
+          "a03",
+          "a04"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a03",
+          "a04",
+          "a05",
+          "a02",
+          "a01",
+          "a18",
+          "e01",
+          "a08",
+          "a10",
+          "a16",
+          "a20",
+          "b03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a03",
+          "a04",
+          "a05"
+        ],
+        "pool": [
+          "a03",
+          "a04",
+          "a05",
+          "a02",
+          "a01",
+          "a18",
+          "e01",
+          "a08",
+          "a10",
+          "a16",
+          "a20",
+          "b03"
+        ],
+        "ms": 25.897,
+        "count": 12,
+        "history": false,
+        "cold_ms": 42.901,
+        "profile": {
+          "vector_search_ms": 0.044,
+          "lexical_search_ms": 0.113,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.15,
+          "embedding_ms": 18.707
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.021,
+          "lexical_search_ms": 0.089,
+          "cache_hit": false,
+          "catalog_load_ms": 0.795,
+          "vector_prepare_ms": 4.15,
+          "fts_build_ms": 0.38,
+          "fact_count": 25,
+          "episode_ms": 5.114,
+          "embedding_ms": 30.821
+        },
+        "parity": true
+      },
+      {
+        "id": "z04",
+        "question": "Cual es la version actual de Marea?",
+        "expected": [
+          "a05"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a05",
+          "a03",
+          "a18",
+          "a01",
+          "a04",
+          "a02",
+          "e01",
+          "a20",
+          "a21",
+          "a07",
+          "b01",
+          "a16"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a05",
+          "a03",
+          "a18"
+        ],
+        "pool": [
+          "a05",
+          "a03",
+          "a18",
+          "a01",
+          "a04",
+          "a02",
+          "e01",
+          "a20",
+          "a21",
+          "a07",
+          "b01",
+          "a16",
+          "e02",
+          "e03"
+        ],
+        "ms": 27.212,
+        "count": 14,
+        "history": false,
+        "cold_ms": 38.672,
+        "profile": {
+          "vector_search_ms": 0.03,
+          "lexical_search_ms": 0.061,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.188,
+          "embedding_ms": 20.297
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.022,
+          "lexical_search_ms": 0.106,
+          "cache_hit": false,
+          "catalog_load_ms": 0.604,
+          "vector_prepare_ms": 4.048,
+          "fts_build_ms": 0.359,
+          "fact_count": 25,
+          "episode_ms": 5.706,
+          "embedding_ms": 25.879
+        },
+        "parity": true
+      },
+      {
+        "id": "z05",
+        "question": "Cedro ya funciona sobre Kubernetes o sigue con otro sistema?",
+        "expected": [
+          "a06",
+          "a07"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a07",
+          "a06",
+          "a08",
+          "a19",
+          "a09",
+          "e02",
+          "a01",
+          "a12",
+          "b03",
+          "a04",
+          "a17",
+          "e03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a07",
+          "a06",
+          "a08"
+        ],
+        "pool": [
+          "a07",
+          "a06",
+          "a08",
+          "a19",
+          "a09",
+          "e02",
+          "a01",
+          "a12",
+          "b03",
+          "a04",
+          "a17",
+          "e03",
+          "a03"
+        ],
+        "ms": 29.31,
+        "count": 13,
+        "history": false,
+        "cold_ms": 38.915,
+        "profile": {
+          "vector_search_ms": 0.095,
+          "lexical_search_ms": 0.124,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.576,
+          "embedding_ms": 21.055
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.021,
+          "lexical_search_ms": 0.091,
+          "cache_hit": false,
+          "catalog_load_ms": 0.602,
+          "vector_prepare_ms": 3.683,
+          "fts_build_ms": 0.376,
+          "fact_count": 25,
+          "episode_ms": 5.67,
+          "embedding_ms": 26.417
+        },
+        "parity": true
+      },
+      {
+        "id": "z06",
+        "question": "Puedo autenticarme con contrasena en produccion de Cedro?",
+        "expected": [
+          "a08"
+        ],
+        "forbidden": [
+          "a09"
+        ],
+        "primary": [
+          "a08",
+          "a09",
+          "a19",
+          "e02",
+          "a06",
+          "a07",
+          "a10",
+          "e03",
+          "a12",
+          "a21",
+          "b02",
+          "e01"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a08",
+          "a09",
+          "a19"
+        ],
+        "pool": [
+          "a08",
+          "a09",
+          "a19",
+          "e02",
+          "a06",
+          "a07",
+          "a10",
+          "e03",
+          "a12",
+          "a21",
+          "b02",
+          "e01"
+        ],
+        "ms": 29.536,
+        "count": 12,
+        "history": false,
+        "cold_ms": 43.843,
+        "profile": {
+          "vector_search_ms": 0.188,
+          "lexical_search_ms": 0.069,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 6.048,
+          "embedding_ms": 21.352
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.033,
+          "lexical_search_ms": 0.138,
+          "cache_hit": false,
+          "catalog_load_ms": 0.773,
+          "vector_prepare_ms": 5.478,
+          "fts_build_ms": 0.592,
+          "fact_count": 25,
+          "episode_ms": 6.276,
+          "embedding_ms": 28.223
+        },
+        "parity": true
+      },
+      {
+        "id": "z07",
+        "question": "Puedo publicar cualquier documento de Olmo en internet?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a11",
+          "a10",
+          "a20",
+          "e01",
+          "a22",
+          "a03",
+          "a19",
+          "a04",
+          "e02",
+          "a08",
+          "a16",
+          "a09"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a11",
+          "a10",
+          "a20"
+        ],
+        "pool": [
+          "a11",
+          "a10",
+          "a20",
+          "e01",
+          "a22",
+          "a03",
+          "a19",
+          "a04",
+          "e02",
+          "a08",
+          "a16",
+          "a09",
+          "e03"
+        ],
+        "ms": 28.053,
+        "count": 13,
+        "history": false,
+        "cold_ms": 69.592,
+        "profile": {
+          "vector_search_ms": 0.041,
+          "lexical_search_ms": 0.074,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 4.968,
+          "embedding_ms": 20.931
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.022,
+          "lexical_search_ms": 0.101,
+          "cache_hit": false,
+          "catalog_load_ms": 0.749,
+          "vector_prepare_ms": 4.414,
+          "fts_build_ms": 0.372,
+          "fact_count": 25,
+          "episode_ms": 5.549,
+          "embedding_ms": 56.619
+        },
+        "parity": true
+      },
+      {
+        "id": "z08",
+        "question": "Como prefiere estudiar el usuario?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a12",
+          "a09",
+          "a19",
+          "a20",
+          "a02",
+          "e01",
+          "a10",
+          "a08",
+          "a21",
+          "e02",
+          "a03",
+          "a07"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a12",
+          "a09",
+          "a19"
+        ],
+        "pool": [
+          "a12",
+          "a09",
+          "a19",
+          "a20",
+          "a02",
+          "e01",
+          "a10",
+          "a08",
+          "a21",
+          "e02",
+          "a03",
+          "a07",
+          "e03"
+        ],
+        "ms": 27.539,
+        "count": 13,
+        "history": false,
+        "cold_ms": 40.462,
+        "profile": {
+          "vector_search_ms": 0.034,
+          "lexical_search_ms": 0.057,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.473,
+          "embedding_ms": 20.569
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.03,
+          "lexical_search_ms": 0.117,
+          "cache_hit": false,
+          "catalog_load_ms": 0.681,
+          "vector_prepare_ms": 5.16,
+          "fts_build_ms": 0.554,
+          "fact_count": 25,
+          "episode_ms": 4.673,
+          "embedding_ms": 27.055
+        },
+        "parity": true
+      },
+      {
+        "id": "z09",
+        "question": "Cuando y donde se celebrara la reunion de Aurora?",
+        "expected": [
+          "a13",
+          "a14"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "primary": [
+          "a13",
+          "a14",
+          "a21",
+          "a15",
+          "e01",
+          "a22",
+          "e03",
+          "e02",
+          "a19",
+          "a09",
+          "a08",
+          "a10"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a13",
+          "a14",
+          "a21"
+        ],
+        "pool": [
+          "a13",
+          "a14",
+          "a21",
+          "a15",
+          "e01",
+          "a22",
+          "e03",
+          "e02",
+          "a19",
+          "a09",
+          "a08",
+          "a10"
+        ],
+        "ms": 27.687,
+        "count": 12,
+        "history": false,
+        "cold_ms": 55.841,
+        "profile": {
+          "vector_search_ms": 0.031,
+          "lexical_search_ms": 0.057,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.204,
+          "embedding_ms": 20.963
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.025,
+          "lexical_search_ms": 0.083,
+          "cache_hit": false,
+          "catalog_load_ms": 0.825,
+          "vector_prepare_ms": 4.311,
+          "fts_build_ms": 0.378,
+          "fact_count": 25,
+          "episode_ms": 5.792,
+          "embedding_ms": 42.378
+        },
+        "parity": true
+      },
+      {
+        "id": "z10",
+        "question": "Que puerto seguro usa el servicio de notificaciones de Aurora?",
+        "expected": [
+          "a15",
+          "a16",
+          "a17"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a15",
+          "a21",
+          "a13",
+          "a14",
+          "a17",
+          "b03",
+          "a16",
+          "a09",
+          "a04",
+          "e03",
+          "e02",
+          "a08"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a15",
+          "a21",
+          "a13"
+        ],
+        "pool": [
+          "a15",
+          "a21",
+          "a13",
+          "a14",
+          "a17",
+          "b03",
+          "a16",
+          "a09",
+          "a04",
+          "e03",
+          "e02",
+          "a08",
+          "e01"
+        ],
+        "ms": 51.737,
+        "count": 13,
+        "history": false,
+        "cold_ms": 63.371,
+        "profile": {
+          "vector_search_ms": 0.034,
+          "lexical_search_ms": 0.08,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.958,
+          "embedding_ms": 44.198
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.021,
+          "lexical_search_ms": 0.084,
+          "cache_hit": false,
+          "catalog_load_ms": 0.935,
+          "vector_prepare_ms": 3.567,
+          "fts_build_ms": 0.375,
+          "fact_count": 25,
+          "episode_ms": 5.446,
+          "embedding_ms": 50.526
+        },
+        "parity": true
+      },
+      {
+        "id": "z11",
+        "question": "Cuanta RAM tiene la maquina de desarrollo de Marea?",
+        "expected": [
+          "a18"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a18",
+          "a01",
+          "a05",
+          "a02",
+          "a03",
+          "a04",
+          "b03",
+          "e01",
+          "b01",
+          "a12",
+          "a21",
+          "a20"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a18",
+          "a01",
+          "a05"
+        ],
+        "pool": [
+          "a18",
+          "a01",
+          "a05",
+          "a02",
+          "a03",
+          "a04",
+          "b03",
+          "e01",
+          "b01",
+          "a12",
+          "a21",
+          "a20",
+          "e02",
+          "e03"
+        ],
+        "ms": 28.047,
+        "count": 14,
+        "history": false,
+        "cold_ms": 37.565,
+        "profile": {
+          "vector_search_ms": 0.043,
+          "lexical_search_ms": 0.123,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.581,
+          "embedding_ms": 20.564
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.021,
+          "lexical_search_ms": 0.087,
+          "cache_hit": false,
+          "catalog_load_ms": 0.794,
+          "vector_prepare_ms": 3.522,
+          "fts_build_ms": 0.358,
+          "fact_count": 25,
+          "episode_ms": 5.125,
+          "embedding_ms": 26.022
+        },
+        "parity": true
+      },
+      {
+        "id": "z12",
+        "question": "Dame el enlace del tutorial de Cedro",
+        "expected": [
+          "a19"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a19",
+          "a09",
+          "a08",
+          "e02",
+          "a06",
+          "e01",
+          "a12",
+          "a07",
+          "a03",
+          "a10",
+          "a11",
+          "a20"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a19",
+          "a09",
+          "a08"
+        ],
+        "pool": [
+          "a19",
+          "a09",
+          "a08",
+          "e02",
+          "a06",
+          "e01",
+          "a12",
+          "a07",
+          "a03",
+          "a10",
+          "a11",
+          "a20",
+          "e03"
+        ],
+        "ms": 28.133,
+        "count": 13,
+        "history": false,
+        "cold_ms": 39.221,
+        "profile": {
+          "vector_search_ms": 0.041,
+          "lexical_search_ms": 0.096,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.268,
+          "embedding_ms": 21.166
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.022,
+          "lexical_search_ms": 0.082,
+          "cache_hit": false,
+          "catalog_load_ms": 0.794,
+          "vector_prepare_ms": 4.635,
+          "fts_build_ms": 0.411,
+          "fact_count": 25,
+          "episode_ms": 5.105,
+          "embedding_ms": 26.324
+        },
+        "parity": true
+      },
+      {
+        "id": "z13",
+        "question": "Que color tiene Olmo actualmente?",
+        "expected": [
+          "a20"
+        ],
+        "forbidden": [
+          "t02"
+        ],
+        "primary": [
+          "a20",
+          "a11",
+          "a10",
+          "a22",
+          "a14",
+          "e01",
+          "a19",
+          "a21",
+          "b01",
+          "e02",
+          "a13",
+          "a05"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a20",
+          "a11",
+          "a10"
+        ],
+        "pool": [
+          "a20",
+          "a11",
+          "a10",
+          "a22",
+          "a14",
+          "e01",
+          "a19",
+          "a21",
+          "b01",
+          "e02",
+          "a13",
+          "a05"
+        ],
+        "ms": 28.648,
+        "count": 12,
+        "history": false,
+        "cold_ms": 37.337,
+        "profile": {
+          "vector_search_ms": 0.035,
+          "lexical_search_ms": 0.066,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.723,
+          "embedding_ms": 21.301
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.021,
+          "lexical_search_ms": 0.081,
+          "cache_hit": false,
+          "catalog_load_ms": 0.791,
+          "vector_prepare_ms": 3.436,
+          "fts_build_ms": 0.356,
+          "fact_count": 25,
+          "episode_ms": 5.082,
+          "embedding_ms": 25.917
+        },
+        "parity": true
+      },
+      {
+        "id": "z14",
+        "question": "Que sensor de presion tenia el antiguo prototipo Roca?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b01",
+          "b02",
+          "a16",
+          "b03",
+          "a15",
+          "e03",
+          "a01",
+          "a17",
+          "e01",
+          "a20",
+          "a02",
+          "e02"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b01",
+          "b02",
+          "a16"
+        ],
+        "pool": [
+          "b01",
+          "b02",
+          "a16",
+          "b03",
+          "a15",
+          "e03",
+          "a01",
+          "a17",
+          "e01",
+          "a20",
+          "a02",
+          "e02",
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "ms": 28.94,
+        "count": 15,
+        "history": true,
+        "cold_ms": 38.94,
+        "profile": {
+          "vector_search_ms": 0.04,
+          "lexical_search_ms": 0.105,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 28,
+          "episode_ms": 5.585,
+          "embedding_ms": 21.652
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.022,
+          "lexical_search_ms": 0.078,
+          "cache_hit": false,
+          "catalog_load_ms": 0.826,
+          "vector_prepare_ms": 3.577,
+          "fts_build_ms": 0.369,
+          "fact_count": 28,
+          "episode_ms": 5.336,
+          "embedding_ms": 26.931
+        },
+        "parity": true
+      },
+      {
+        "id": "z15",
+        "question": "Recupera el inventario MT-6308",
+        "expected": [
+          "b02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b02",
+          "e03",
+          "a04",
+          "a10",
+          "b03",
+          "e02",
+          "a08",
+          "a09",
+          "a03",
+          "e01",
+          "a22",
+          "a02"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "b02",
+          "e03",
+          "a04"
+        ],
+        "pool": [
+          "b02",
+          "e03",
+          "a04",
+          "a10",
+          "b03",
+          "e02",
+          "a08",
+          "a09",
+          "a03",
+          "e01",
+          "a22",
+          "a02"
+        ],
+        "ms": 35.89,
+        "count": 12,
+        "history": false,
+        "cold_ms": 31.353,
+        "profile": {
+          "vector_search_ms": 0.03,
+          "lexical_search_ms": 0.053,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.201,
+          "embedding_ms": 29.243
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.023,
+          "lexical_search_ms": 0.075,
+          "cache_hit": false,
+          "catalog_load_ms": 0.626,
+          "vector_prepare_ms": 3.186,
+          "fts_build_ms": 0.354,
+          "fact_count": 25,
+          "episode_ms": 5.089,
+          "embedding_ms": 20.162
+        },
+        "parity": true
+      },
+      {
+        "id": "z16",
+        "question": "Que puerto usaba Niebla?",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b03",
+          "a17",
+          "a16",
+          "a21",
+          "a04",
+          "a02",
+          "a03",
+          "e02",
+          "a01",
+          "a06",
+          "e01",
+          "a15"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b03",
+          "a17",
+          "a16"
+        ],
+        "pool": [
+          "b03",
+          "a17",
+          "a16",
+          "a21",
+          "a04",
+          "a02",
+          "a03",
+          "e02",
+          "a01",
+          "a06",
+          "e01",
+          "a15",
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "ms": 30.063,
+        "count": 15,
+        "history": true,
+        "cold_ms": 39.037,
+        "profile": {
+          "vector_search_ms": 0.049,
+          "lexical_search_ms": 0.068,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 28,
+          "episode_ms": 5.828,
+          "embedding_ms": 22.504
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.03,
+          "lexical_search_ms": 0.101,
+          "cache_hit": false,
+          "catalog_load_ms": 0.885,
+          "vector_prepare_ms": 4.205,
+          "fts_build_ms": 0.562,
+          "fact_count": 28,
+          "episode_ms": 4.716,
+          "embedding_ms": 26.358
+        },
+        "parity": true
+      },
+      {
+        "id": "z17",
+        "question": "Que base principal utilizaba Marea antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [
+          "a01"
+        ],
+        "primary": [
+          "a01",
+          "a05",
+          "a03",
+          "a18",
+          "a02",
+          "a04",
+          "e01",
+          "b03",
+          "b01",
+          "a20",
+          "b02",
+          "a21"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "pool": [
+          "a01",
+          "a05",
+          "a03",
+          "a18",
+          "a02",
+          "a04",
+          "e01",
+          "b03",
+          "b01",
+          "a20",
+          "b02",
+          "a21",
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "ms": 42.108,
+        "count": 15,
+        "history": true,
+        "cold_ms": 61.982,
+        "profile": {
+          "vector_search_ms": 0.049,
+          "lexical_search_ms": 0.103,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 28,
+          "episode_ms": 5.957,
+          "embedding_ms": 34.412
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.054,
+          "lexical_search_ms": 0.129,
+          "cache_hit": false,
+          "catalog_load_ms": 0.961,
+          "vector_prepare_ms": 5.766,
+          "fts_build_ms": 0.605,
+          "fact_count": 28,
+          "episode_ms": 5.732,
+          "embedding_ms": 46.917
+        },
+        "parity": true
+      },
+      {
+        "id": "z18",
+        "question": "Que color tenia anteriormente Olmo?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [
+          "a20"
+        ],
+        "primary": [
+          "a20",
+          "a11",
+          "a10",
+          "a22",
+          "e01",
+          "a14",
+          "b01",
+          "b02",
+          "a19",
+          "e02",
+          "a16",
+          "a13"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "pool": [
+          "a20",
+          "a11",
+          "a10",
+          "a22",
+          "e01",
+          "a14",
+          "b01",
+          "b02",
+          "a19",
+          "e02",
+          "a16",
+          "a13",
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "ms": 28.759,
+        "count": 15,
+        "history": true,
+        "cold_ms": 55.666,
+        "profile": {
+          "vector_search_ms": 0.044,
+          "lexical_search_ms": 0.092,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 28,
+          "episode_ms": 4.848,
+          "embedding_ms": 21.699
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.023,
+          "lexical_search_ms": 0.082,
+          "cache_hit": false,
+          "catalog_load_ms": 0.85,
+          "vector_prepare_ms": 3.703,
+          "fts_build_ms": 0.373,
+          "fact_count": 28,
+          "episode_ms": 5.211,
+          "embedding_ms": 43.858
+        },
+        "parity": true
+      },
+      {
+        "id": "z19",
+        "question": "Que dia estaba prevista originalmente la reunion de Aurora?",
+        "expected": [
+          "t03"
+        ],
+        "forbidden": [
+          "a13"
+        ],
+        "primary": [
+          "a13",
+          "a14",
+          "a21",
+          "a15",
+          "a22",
+          "e01",
+          "e03",
+          "e02",
+          "a10",
+          "a19",
+          "a08",
+          "a12"
+        ],
+        "historical": [
+          "t03",
+          "t02",
+          "t01"
+        ],
+        "top3_diagnostic": [
+          "t03",
+          "t02",
+          "t01"
+        ],
+        "pool": [
+          "a13",
+          "a14",
+          "a21",
+          "a15",
+          "a22",
+          "e01",
+          "e03",
+          "e02",
+          "a10",
+          "a19",
+          "a08",
+          "a12",
+          "t03",
+          "t02",
+          "t01"
+        ],
+        "ms": 46.569,
+        "count": 15,
+        "history": true,
+        "cold_ms": 54.969,
+        "profile": {
+          "vector_search_ms": 0.05,
+          "lexical_search_ms": 0.104,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 28,
+          "episode_ms": 5.151,
+          "embedding_ms": 39.21
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.024,
+          "lexical_search_ms": 0.087,
+          "cache_hit": false,
+          "catalog_load_ms": 0.726,
+          "vector_prepare_ms": 4.622,
+          "fts_build_ms": 0.369,
+          "fact_count": 28,
+          "episode_ms": 5.221,
+          "embedding_ms": 42.354
+        },
+        "parity": true
+      },
+      {
+        "id": "z20",
+        "question": "Que enlace al esquema ODS compartimos en octubre?",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e01",
+          "a04",
+          "a11",
+          "a03",
+          "a10",
+          "a22",
+          "a19",
+          "a13",
+          "a02",
+          "e02",
+          "a21",
+          "a12"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e01",
+          "a04",
+          "a11"
+        ],
+        "pool": [
+          "e01",
+          "a04",
+          "a11",
+          "a03",
+          "a10",
+          "a22",
+          "a19",
+          "a13",
+          "a02",
+          "e02",
+          "a21",
+          "a12"
+        ],
+        "ms": 29.099,
+        "count": 12,
+        "history": false,
+        "cold_ms": 42.18,
+        "profile": {
+          "vector_search_ms": 0.037,
+          "lexical_search_ms": 0.067,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 6.134,
+          "embedding_ms": 21.048
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.138,
+          "lexical_search_ms": 0.11,
+          "cache_hit": false,
+          "catalog_load_ms": 0.742,
+          "vector_prepare_ms": 3.644,
+          "fts_build_ms": 0.713,
+          "fact_count": 25,
+          "episode_ms": 5.13,
+          "embedding_ms": 29.407
+        },
+        "parity": true
+      },
+      {
+        "id": "z21",
+        "question": "Como se llama el fichero TOML de autenticacion de Cedro?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e02",
+          "a08",
+          "a09",
+          "a19",
+          "a06",
+          "a10",
+          "e03",
+          "a07",
+          "a20",
+          "b02",
+          "a17",
+          "a21"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e02",
+          "a08",
+          "a09"
+        ],
+        "pool": [
+          "e02",
+          "a08",
+          "a09",
+          "a19",
+          "a06",
+          "a10",
+          "e03",
+          "a07",
+          "a20",
+          "b02",
+          "a17",
+          "a21",
+          "e01"
+        ],
+        "ms": 28.766,
+        "count": 13,
+        "history": false,
+        "cold_ms": 61.143,
+        "profile": {
+          "vector_search_ms": 0.036,
+          "lexical_search_ms": 0.066,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.62,
+          "embedding_ms": 21.572
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.022,
+          "lexical_search_ms": 0.234,
+          "cache_hit": false,
+          "catalog_load_ms": 0.84,
+          "vector_prepare_ms": 3.154,
+          "fts_build_ms": 0.366,
+          "fact_count": 25,
+          "episode_ms": 5.729,
+          "embedding_ms": 48.485
+        },
+        "parity": true
+      },
+      {
+        "id": "z22",
+        "question": "Recuerdas el ticket SR-8204?",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e03",
+          "b02",
+          "b03",
+          "a21",
+          "e01",
+          "a13",
+          "b01",
+          "a14",
+          "e02",
+          "a08",
+          "a10",
+          "a12"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e03",
+          "b02",
+          "b03"
+        ],
+        "pool": [
+          "e03",
+          "b02",
+          "b03",
+          "a21",
+          "e01",
+          "a13",
+          "b01",
+          "a14",
+          "e02",
+          "a08",
+          "a10",
+          "a12"
+        ],
+        "ms": 27.794,
+        "count": 12,
+        "history": false,
+        "cold_ms": 63.335,
+        "profile": {
+          "vector_search_ms": 0.034,
+          "lexical_search_ms": 0.038,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 4.583,
+          "embedding_ms": 21.971
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.023,
+          "lexical_search_ms": 0.048,
+          "cache_hit": false,
+          "catalog_load_ms": 0.793,
+          "vector_prepare_ms": 5.727,
+          "fts_build_ms": 0.465,
+          "fact_count": 25,
+          "episode_ms": 5.261,
+          "embedding_ms": 49.775
+        },
+        "parity": true
+      },
+      {
+        "id": "z23",
+        "question": "Que comida prefiere el usuario?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a12",
+          "a09",
+          "a20",
+          "a21",
+          "e01",
+          "e02",
+          "a08",
+          "e03",
+          "a10",
+          "b03",
+          "a15",
+          "a19"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a12",
+          "a09",
+          "a20"
+        ],
+        "pool": [
+          "a12",
+          "a09",
+          "a20",
+          "a21",
+          "e01",
+          "e02",
+          "a08",
+          "e03",
+          "a10",
+          "b03",
+          "a15",
+          "a19"
+        ],
+        "ms": 28.613,
+        "count": 12,
+        "history": false,
+        "cold_ms": 37.484,
+        "profile": {
+          "vector_search_ms": 0.039,
+          "lexical_search_ms": 0.065,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.988,
+          "embedding_ms": 20.792
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.025,
+          "lexical_search_ms": 0.092,
+          "cache_hit": false,
+          "catalog_load_ms": 0.888,
+          "vector_prepare_ms": 3.943,
+          "fts_build_ms": 0.408,
+          "fact_count": 25,
+          "episode_ms": 4.528,
+          "embedding_ms": 25.701
+        },
+        "parity": true
+      },
+      {
+        "id": "z24",
+        "question": "Cuanta VRAM tiene la maquina de desarrollo de Marea?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a18",
+          "a05",
+          "a01",
+          "a03",
+          "a02",
+          "a04",
+          "b01",
+          "e01",
+          "b03",
+          "a12",
+          "e03",
+          "a07"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a18",
+          "a05",
+          "a01"
+        ],
+        "pool": [
+          "a18",
+          "a05",
+          "a01",
+          "a03",
+          "a02",
+          "a04",
+          "b01",
+          "e01",
+          "b03",
+          "a12",
+          "e03",
+          "a07",
+          "e02"
+        ],
+        "ms": 30.266,
+        "count": 13,
+        "history": false,
+        "cold_ms": 39.231,
+        "profile": {
+          "vector_search_ms": 0.043,
+          "lexical_search_ms": 0.104,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 6.403,
+          "embedding_ms": 21.949
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.021,
+          "lexical_search_ms": 0.084,
+          "cache_hit": false,
+          "catalog_load_ms": 0.809,
+          "vector_prepare_ms": 4.008,
+          "fts_build_ms": 0.354,
+          "fact_count": 25,
+          "episode_ms": 4.73,
+          "embedding_ms": 27.529
+        },
+        "parity": true
+      },
+      {
+        "id": "z25",
+        "question": "Cual es la fecha de nacimiento de Diego?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a21",
+          "a13",
+          "e01",
+          "a02",
+          "a12",
+          "a19",
+          "e03",
+          "a22",
+          "a09",
+          "e02",
+          "a08",
+          "a18"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a21",
+          "a13",
+          "e01"
+        ],
+        "pool": [
+          "a21",
+          "a13",
+          "e01",
+          "a02",
+          "a12",
+          "a19",
+          "e03",
+          "a22",
+          "a09",
+          "e02",
+          "a08",
+          "a18",
+          "a14"
+        ],
+        "ms": 27.408,
+        "count": 13,
+        "history": false,
+        "cold_ms": 43.711,
+        "profile": {
+          "vector_search_ms": 0.035,
+          "lexical_search_ms": 0.056,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 5.35,
+          "embedding_ms": 20.506
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.032,
+          "lexical_search_ms": 0.089,
+          "cache_hit": false,
+          "catalog_load_ms": 0.525,
+          "vector_prepare_ms": 4.163,
+          "fts_build_ms": 0.555,
+          "fact_count": 25,
+          "episode_ms": 5.174,
+          "embedding_ms": 31.545
+        },
+        "parity": true
+      },
+      {
+        "id": "z26",
+        "question": "Que contrasena utiliza Cedro en produccion?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a08",
+          "a09",
+          "a06",
+          "a19",
+          "e02",
+          "a07",
+          "a12",
+          "a22",
+          "a20",
+          "b02",
+          "b03",
+          "a01"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a08",
+          "a09",
+          "a06"
+        ],
+        "pool": [
+          "a08",
+          "a09",
+          "a06",
+          "a19",
+          "e02",
+          "a07",
+          "a12",
+          "a22",
+          "a20",
+          "b02",
+          "b03",
+          "a01",
+          "e01"
+        ],
+        "ms": 30.178,
+        "count": 13,
+        "history": false,
+        "cold_ms": 58.744,
+        "profile": {
+          "vector_search_ms": 0.033,
+          "lexical_search_ms": 0.064,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 25,
+          "episode_ms": 7.056,
+          "embedding_ms": 21.191
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.023,
+          "lexical_search_ms": 0.083,
+          "cache_hit": false,
+          "catalog_load_ms": 0.809,
+          "vector_prepare_ms": 3.325,
+          "fts_build_ms": 0.367,
+          "fact_count": 25,
+          "episode_ms": 5.507,
+          "embedding_ms": 47.017
+        },
+        "parity": true
+      }
+    ],
+    "metrics": {
+      "queries": 26,
+      "answerable": 22,
+      "top3_diagnostic_complete": 21,
+      "candidate_hit": 22,
+      "candidate_complete": 22,
+      "forbidden_in_pool": 4,
+      "unknown": 4,
+      "empty_unknown": 0,
+      "median_ms": 28.76,
+      "median_candidates": 13.0,
+      "max_candidates": 15,
+      "cold_median_ms": 41.6,
+      "parity": 26,
+      "cold_profile_median": {
+        "catalog_load_ms": 0.79,
+        "vector_prepare_ms": 4.1,
+        "fts_build_ms": 0.38,
+        "vector_search_ms": 0.02,
+        "lexical_search_ms": 0.09,
+        "embedding_ms": 27.88,
+        "episode_ms": 5.24
+      },
+      "warm_profile_median": {
+        "vector_search_ms": 0.04,
+        "lexical_search_ms": 0.07,
+        "embedding_ms": 21.25,
+        "episode_ms": 5.58
+      }
+    }
+  },
+  "fresh": {
+    "rows": [
+      {
+        "id": "w01",
+        "question": "En que lenguaje esta programada la API Juniper?",
+        "expected": [
+          "a01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a01",
+          "a21",
+          "a03",
+          "a04",
+          "a02",
+          "a24",
+          "a07",
+          "e01",
+          "a11",
+          "a06",
+          "a05",
+          "a17"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a01",
+          "a21",
+          "a03"
+        ],
+        "pool": [
+          "a01",
+          "a21",
+          "a03",
+          "a04",
+          "a02",
+          "a24",
+          "a07",
+          "e01",
+          "a11",
+          "a06",
+          "a05",
+          "a17",
+          "e03",
+          "e02"
+        ],
+        "ms": 25.775,
+        "count": 14,
+        "history": false,
+        "cold_ms": 31.541,
+        "profile": {
+          "vector_search_ms": 0.038,
+          "lexical_search_ms": 0.069,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.256,
+          "embedding_ms": 18.934
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.031,
+          "lexical_search_ms": 0.108,
+          "cache_hit": false,
+          "catalog_load_ms": 0.559,
+          "vector_prepare_ms": 4.012,
+          "fts_build_ms": 0.507,
+          "fact_count": 27,
+          "episode_ms": 4.644,
+          "embedding_ms": 19.851
+        },
+        "parity": true
+      },
+      {
+        "id": "w02",
+        "question": "Que motores usa Juniper en la API y en el inventario offline?",
+        "expected": [
+          "a01",
+          "a02"
+        ],
+        "forbidden": [
+          "t01"
+        ],
+        "primary": [
+          "a02",
+          "a01",
+          "a24",
+          "a03",
+          "a04",
+          "a21",
+          "e01",
+          "a07",
+          "a05",
+          "a06",
+          "a17",
+          "a11"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a02",
+          "a01",
+          "a24"
+        ],
+        "pool": [
+          "a02",
+          "a01",
+          "a24",
+          "a03",
+          "a04",
+          "a21",
+          "e01",
+          "a07",
+          "a05",
+          "a06",
+          "a17",
+          "a11",
+          "b02",
+          "e03",
+          "e02"
+        ],
+        "ms": 27.921,
+        "count": 15,
+        "history": false,
+        "cold_ms": 60.226,
+        "profile": {
+          "vector_search_ms": 0.042,
+          "lexical_search_ms": 0.079,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 4.999,
+          "embedding_ms": 21.021
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.023,
+          "lexical_search_ms": 0.087,
+          "cache_hit": false,
+          "catalog_load_ms": 0.687,
+          "vector_prepare_ms": 4.139,
+          "fts_build_ms": 0.359,
+          "fact_count": 27,
+          "episode_ms": 4.987,
+          "embedding_ms": 48.279
+        },
+        "parity": true
+      },
+      {
+        "id": "w03",
+        "question": "Que formato falta importar en Juniper?",
+        "expected": [
+          "a04"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a04",
+          "a03",
+          "a21",
+          "e01",
+          "a02",
+          "a24",
+          "a01",
+          "a16",
+          "a05",
+          "a17",
+          "a06",
+          "a11"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a04",
+          "a03",
+          "a21"
+        ],
+        "pool": [
+          "a04",
+          "a03",
+          "a21",
+          "e01",
+          "a02",
+          "a24",
+          "a01",
+          "a16",
+          "a05",
+          "a17",
+          "a06",
+          "a11",
+          "e03",
+          "e02"
+        ],
+        "ms": 28.645,
+        "count": 14,
+        "history": false,
+        "cold_ms": 40.521,
+        "profile": {
+          "vector_search_ms": 0.039,
+          "lexical_search_ms": 0.074,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.18,
+          "embedding_ms": 21.876
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.022,
+          "lexical_search_ms": 0.083,
+          "cache_hit": false,
+          "catalog_load_ms": 0.9,
+          "vector_prepare_ms": 5.551,
+          "fts_build_ms": 0.416,
+          "fact_count": 27,
+          "episode_ms": 4.764,
+          "embedding_ms": 27.234
+        },
+        "parity": true
+      },
+      {
+        "id": "w04",
+        "question": "Ya se cambio Cerezo a Kubernetes?",
+        "expected": [
+          "a05"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a05",
+          "a06",
+          "a07",
+          "a08",
+          "a22",
+          "a23",
+          "a20",
+          "a21",
+          "e01",
+          "a17",
+          "a09",
+          "e02"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a05",
+          "a06",
+          "a07"
+        ],
+        "pool": [
+          "a05",
+          "a06",
+          "a07",
+          "a08",
+          "a22",
+          "a23",
+          "a20",
+          "a21",
+          "e01",
+          "a17",
+          "a09",
+          "e02",
+          "e03"
+        ],
+        "ms": 28.499,
+        "count": 13,
+        "history": false,
+        "cold_ms": 40.93,
+        "profile": {
+          "vector_search_ms": 0.054,
+          "lexical_search_ms": 0.104,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.282,
+          "embedding_ms": 21.274
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.028,
+          "lexical_search_ms": 0.107,
+          "cache_hit": false,
+          "catalog_load_ms": 0.88,
+          "vector_prepare_ms": 5.926,
+          "fts_build_ms": 0.532,
+          "fact_count": 27,
+          "episode_ms": 5.932,
+          "embedding_ms": 25.824
+        },
+        "parity": true
+      },
+      {
+        "id": "w05",
+        "question": "Se permite usar HTTP sin cifrar en la API publica de Cerezo?",
+        "expected": [
+          "a07"
+        ],
+        "forbidden": [
+          "a06"
+        ],
+        "primary": [
+          "a07",
+          "a06",
+          "a08",
+          "a22",
+          "a05",
+          "a01",
+          "a09",
+          "a17",
+          "a16",
+          "a03",
+          "e01",
+          "a04"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a07",
+          "a06",
+          "a08"
+        ],
+        "pool": [
+          "a07",
+          "a06",
+          "a08",
+          "a22",
+          "a05",
+          "a01",
+          "a09",
+          "a17",
+          "a16",
+          "a03",
+          "e01",
+          "a04",
+          "a12",
+          "e03",
+          "e02"
+        ],
+        "ms": 30.408,
+        "count": 15,
+        "history": false,
+        "cold_ms": 44.428,
+        "profile": {
+          "vector_search_ms": 0.052,
+          "lexical_search_ms": 0.126,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 6.171,
+          "embedding_ms": 22.235
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.028,
+          "lexical_search_ms": 0.102,
+          "cache_hit": false,
+          "catalog_load_ms": 1.003,
+          "vector_prepare_ms": 4.549,
+          "fts_build_ms": 0.457,
+          "fact_count": 27,
+          "episode_ms": 5.762,
+          "embedding_ms": 30.528
+        },
+        "parity": true
+      },
+      {
+        "id": "w06",
+        "question": "Puedo enviar cualquier documento de Fresno a un cliente externo?",
+        "expected": [
+          "a09",
+          "a10"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a10",
+          "a09",
+          "e02",
+          "a20",
+          "a18",
+          "a07",
+          "a06",
+          "a19",
+          "a08",
+          "e01",
+          "a16",
+          "a03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a10",
+          "a09",
+          "e02"
+        ],
+        "pool": [
+          "a10",
+          "a09",
+          "e02",
+          "a20",
+          "a18",
+          "a07",
+          "a06",
+          "a19",
+          "a08",
+          "e01",
+          "a16",
+          "a03",
+          "e03"
+        ],
+        "ms": 28.494,
+        "count": 13,
+        "history": false,
+        "cold_ms": 52.324,
+        "profile": {
+          "vector_search_ms": 0.048,
+          "lexical_search_ms": 0.111,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.423,
+          "embedding_ms": 21.368
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.027,
+          "lexical_search_ms": 0.122,
+          "cache_hit": false,
+          "catalog_load_ms": 0.861,
+          "vector_prepare_ms": 4.574,
+          "fts_build_ms": 0.365,
+          "fact_count": 27,
+          "episode_ms": 5.399,
+          "embedding_ms": 38.877
+        },
+        "parity": true
+      },
+      {
+        "id": "w07",
+        "question": "Como le gusta ver el texto al usuario en una interfaz?",
+        "expected": [
+          "a11"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a11",
+          "a12",
+          "a21",
+          "a16",
+          "a22",
+          "a17",
+          "a05",
+          "a03",
+          "a10",
+          "e01",
+          "e03",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a11",
+          "a12",
+          "a21"
+        ],
+        "pool": [
+          "a11",
+          "a12",
+          "a21",
+          "a16",
+          "a22",
+          "a17",
+          "a05",
+          "a03",
+          "a10",
+          "e01",
+          "e03",
+          "a06",
+          "e02"
+        ],
+        "ms": 26.592,
+        "count": 13,
+        "history": false,
+        "cold_ms": 57.001,
+        "profile": {
+          "vector_search_ms": 0.043,
+          "lexical_search_ms": 0.08,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.37,
+          "embedding_ms": 19.508
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.078,
+          "lexical_search_ms": 0.133,
+          "cache_hit": false,
+          "catalog_load_ms": 1.104,
+          "vector_prepare_ms": 4.697,
+          "fts_build_ms": 0.9,
+          "fact_count": 27,
+          "episode_ms": 4.9,
+          "embedding_ms": 42.666
+        },
+        "parity": true
+      },
+      {
+        "id": "w08",
+        "question": "Cual es la fecha de entrega y presupuesto de Sauce?",
+        "expected": [
+          "a13",
+          "a14"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "primary": [
+          "a13",
+          "a14",
+          "a15",
+          "a09",
+          "e01",
+          "b03",
+          "a22",
+          "a07",
+          "a16",
+          "a05",
+          "a10",
+          "a20"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a13",
+          "a14",
+          "a15"
+        ],
+        "pool": [
+          "a13",
+          "a14",
+          "a15",
+          "a09",
+          "e01",
+          "b03",
+          "a22",
+          "a07",
+          "a16",
+          "a05",
+          "a10",
+          "a20",
+          "e02",
+          "e03"
+        ],
+        "ms": 52.011,
+        "count": 14,
+        "history": false,
+        "cold_ms": 54.41,
+        "profile": {
+          "vector_search_ms": 0.044,
+          "lexical_search_ms": 0.079,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.099,
+          "embedding_ms": 44.849
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.023,
+          "lexical_search_ms": 0.077,
+          "cache_hit": false,
+          "catalog_load_ms": 0.612,
+          "vector_prepare_ms": 3.98,
+          "fts_build_ms": 0.371,
+          "fact_count": 27,
+          "episode_ms": 5.363,
+          "embedding_ms": 42.395
+        },
+        "parity": true
+      },
+      {
+        "id": "w09",
+        "question": "Como verifica la integridad de sus respaldos Sauce?",
+        "expected": [
+          "a15",
+          "a16",
+          "a17"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a15",
+          "a14",
+          "a17",
+          "a13",
+          "a06",
+          "a08",
+          "a24",
+          "a22",
+          "a07",
+          "a16",
+          "a02",
+          "a09"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a15",
+          "a14",
+          "a17"
+        ],
+        "pool": [
+          "a15",
+          "a14",
+          "a17",
+          "a13",
+          "a06",
+          "a08",
+          "a24",
+          "a22",
+          "a07",
+          "a16",
+          "a02",
+          "a09",
+          "e02",
+          "e03",
+          "e01"
+        ],
+        "ms": 47.751,
+        "count": 15,
+        "history": false,
+        "cold_ms": 62.536,
+        "profile": {
+          "vector_search_ms": 0.046,
+          "lexical_search_ms": 0.085,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.543,
+          "embedding_ms": 40.036
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.036,
+          "lexical_search_ms": 0.134,
+          "cache_hit": false,
+          "catalog_load_ms": 0.853,
+          "vector_prepare_ms": 4.56,
+          "fts_build_ms": 0.686,
+          "fact_count": 27,
+          "episode_ms": 6.241,
+          "embedding_ms": 48.185
+        },
+        "parity": true
+      },
+      {
+        "id": "w10",
+        "question": "Cual es la version de Fresno actualmente?",
+        "expected": [
+          "a18"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a18",
+          "a20",
+          "a19",
+          "a09",
+          "a10",
+          "e02",
+          "a05",
+          "a22",
+          "a21",
+          "a06",
+          "a07",
+          "e01"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a18",
+          "a20",
+          "a19"
+        ],
+        "pool": [
+          "a18",
+          "a20",
+          "a19",
+          "a09",
+          "a10",
+          "e02",
+          "a05",
+          "a22",
+          "a21",
+          "a06",
+          "a07",
+          "e01",
+          "e03"
+        ],
+        "ms": 28.582,
+        "count": 13,
+        "history": false,
+        "cold_ms": 39.662,
+        "profile": {
+          "vector_search_ms": 0.043,
+          "lexical_search_ms": 0.089,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.945,
+          "embedding_ms": 20.887
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.022,
+          "lexical_search_ms": 0.076,
+          "cache_hit": false,
+          "catalog_load_ms": 0.873,
+          "vector_prepare_ms": 3.721,
+          "fts_build_ms": 0.37,
+          "fact_count": 27,
+          "episode_ms": 5.562,
+          "embedding_ms": 27.212
+        },
+        "parity": true
+      },
+      {
+        "id": "w11",
+        "question": "Dame el enlace al manual de Cerezo.",
+        "expected": [
+          "a22"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a22",
+          "a23",
+          "a07",
+          "a08",
+          "a06",
+          "a05",
+          "e01",
+          "a16",
+          "a11",
+          "a17",
+          "a10",
+          "a03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a22",
+          "a23",
+          "a07"
+        ],
+        "pool": [
+          "a22",
+          "a23",
+          "a07",
+          "a08",
+          "a06",
+          "a05",
+          "e01",
+          "a16",
+          "a11",
+          "a17",
+          "a10",
+          "a03",
+          "e02",
+          "e03"
+        ],
+        "ms": 58.669,
+        "count": 14,
+        "history": false,
+        "cold_ms": 48.273,
+        "profile": {
+          "vector_search_ms": 0.044,
+          "lexical_search_ms": 0.087,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 4.828,
+          "embedding_ms": 51.711
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.023,
+          "lexical_search_ms": 0.083,
+          "cache_hit": false,
+          "catalog_load_ms": 0.821,
+          "vector_prepare_ms": 4.064,
+          "fts_build_ms": 0.425,
+          "fact_count": 27,
+          "episode_ms": 5.073,
+          "embedding_ms": 36.142
+        },
+        "parity": true
+      },
+      {
+        "id": "w12",
+        "question": "Que sensor tenia el antiguo prototipo Arena?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b01",
+          "b03",
+          "a19",
+          "b02",
+          "a11",
+          "a21",
+          "a24",
+          "a05",
+          "a20",
+          "a17",
+          "e01",
+          "a15"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b01",
+          "b03",
+          "a19"
+        ],
+        "pool": [
+          "b01",
+          "b03",
+          "a19",
+          "b02",
+          "a11",
+          "a21",
+          "a24",
+          "a05",
+          "a20",
+          "a17",
+          "e01",
+          "a15",
+          "t02",
+          "t01",
+          "t03",
+          "e03",
+          "e02"
+        ],
+        "ms": 27.802,
+        "count": 17,
+        "history": true,
+        "cold_ms": 33.038,
+        "profile": {
+          "vector_search_ms": 0.045,
+          "lexical_search_ms": 0.078,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 30,
+          "episode_ms": 4.996,
+          "embedding_ms": 20.963
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.023,
+          "lexical_search_ms": 0.099,
+          "cache_hit": false,
+          "catalog_load_ms": 1.053,
+          "vector_prepare_ms": 5.658,
+          "fts_build_ms": 0.384,
+          "fact_count": 30,
+          "episode_ms": 5.284,
+          "embedding_ms": 18.913
+        },
+        "parity": true
+      },
+      {
+        "id": "w13",
+        "question": "Recupera OSC-5091.",
+        "expected": [
+          "b02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b02",
+          "e03",
+          "a22",
+          "a16",
+          "b03",
+          "a19",
+          "e01",
+          "a24",
+          "a15",
+          "a01",
+          "a17",
+          "a03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "b02",
+          "e03",
+          "a22"
+        ],
+        "pool": [
+          "b02",
+          "e03",
+          "a22",
+          "a16",
+          "b03",
+          "a19",
+          "e01",
+          "a24",
+          "a15",
+          "a01",
+          "a17",
+          "a03"
+        ],
+        "ms": 25.67,
+        "count": 12,
+        "history": false,
+        "cold_ms": 31.599,
+        "profile": {
+          "vector_search_ms": 0.04,
+          "lexical_search_ms": 0.065,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.592,
+          "embedding_ms": 18.218
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.021,
+          "lexical_search_ms": 0.069,
+          "cache_hit": false,
+          "catalog_load_ms": 0.82,
+          "vector_prepare_ms": 4.951,
+          "fts_build_ms": 0.375,
+          "fact_count": 27,
+          "episode_ms": 5.116,
+          "embedding_ms": 18.719
+        },
+        "parity": true
+      },
+      {
+        "id": "w14",
+        "question": "Que puerto usaba Brisa?",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b03",
+          "a20",
+          "a06",
+          "e01",
+          "a09",
+          "a05",
+          "a11",
+          "a13",
+          "a19",
+          "a10",
+          "a07",
+          "a16"
+        ],
+        "historical": [
+          "t03",
+          "t01",
+          "t02"
+        ],
+        "top3_diagnostic": [
+          "b03",
+          "a20",
+          "a06"
+        ],
+        "pool": [
+          "b03",
+          "a20",
+          "a06",
+          "e01",
+          "a09",
+          "a05",
+          "a11",
+          "a13",
+          "a19",
+          "a10",
+          "a07",
+          "a16",
+          "t03",
+          "t01",
+          "t02"
+        ],
+        "ms": 31.599,
+        "count": 15,
+        "history": true,
+        "cold_ms": 40.468,
+        "profile": {
+          "vector_search_ms": 0.043,
+          "lexical_search_ms": 0.064,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 30,
+          "episode_ms": 5.76,
+          "embedding_ms": 23.968
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.024,
+          "lexical_search_ms": 0.071,
+          "cache_hit": false,
+          "catalog_load_ms": 0.882,
+          "vector_prepare_ms": 5.311,
+          "fts_build_ms": 0.393,
+          "fact_count": 30,
+          "episode_ms": 5.475,
+          "embedding_ms": 26.763
+        },
+        "parity": true
+      },
+      {
+        "id": "w15",
+        "question": "Que motor principal usaba Juniper antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [
+          "a01",
+          "a02"
+        ],
+        "primary": [
+          "a21",
+          "a02",
+          "a04",
+          "a03",
+          "a24",
+          "a01",
+          "e01",
+          "a05",
+          "a19",
+          "a06",
+          "a16",
+          "a17"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "pool": [
+          "a21",
+          "a02",
+          "a04",
+          "a03",
+          "a24",
+          "a01",
+          "e01",
+          "a05",
+          "a19",
+          "a06",
+          "a16",
+          "a17",
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "ms": 29.389,
+        "count": 15,
+        "history": true,
+        "cold_ms": 43.506,
+        "profile": {
+          "vector_search_ms": 0.04,
+          "lexical_search_ms": 0.083,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 30,
+          "episode_ms": 5.614,
+          "embedding_ms": 22.094
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.028,
+          "lexical_search_ms": 0.169,
+          "cache_hit": false,
+          "catalog_load_ms": 0.928,
+          "vector_prepare_ms": 4.894,
+          "fts_build_ms": 0.385,
+          "fact_count": 30,
+          "episode_ms": 5.198,
+          "embedding_ms": 29.91
+        },
+        "parity": true
+      },
+      {
+        "id": "w16",
+        "question": "De que color era la interfaz de Juniper anteriormente?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [
+          "a21"
+        ],
+        "primary": [
+          "a21",
+          "a03",
+          "a04",
+          "a02",
+          "a01",
+          "a24",
+          "e01",
+          "a11",
+          "a05",
+          "a22",
+          "a06",
+          "a07"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "pool": [
+          "a21",
+          "a03",
+          "a04",
+          "a02",
+          "a01",
+          "a24",
+          "e01",
+          "a11",
+          "a05",
+          "a22",
+          "a06",
+          "a07",
+          "t02",
+          "t01",
+          "t03",
+          "e02",
+          "e03"
+        ],
+        "ms": 27.936,
+        "count": 17,
+        "history": true,
+        "cold_ms": 58.095,
+        "profile": {
+          "vector_search_ms": 0.049,
+          "lexical_search_ms": 0.098,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 30,
+          "episode_ms": 5.018,
+          "embedding_ms": 20.795
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.029,
+          "lexical_search_ms": 0.093,
+          "cache_hit": false,
+          "catalog_load_ms": 0.69,
+          "vector_prepare_ms": 4.744,
+          "fts_build_ms": 0.558,
+          "fact_count": 30,
+          "episode_ms": 5.152,
+          "embedding_ms": 44.946
+        },
+        "parity": true
+      },
+      {
+        "id": "w17",
+        "question": "Para que fecha estaba originalmente prevista la entrega de Sauce?",
+        "expected": [
+          "t03"
+        ],
+        "forbidden": [
+          "a13"
+        ],
+        "primary": [
+          "a13",
+          "a15",
+          "a14",
+          "e01",
+          "a16",
+          "a09",
+          "b03",
+          "a23",
+          "a05",
+          "a20",
+          "a22",
+          "e03"
+        ],
+        "historical": [
+          "t03",
+          "t01",
+          "t02"
+        ],
+        "top3_diagnostic": [
+          "t03",
+          "t01",
+          "t02"
+        ],
+        "pool": [
+          "a13",
+          "a15",
+          "a14",
+          "e01",
+          "a16",
+          "a09",
+          "b03",
+          "a23",
+          "a05",
+          "a20",
+          "a22",
+          "e03",
+          "t03",
+          "t01",
+          "t02",
+          "e02"
+        ],
+        "ms": 30.618,
+        "count": 16,
+        "history": true,
+        "cold_ms": 42.97,
+        "profile": {
+          "vector_search_ms": 0.053,
+          "lexical_search_ms": 0.096,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 30,
+          "episode_ms": 5.757,
+          "embedding_ms": 22.621
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.038,
+          "lexical_search_ms": 0.129,
+          "cache_hit": false,
+          "catalog_load_ms": 0.953,
+          "vector_prepare_ms": 4.423,
+          "fts_build_ms": 0.452,
+          "fact_count": 30,
+          "episode_ms": 5.859,
+          "embedding_ms": 28.799
+        },
+        "parity": true
+      },
+      {
+        "id": "w18",
+        "question": "Dame la URL del XML que compartimos en noviembre.",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e01",
+          "a22",
+          "a04",
+          "a16",
+          "e02",
+          "a03",
+          "a17",
+          "a06",
+          "a13",
+          "a07",
+          "a01",
+          "e03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e01",
+          "a22",
+          "a04"
+        ],
+        "pool": [
+          "e01",
+          "a22",
+          "a04",
+          "a16",
+          "e02",
+          "a03",
+          "a17",
+          "a06",
+          "a13",
+          "a07",
+          "a01",
+          "e03"
+        ],
+        "ms": 25.132,
+        "count": 12,
+        "history": false,
+        "cold_ms": 56.889,
+        "profile": {
+          "vector_search_ms": 0.034,
+          "lexical_search_ms": 0.052,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 4.92,
+          "embedding_ms": 18.779
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.024,
+          "lexical_search_ms": 0.076,
+          "cache_hit": false,
+          "catalog_load_ms": 0.562,
+          "vector_prepare_ms": 4.854,
+          "fts_build_ms": 0.52,
+          "fact_count": 27,
+          "episode_ms": 5.941,
+          "embedding_ms": 42.713
+        },
+        "parity": true
+      },
+      {
+        "id": "w19",
+        "question": "Como se llama el archivo TOML de Fresno que compartimos?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e02",
+          "a09",
+          "a10",
+          "a19",
+          "a20",
+          "a16",
+          "a18",
+          "a22",
+          "e01",
+          "a06",
+          "a03",
+          "a05"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e02",
+          "a09",
+          "a10"
+        ],
+        "pool": [
+          "e02",
+          "a09",
+          "a10",
+          "a19",
+          "a20",
+          "a16",
+          "a18",
+          "a22",
+          "e01",
+          "a06",
+          "a03",
+          "a05",
+          "e03"
+        ],
+        "ms": 50.251,
+        "count": 13,
+        "history": false,
+        "cold_ms": 56.321,
+        "profile": {
+          "vector_search_ms": 0.045,
+          "lexical_search_ms": 0.089,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.129,
+          "embedding_ms": 43.495
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.031,
+          "lexical_search_ms": 0.115,
+          "cache_hit": false,
+          "catalog_load_ms": 0.868,
+          "vector_prepare_ms": 3.686,
+          "fts_build_ms": 0.565,
+          "fact_count": 27,
+          "episode_ms": 5.008,
+          "embedding_ms": 43.859
+        },
+        "parity": true
+      },
+      {
+        "id": "w20",
+        "question": "Recuerdas la incidencia COM-6152?",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e03",
+          "b03",
+          "b02",
+          "e01",
+          "a12",
+          "a21",
+          "a23",
+          "a22",
+          "a24",
+          "a17",
+          "a16",
+          "a20"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e03",
+          "b03",
+          "b02"
+        ],
+        "pool": [
+          "e03",
+          "b03",
+          "b02",
+          "e01",
+          "a12",
+          "a21",
+          "a23",
+          "a22",
+          "a24",
+          "a17",
+          "a16",
+          "a20",
+          "e02"
+        ],
+        "ms": 27.523,
+        "count": 13,
+        "history": false,
+        "cold_ms": 58.626,
+        "profile": {
+          "vector_search_ms": 0.042,
+          "lexical_search_ms": 0.04,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.32,
+          "embedding_ms": 21.157
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.032,
+          "lexical_search_ms": 0.066,
+          "cache_hit": false,
+          "catalog_load_ms": 0.781,
+          "vector_prepare_ms": 5.725,
+          "fts_build_ms": 0.579,
+          "fact_count": 27,
+          "episode_ms": 4.748,
+          "embedding_ms": 45.264
+        },
+        "parity": true
+      },
+      {
+        "id": "w21",
+        "question": "Cuanta VRAM tiene la maquina de Fresno?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a19",
+          "a18",
+          "a20",
+          "a09",
+          "a10",
+          "e02",
+          "a05",
+          "a16",
+          "a22",
+          "a24",
+          "b03",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a19",
+          "a18",
+          "a20"
+        ],
+        "pool": [
+          "a19",
+          "a18",
+          "a20",
+          "a09",
+          "a10",
+          "e02",
+          "a05",
+          "a16",
+          "a22",
+          "a24",
+          "b03",
+          "a06",
+          "e03",
+          "e01"
+        ],
+        "ms": 26.258,
+        "count": 14,
+        "history": false,
+        "cold_ms": 31.585,
+        "profile": {
+          "vector_search_ms": 0.036,
+          "lexical_search_ms": 0.074,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 4.932,
+          "embedding_ms": 19.211
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.022,
+          "lexical_search_ms": 0.096,
+          "cache_hit": false,
+          "catalog_load_ms": 1.019,
+          "vector_prepare_ms": 3.772,
+          "fts_build_ms": 0.353,
+          "fact_count": 27,
+          "episode_ms": 5.059,
+          "embedding_ms": 19.465
+        },
+        "parity": true
+      },
+      {
+        "id": "w22",
+        "question": "Cual es el postre favorito del usuario?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a12",
+          "a11",
+          "a21",
+          "a13",
+          "a08",
+          "a22",
+          "a06",
+          "a07",
+          "a16",
+          "a05",
+          "e03",
+          "a14"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a12",
+          "a11",
+          "a21"
+        ],
+        "pool": [
+          "a12",
+          "a11",
+          "a21",
+          "a13",
+          "a08",
+          "a22",
+          "a06",
+          "a07",
+          "a16",
+          "a05",
+          "e03",
+          "a14",
+          "e01",
+          "e02"
+        ],
+        "ms": 46.824,
+        "count": 14,
+        "history": false,
+        "cold_ms": 55.584,
+        "profile": {
+          "vector_search_ms": 0.043,
+          "lexical_search_ms": 0.075,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.161,
+          "embedding_ms": 39.519
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.026,
+          "lexical_search_ms": 0.079,
+          "cache_hit": false,
+          "catalog_load_ms": 0.606,
+          "vector_prepare_ms": 3.941,
+          "fts_build_ms": 0.498,
+          "fact_count": 27,
+          "episode_ms": 5.029,
+          "embedding_ms": 43.664
+        },
+        "parity": true
+      },
+      {
+        "id": "w23",
+        "question": "En que ciudad nacio el responsable de Fresno?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a20",
+          "a09",
+          "a19",
+          "a10",
+          "e02",
+          "a18",
+          "a05",
+          "a06",
+          "a22",
+          "a13",
+          "a07",
+          "a12"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a20",
+          "a09",
+          "a19"
+        ],
+        "pool": [
+          "a20",
+          "a09",
+          "a19",
+          "a10",
+          "e02",
+          "a18",
+          "a05",
+          "a06",
+          "a22",
+          "a13",
+          "a07",
+          "a12",
+          "e03",
+          "e01"
+        ],
+        "ms": 45.347,
+        "count": 14,
+        "history": false,
+        "cold_ms": 61.307,
+        "profile": {
+          "vector_search_ms": 0.043,
+          "lexical_search_ms": 0.077,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 5.095,
+          "embedding_ms": 38.699
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.035,
+          "lexical_search_ms": 0.137,
+          "cache_hit": false,
+          "catalog_load_ms": 1.026,
+          "vector_prepare_ms": 4.34,
+          "fts_build_ms": 0.833,
+          "fact_count": 27,
+          "episode_ms": 5.316,
+          "embedding_ms": 47.093
+        },
+        "parity": true
+      },
+      {
+        "id": "w24",
+        "question": "Cual es el numero de licencia de Nomad en Cerezo?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a05",
+          "a06",
+          "a22",
+          "a07",
+          "a08",
+          "a23",
+          "a20",
+          "a19",
+          "a09",
+          "e01",
+          "a21",
+          "a03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a05",
+          "a06",
+          "a22"
+        ],
+        "pool": [
+          "a05",
+          "a06",
+          "a22",
+          "a07",
+          "a08",
+          "a23",
+          "a20",
+          "a19",
+          "a09",
+          "e01",
+          "a21",
+          "a03",
+          "b02",
+          "e02",
+          "e03"
+        ],
+        "ms": 29.203,
+        "count": 15,
+        "history": false,
+        "cold_ms": 41.672,
+        "profile": {
+          "vector_search_ms": 0.048,
+          "lexical_search_ms": 0.094,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 27,
+          "episode_ms": 6.149,
+          "embedding_ms": 21.366
+        },
+        "cold_profile": {
+          "vector_search_ms": 0.024,
+          "lexical_search_ms": 0.085,
+          "cache_hit": false,
+          "catalog_load_ms": 0.637,
+          "vector_prepare_ms": 5.065,
+          "fts_build_ms": 0.365,
+          "fact_count": 27,
+          "episode_ms": 5.285,
+          "embedding_ms": 28.49
+        },
+        "parity": true
+      }
+    ],
+    "metrics": {
+      "queries": 24,
+      "answerable": 20,
+      "top3_diagnostic_complete": 19,
+      "candidate_hit": 20,
+      "candidate_complete": 20,
+      "forbidden_in_pool": 4,
+      "unknown": 4,
+      "empty_unknown": 0,
+      "median_ms": 28.61,
+      "median_candidates": 14.0,
+      "max_candidates": 17,
+      "cold_median_ms": 46.35,
+      "parity": 24,
+      "cold_profile_median": {
+        "catalog_load_ms": 0.86,
+        "vector_prepare_ms": 4.57,
+        "fts_build_ms": 0.44,
+        "vector_search_ms": 0.03,
+        "lexical_search_ms": 0.09,
+        "embedding_ms": 33.34,
+        "episode_ms": 5.24
+      },
+      "warm_profile_median": {
+        "vector_search_ms": 0.04,
+        "lexical_search_ms": 0.08,
+        "embedding_ms": 21.37,
+        "episode_ms": 5.27
+      }
+    }
+  },
+  "all": {
+    "queries": 102,
+    "answerable": 87,
+    "top3_diagnostic_complete": 82,
+    "candidate_hit": 87,
+    "candidate_complete": 87,
+    "forbidden_in_pool": 14,
+    "unknown": 15,
+    "empty_unknown": 0,
+    "median_ms": 29.15,
+    "median_candidates": 14.0,
+    "max_candidates": 18,
+    "cold_median_ms": 44.33,
+    "parity": 102,
+    "cold_profile_median": {
+      "catalog_load_ms": 0.86,
+      "vector_prepare_ms": 4.81,
+      "fts_build_ms": 0.42,
+      "vector_search_ms": 0.03,
+      "lexical_search_ms": 0.1,
+      "embedding_ms": 28.64,
+      "episode_ms": 5.29
+    },
+    "warm_profile_median": {
+      "vector_search_ms": 0.04,
+      "lexical_search_ms": 0.08,
+      "embedding_ms": 21.7,
+      "episode_ms": 5.42
+    }
+  },
+  "scale_5000": {
+    "rows": [
+      {
+        "id": "w01",
+        "question": "En que lenguaje esta programada la API Juniper?",
+        "expected": [
+          "a01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a01",
+          "a21",
+          "a03",
+          "a04",
+          "a02",
+          "a24",
+          "a07",
+          "e01",
+          "a11",
+          "a06",
+          "a05",
+          "a17"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a01",
+          "a21",
+          "a03"
+        ],
+        "pool": [
+          "a01",
+          "a21",
+          "a03",
+          "a04",
+          "a02",
+          "a24",
+          "a07",
+          "e01",
+          "a11",
+          "a06",
+          "a05",
+          "a17",
+          "e03",
+          "e02"
+        ],
+        "ms": 54.527,
+        "count": 14,
+        "history": false,
+        "cold_ms": 1179.799,
+        "profile": {
+          "vector_search_ms": 2.5,
+          "lexical_search_ms": 0.134,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 4997,
+          "episode_ms": 6.371,
+          "embedding_ms": 40.128
+        },
+        "cold_profile": {
+          "vector_search_ms": 1.91,
+          "lexical_search_ms": 0.154,
+          "cache_hit": false,
+          "catalog_load_ms": 320.3,
+          "vector_prepare_ms": 802.839,
+          "fts_build_ms": 14.444,
+          "fact_count": 4997,
+          "episode_ms": 5.99,
+          "embedding_ms": 19.397
+        },
+        "parity": true
+      },
+      {
+        "id": "w09",
+        "question": "Como verifica la integridad de sus respaldos Sauce?",
+        "expected": [
+          "a15",
+          "a16",
+          "a17"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a15",
+          "a14",
+          "a17",
+          "a13",
+          "a06",
+          "a08",
+          "a24",
+          "a22",
+          "a07",
+          "a16",
+          "a02",
+          "a09"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a15",
+          "a14",
+          "a17"
+        ],
+        "pool": [
+          "a15",
+          "a14",
+          "a17",
+          "a13",
+          "a06",
+          "a08",
+          "a24",
+          "a22",
+          "a07",
+          "a16",
+          "a02",
+          "a09",
+          "e02",
+          "e03",
+          "e01"
+        ],
+        "ms": 32.493,
+        "count": 15,
+        "history": false,
+        "cold_ms": 1135.36,
+        "profile": {
+          "vector_search_ms": 2.446,
+          "lexical_search_ms": 0.089,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 4997,
+          "episode_ms": 5.49,
+          "embedding_ms": 19.55
+        },
+        "cold_profile": {
+          "vector_search_ms": 2.253,
+          "lexical_search_ms": 0.139,
+          "cache_hit": false,
+          "catalog_load_ms": 264.518,
+          "vector_prepare_ms": 816.777,
+          "fts_build_ms": 13.188,
+          "fact_count": 4997,
+          "episode_ms": 6.131,
+          "embedding_ms": 19.823
+        },
+        "parity": true
+      },
+      {
+        "id": "w12",
+        "question": "Que sensor tenia el antiguo prototipo Arena?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b01",
+          "b03",
+          "a19",
+          "b02",
+          "a11",
+          "a21",
+          "a24",
+          "a05",
+          "a20",
+          "a17",
+          "e01",
+          "a15"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b01",
+          "b03",
+          "a19"
+        ],
+        "pool": [
+          "b01",
+          "b03",
+          "a19",
+          "b02",
+          "a11",
+          "a21",
+          "a24",
+          "a05",
+          "a20",
+          "a17",
+          "e01",
+          "a15",
+          "t02",
+          "t01",
+          "t03",
+          "e03",
+          "e02"
+        ],
+        "ms": 33.531,
+        "count": 17,
+        "history": true,
+        "cold_ms": 1155.972,
+        "profile": {
+          "vector_search_ms": 1.984,
+          "lexical_search_ms": 0.07,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 5000,
+          "episode_ms": 5.398,
+          "embedding_ms": 21.681
+        },
+        "cold_profile": {
+          "vector_search_ms": 2.127,
+          "lexical_search_ms": 0.176,
+          "cache_hit": false,
+          "catalog_load_ms": 269.494,
+          "vector_prepare_ms": 824.814,
+          "fts_build_ms": 12.84,
+          "fact_count": 5000,
+          "episode_ms": 5.332,
+          "embedding_ms": 27.9
+        },
+        "parity": true
+      },
+      {
+        "id": "w15",
+        "question": "Que motor principal usaba Juniper antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [
+          "a01",
+          "a02"
+        ],
+        "primary": [
+          "a21",
+          "a02",
+          "a04",
+          "a03",
+          "a24",
+          "a01",
+          "e01",
+          "a05",
+          "a19",
+          "a06",
+          "a16",
+          "a17"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "pool": [
+          "a21",
+          "a02",
+          "a04",
+          "a03",
+          "a24",
+          "a01",
+          "e01",
+          "a05",
+          "a19",
+          "a06",
+          "a16",
+          "a17",
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "ms": 34.853,
+        "count": 15,
+        "history": true,
+        "cold_ms": 1186.642,
+        "profile": {
+          "vector_search_ms": 2.632,
+          "lexical_search_ms": 0.117,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 5000,
+          "episode_ms": 6.525,
+          "embedding_ms": 21.629
+        },
+        "cold_profile": {
+          "vector_search_ms": 1.797,
+          "lexical_search_ms": 0.19,
+          "cache_hit": false,
+          "catalog_load_ms": 285.329,
+          "vector_prepare_ms": 813.774,
+          "fts_build_ms": 15.725,
+          "fact_count": 5000,
+          "episode_ms": 6.175,
+          "embedding_ms": 48.484
+        },
+        "parity": true
+      },
+      {
+        "id": "w18",
+        "question": "Dame la URL del XML que compartimos en noviembre.",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e01",
+          "a22",
+          "a04",
+          "a16",
+          "e02",
+          "a03",
+          "a17",
+          "a06",
+          "a13",
+          "a07",
+          "a01",
+          "e03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e01",
+          "a22",
+          "a04"
+        ],
+        "pool": [
+          "e01",
+          "a22",
+          "a04",
+          "a16",
+          "e02",
+          "a03",
+          "a17",
+          "a06",
+          "a13",
+          "a07",
+          "a01",
+          "e03"
+        ],
+        "ms": 35.522,
+        "count": 12,
+        "history": false,
+        "cold_ms": 1222.032,
+        "profile": {
+          "vector_search_ms": 2.732,
+          "lexical_search_ms": 0.086,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 4997,
+          "episode_ms": 7.02,
+          "embedding_ms": 21.471
+        },
+        "cold_profile": {
+          "vector_search_ms": 1.92,
+          "lexical_search_ms": 0.198,
+          "cache_hit": false,
+          "catalog_load_ms": 288.852,
+          "vector_prepare_ms": 866.601,
+          "fts_build_ms": 13.812,
+          "fact_count": 4997,
+          "episode_ms": 5.937,
+          "embedding_ms": 27.169
+        },
+        "parity": true
+      },
+      {
+        "id": "w21",
+        "question": "Cuanta VRAM tiene la maquina de Fresno?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a19",
+          "a18",
+          "a20",
+          "a09",
+          "a10",
+          "e02",
+          "a05",
+          "a16",
+          "a22",
+          "a24",
+          "b03",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a19",
+          "a18",
+          "a20"
+        ],
+        "pool": [
+          "a19",
+          "a18",
+          "a20",
+          "a09",
+          "a10",
+          "e02",
+          "a05",
+          "a16",
+          "a22",
+          "a24",
+          "b03",
+          "a06",
+          "e03",
+          "e01"
+        ],
+        "ms": 32.765,
+        "count": 14,
+        "history": false,
+        "cold_ms": 1241.943,
+        "profile": {
+          "vector_search_ms": 1.873,
+          "lexical_search_ms": 0.071,
+          "cache_hit": true,
+          "catalog_load_ms": 0.0,
+          "vector_prepare_ms": 0.0,
+          "fts_build_ms": 0.0,
+          "fact_count": 4997,
+          "episode_ms": 5.422,
+          "embedding_ms": 20.669
+        },
+        "cold_profile": {
+          "vector_search_ms": 2.813,
+          "lexical_search_ms": 0.145,
+          "cache_hit": false,
+          "catalog_load_ms": 282.106,
+          "vector_prepare_ms": 883.994,
+          "fts_build_ms": 14.655,
+          "fact_count": 4997,
+          "episode_ms": 5.488,
+          "embedding_ms": 38.836
+        },
+        "parity": true
+      }
+    ],
+    "metrics": {
+      "queries": 6,
+      "answerable": 5,
+      "top3_diagnostic_complete": 4,
+      "candidate_hit": 5,
+      "candidate_complete": 5,
+      "forbidden_in_pool": 1,
+      "unknown": 1,
+      "empty_unknown": 0,
+      "median_ms": 34.19,
+      "median_candidates": 14.5,
+      "max_candidates": 17,
+      "cold_median_ms": 1183.22,
+      "parity": 6,
+      "cold_profile_median": {
+        "catalog_load_ms": 283.72,
+        "vector_prepare_ms": 820.8,
+        "fts_build_ms": 14.13,
+        "vector_search_ms": 2.02,
+        "lexical_search_ms": 0.16,
+        "embedding_ms": 27.53,
+        "episode_ms": 5.96
+      },
+      "warm_profile_median": {
+        "vector_search_ms": 2.47,
+        "lexical_search_ms": 0.09,
+        "embedding_ms": 21.55,
+        "episode_ms": 5.93
+      }
+    }
+  }
+}

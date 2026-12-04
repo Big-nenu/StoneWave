@@ -1,0 +1,1399 @@
+{
+  "independent": {
+    "rows": [
+      {
+        "id": "n01",
+        "q": "Que base principal usa Bruma y cual usa su respaldo?",
+        "expected": [
+          "a01",
+          "a03"
+        ],
+        "forbidden": [
+          "t01"
+        ],
+        "selected": [
+          "a01",
+          "a03"
+        ],
+        "packet": [
+          "a01",
+          "a03"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 11.4333,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n02",
+        "q": "Que formatos de Bruma ya funcionan y cuales faltan?",
+        "expected": [
+          "a04",
+          "a05"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a04",
+          "a05"
+        ],
+        "packet": [
+          "a04",
+          "a05"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 14.8868,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n03",
+        "q": "Ya migro Vela a CockroachDB?",
+        "expected": [
+          "a06",
+          "a07"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a07"
+        ],
+        "packet": [
+          "a07"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 14.5558,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n04",
+        "q": "Vela permite entrar a produccion con contrasena?",
+        "expected": [
+          "a08"
+        ],
+        "forbidden": [
+          "a09"
+        ],
+        "selected": [
+          "a08"
+        ],
+        "packet": [
+          "a08"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 19.5577,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n05",
+        "q": "Puedo publicar cualquier archivo de Arco en internet?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a10",
+          "a11"
+        ],
+        "packet": [
+          "a10",
+          "a11"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 1.8953,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n06",
+        "q": "Redis ya fue autorizado para Arco?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a12"
+        ],
+        "packet": [
+          "a12"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.4317,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n07",
+        "q": "Cuando y donde sera la reunion de Cauce?",
+        "expected": [
+          "a14",
+          "a15"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "selected": [
+          "a14",
+          "a15"
+        ],
+        "packet": [
+          "a14",
+          "a15"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.376,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n08",
+        "q": "Como se verifica la integridad de los archivos comprimidos que sube Cauce?",
+        "expected": [
+          "a16",
+          "a17",
+          "a18"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a16",
+          "a17",
+          "a18"
+        ],
+        "packet": [
+          "a16",
+          "a17",
+          "a18"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.4605,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n09",
+        "q": "Que sensor tenia el antiguo dispositivo Loto?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "selected": [
+          "b01"
+        ],
+        "packet": [
+          "b01"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "basement",
+          "library",
+          "trash"
+        ],
+        "calls": 3,
+        "seconds": 0.9068,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "n10",
+        "q": "Recupera INV-3907",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "selected": [
+          "b03"
+        ],
+        "packet": [
+          "b03"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "basement"
+        ],
+        "calls": 1,
+        "seconds": 0.3815,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n11",
+        "q": "Que base principal tenia Bruma antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [],
+        "selected": [
+          "t01"
+        ],
+        "packet": [
+          "t01"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "trash"
+        ],
+        "calls": 2,
+        "seconds": 0.6846,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "n12",
+        "q": "Que color tenia anteriormente Arco?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [],
+        "selected": [
+          "t02"
+        ],
+        "packet": [
+          "t02"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "trash"
+        ],
+        "calls": 2,
+        "seconds": 0.6584,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "n13",
+        "q": "Dame el enlace al esquema YAML que compartimos en agosto",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "selected": [
+          "e01"
+        ],
+        "packet": [
+          "e01"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "conversation"
+        ],
+        "calls": 1,
+        "seconds": 0.4001,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n14",
+        "q": "Cual es el nombre exacto del archivo de configuracion de Vela?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "selected": [
+          "e02"
+        ],
+        "packet": [
+          "e02"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation"
+        ],
+        "calls": 2,
+        "seconds": 0.6897,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n15",
+        "q": "Cual era el numero del ticket QZ-7849?",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "selected": [],
+        "packet": [
+          "e03"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "conversation",
+          "library",
+          "basement",
+          "trash"
+        ],
+        "calls": 4,
+        "seconds": 1.0872,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "n16",
+        "q": "Que GPU usa la maquina de pruebas de Bruma?",
+        "expected": [],
+        "forbidden": [],
+        "selected": [],
+        "packet": [],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 0.97,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n17",
+        "q": "Cual es la direccion postal del equipo de Arco?",
+        "expected": [],
+        "forbidden": [],
+        "selected": [],
+        "packet": [],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 0.9971,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n18",
+        "q": "Cual es el presupuesto anual de Cauce?",
+        "expected": [],
+        "forbidden": [],
+        "selected": [],
+        "packet": [],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 0.884,
+        "scope_ok": true,
+        "history": false
+      }
+    ],
+    "metrics": {
+      "answerable": 15,
+      "selected_hit": 14,
+      "selected_complete": 13,
+      "packet_hit": 15,
+      "packet_complete": 14,
+      "unknown": 3,
+      "abstain": 3,
+      "forbidden": 0,
+      "errors": 0,
+      "scope_ok": true,
+      "no_mutation": true,
+      "calls": 32,
+      "median_seconds": 0.8954
+    }
+  },
+  "previous": {
+    "rows": [
+      {
+        "id": "q01",
+        "q": "Cual es la base de datos principal vigente de Faro?",
+        "expected": [
+          "a01"
+        ],
+        "forbidden": [
+          "a03",
+          "t01"
+        ],
+        "selected": [
+          "a01"
+        ],
+        "packet": [
+          "a01"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.3731,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q02",
+        "q": "Que motor usa la herramienta auxiliar de Faro?",
+        "expected": [
+          "a03"
+        ],
+        "forbidden": [
+          "a01",
+          "t01"
+        ],
+        "selected": [
+          "a03"
+        ],
+        "packet": [
+          "a03"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.3607,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q03",
+        "q": "Que le falta hacer a Faro en cuanto a exportacion?",
+        "expected": [
+          "a05"
+        ],
+        "forbidden": [
+          "a04"
+        ],
+        "selected": [
+          "a05"
+        ],
+        "packet": [
+          "a05"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.3737,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q04",
+        "q": "Dame la URL exacta del manual de Faro",
+        "expected": [
+          "a06"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a06"
+        ],
+        "packet": [
+          "a06"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.3769,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q05",
+        "q": "Con que lenguaje y almacenamiento trabaja Lince?",
+        "expected": [
+          "a07",
+          "a08"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a07",
+          "a08"
+        ],
+        "packet": [
+          "a07",
+          "a08"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.3613,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q06",
+        "q": "Que formato falta importar en Lince?",
+        "expected": [
+          "a09"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a09"
+        ],
+        "packet": [
+          "a09"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.3925,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q07",
+        "q": "Coral permite subir todos los archivos a la nube?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a10"
+        ],
+        "packet": [
+          "a10"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.368,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q08",
+        "q": "Que tema tiene Coral actualmente?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [
+          "t02"
+        ],
+        "selected": [
+          "a12"
+        ],
+        "packet": [
+          "a12"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.3681,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q09",
+        "q": "Que tareas de audio estan terminadas y cuales faltan en Coral?",
+        "expected": [
+          "a13",
+          "a14"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a13",
+          "a14"
+        ],
+        "packet": [
+          "a13",
+          "a14"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.4211,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q10",
+        "q": "Cuanta memoria RAM tiene el portatil de pruebas?",
+        "expected": [
+          "a15"
+        ],
+        "forbidden": [
+          "a16"
+        ],
+        "selected": [
+          "a15"
+        ],
+        "packet": [
+          "a15"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.4119,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q11",
+        "q": "Que puerto y protocolo de seguridad requiere Atlas en produccion?",
+        "expected": [
+          "a17",
+          "a19"
+        ],
+        "forbidden": [
+          "a18"
+        ],
+        "selected": [
+          "a17",
+          "a19"
+        ],
+        "packet": [
+          "a17",
+          "a19"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.4092,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q12",
+        "q": "Cuando y donde sera la reunion de Boreal?",
+        "expected": [
+          "a20",
+          "a21"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "selected": [
+          "a20",
+          "a21"
+        ],
+        "packet": [
+          "a20",
+          "a21"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.3873,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q13",
+        "q": "Delta ya usa PostgreSQL o solo tiene prevista una migracion?",
+        "expected": [
+          "a22",
+          "a23"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a22",
+          "a23"
+        ],
+        "packet": [
+          "a22",
+          "a23"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.451,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q14",
+        "q": "Donde conserva Delta sus copias de seguridad y como las protege?",
+        "expected": [
+          "a24"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a24"
+        ],
+        "packet": [
+          "a24"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.4308,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q15",
+        "q": "Cada cuanto se renuevan las credenciales del conector que usa Nexo?",
+        "expected": [
+          "a25",
+          "a26",
+          "a27"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a25",
+          "a27"
+        ],
+        "packet": [
+          "a25",
+          "a27"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.383,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q16",
+        "q": "Que version exacta tiene Boreal?",
+        "expected": [
+          "a28"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a28"
+        ],
+        "packet": [
+          "a28"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.401,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q17",
+        "q": "Que modelos usa Prisma para embeddings, generacion y decisiones?",
+        "expected": [
+          "a29",
+          "a30",
+          "a31"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a29",
+          "a30",
+          "a31"
+        ],
+        "packet": [
+          "a29",
+          "a30",
+          "a31"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.4313,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q18",
+        "q": "Redis ya es una decision tomada para Nexo?",
+        "expected": [
+          "a33"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a33"
+        ],
+        "packet": [
+          "a33"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.3884,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q19",
+        "q": "Como prefiere aprender el usuario?",
+        "expected": [
+          "a36"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a36"
+        ],
+        "packet": [
+          "a36"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.3659,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q20",
+        "q": "Que condicion necesita Boreal para permitir acceso desde afuera?",
+        "expected": [
+          "a37"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a37"
+        ],
+        "packet": [
+          "a37"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.3683,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q21",
+        "q": "Que sensor usaba el antiguo prototipo Gema?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "selected": [
+          "b01"
+        ],
+        "packet": [
+          "b01"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "basement",
+          "library",
+          "trash"
+        ],
+        "calls": 3,
+        "seconds": 0.978,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "q22",
+        "q": "Recuerdas el codigo LAB-4721 del laboratorio?",
+        "expected": [
+          "b02"
+        ],
+        "forbidden": [],
+        "selected": [
+          "b02"
+        ],
+        "packet": [
+          "b02"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "basement"
+        ],
+        "calls": 1,
+        "seconds": 0.3769,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q23",
+        "q": "Cual era la URL del manual de la impresora Delta?",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "selected": [
+          "b03"
+        ],
+        "packet": [
+          "b03"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "basement",
+          "library",
+          "conversation",
+          "trash"
+        ],
+        "calls": 4,
+        "seconds": 1.1093,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "q24",
+        "q": "Que puerto usaba el antiguo servidor de audio?",
+        "expected": [
+          "b04"
+        ],
+        "forbidden": [],
+        "selected": [
+          "b04"
+        ],
+        "packet": [
+          "b04"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "basement",
+          "library",
+          "conversation",
+          "trash"
+        ],
+        "calls": 4,
+        "seconds": 1.1916,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "q25",
+        "q": "Que base de datos principal utilizaba Faro antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [],
+        "selected": [
+          "a01"
+        ],
+        "packet": [
+          "a01"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "trash"
+        ],
+        "calls": 2,
+        "seconds": 0.6563,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "q26",
+        "q": "Cual era el tema anterior de Coral?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [],
+        "selected": [
+          "t02"
+        ],
+        "packet": [
+          "t02"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "trash"
+        ],
+        "calls": 2,
+        "seconds": 0.6604,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "q27",
+        "q": "Que dia estaba programada originalmente la reunion de Boreal?",
+        "expected": [
+          "t03"
+        ],
+        "forbidden": [],
+        "selected": [
+          "t03"
+        ],
+        "packet": [
+          "t03"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "trash"
+        ],
+        "calls": 2,
+        "seconds": 0.639,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "q28",
+        "q": "Dame la URL del esquema de Lince que compartimos en noviembre",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "selected": [
+          "e01"
+        ],
+        "packet": [
+          "e01"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "conversation"
+        ],
+        "calls": 1,
+        "seconds": 0.3913,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q29",
+        "q": "Como se llamaba el archivo de configuracion de Nexo?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "selected": [
+          "e02"
+        ],
+        "packet": [
+          "e02"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation"
+        ],
+        "calls": 2,
+        "seconds": 0.6676,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q30",
+        "q": "Recupera el ticket AX-9182",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "selected": [
+          "e03"
+        ],
+        "packet": [
+          "e03"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "conversation"
+        ],
+        "calls": 1,
+        "seconds": 0.3658,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q31",
+        "q": "Cual es la comida favorita del usuario?",
+        "expected": [],
+        "forbidden": [],
+        "selected": [
+          "a36"
+        ],
+        "packet": [
+          "a36"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library"
+        ],
+        "calls": 1,
+        "seconds": 0.3623,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q32",
+        "q": "Que GPU tiene el equipo de Boreal?",
+        "expected": [],
+        "forbidden": [],
+        "selected": [],
+        "packet": [],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 2.2077,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q33",
+        "q": "Cual es el sueldo mensual de Marta?",
+        "expected": [],
+        "forbidden": [],
+        "selected": [],
+        "packet": [],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 0.8982,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "q34",
+        "q": "Cual es la contrasena de la base de datos de Faro?",
+        "expected": [],
+        "forbidden": [],
+        "selected": [],
+        "packet": [],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 0.9385,
+        "scope_ok": true,
+        "history": false
+      }
+    ],
+    "metrics": {
+      "answerable": 30,
+      "selected_hit": 29,
+      "selected_complete": 27,
+      "packet_hit": 29,
+      "packet_complete": 27,
+      "unknown": 4,
+      "abstain": 3,
+      "forbidden": 0,
+      "errors": 0,
+      "scope_ok": true,
+      "no_mutation": true,
+      "calls": 52,
+      "median_seconds": 0.39675000000000005
+    }
+  }
+}

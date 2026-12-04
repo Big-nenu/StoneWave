@@ -1,0 +1,2271 @@
+{
+  "model": "nemotron-3.5-bolt:e4b",
+  "embedding": "embeddinggemma-2:270m|task: search result | query: |title: none | text: ",
+  "discovered": [
+    "albatros",
+    "azucena",
+    "ciclamen",
+    "tamarindo"
+  ],
+  "records": 40,
+  "queries": 28,
+  "known": 22,
+  "focus_correct": 26,
+  "focus_errors": 0,
+  "focus_median_ms": 388.0111000007673,
+  "focus_metrics": {
+    "ambiguous": {
+      "correct": 0,
+      "n": 2
+    },
+    "cross": {
+      "correct": 2,
+      "n": 2
+    },
+    "implicit": {
+      "correct": 11,
+      "n": 11
+    },
+    "named": {
+      "correct": 5,
+      "n": 5
+    },
+    "outside": {
+      "correct": 3,
+      "n": 3
+    },
+    "switch": {
+      "correct": 4,
+      "n": 4
+    },
+    "unknown": {
+      "correct": 1,
+      "n": 1
+    }
+  },
+  "metrics": {
+    "global": {
+      "complete": 21,
+      "top1": 15,
+      "exact_refs": 20,
+      "errors": 0,
+      "median_answer_ms": 384.8156000003655
+    },
+    "contextual": {
+      "complete": 22,
+      "top1": 18,
+      "exact_refs": 24,
+      "errors": 0,
+      "median_answer_ms": 376.5386999994007
+    },
+    "interleaved": {
+      "complete": 21,
+      "top1": 18,
+      "exact_refs": 22,
+      "errors": 0,
+      "median_answer_ms": 363.39500000030966
+    }
+  },
+  "median_global_ms": 76.5325,
+  "median_contextual_ms": 82.08449999999999,
+  "rows": [
+    {
+      "session": 0,
+      "turn": 0,
+      "kind": "named",
+      "question": "Que base utiliza Tamarindo?",
+      "expected_focus": [
+        "tamarindo"
+      ],
+      "focus": [
+        "tamarindo"
+      ],
+      "focus_error": null,
+      "focus_ms": 6662.809800000105,
+      "focus_ok": true,
+      "target": [
+        "explicit:1"
+      ],
+      "global_ms": 1487.912,
+      "contextual_ms": 92.625,
+      "arms": {
+        "global": {
+          "answer": "Tamarindo es una memoria de largo plazo que utiliza SQLite.",
+          "refs": [
+            "explicit:1"
+          ],
+          "error": null,
+          "ms": 380.90620000002673,
+          "candidates": [
+            "explicit:1",
+            "explicit:10",
+            "explicit:7",
+            "explicit:6",
+            "explicit:3",
+            "explicit:5"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Tamarindo es una memoria de largo plazo que utiliza SQLite.",
+          "refs": [
+            "explicit:1"
+          ],
+          "error": null,
+          "ms": 453.96469999832334,
+          "candidates": [
+            "explicit:7",
+            "explicit:1",
+            "explicit:6",
+            "explicit:2",
+            "explicit:3",
+            "explicit:10"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Tamarindo utiliza SQLite.",
+          "refs": [
+            "explicit:1"
+          ],
+          "error": null,
+          "ms": 366.637000000992,
+          "candidates": [
+            "explicit:7",
+            "explicit:1",
+            "explicit:10",
+            "explicit:6",
+            "explicit:2",
+            "explicit:3"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 0,
+      "turn": 1,
+      "kind": "implicit",
+      "question": "Y cada cuando se hace el respaldo?",
+      "expected_focus": [
+        "tamarindo"
+      ],
+      "focus": [
+        "tamarindo"
+      ],
+      "focus_error": null,
+      "focus_ms": 407.3348000001715,
+      "focus_ok": true,
+      "target": [
+        "explicit:4"
+      ],
+      "global_ms": 61.163,
+      "contextual_ms": 84.184,
+      "arms": {
+        "global": {
+          "answer": "Tamarindo ejecuta respaldos cada jueves.",
+          "refs": [
+            "explicit:4"
+          ],
+          "error": null,
+          "ms": 381.30400000045483,
+          "candidates": [
+            "explicit:24",
+            "explicit:4",
+            "explicit:14",
+            "explicit:34",
+            "explicit:2",
+            "explicit:7"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Tamarindo ejecuta respaldos cada jueves.",
+          "refs": [
+            "explicit:4"
+          ],
+          "error": null,
+          "ms": 368.06720000095083,
+          "candidates": [
+            "explicit:4",
+            "explicit:7",
+            "explicit:2",
+            "explicit:6",
+            "explicit:9",
+            "explicit:3"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Tamarindo ejecuta respaldos cada jueves.",
+          "refs": [
+            "explicit:4"
+          ],
+          "error": null,
+          "ms": 358.1217999999353,
+          "candidates": [
+            "explicit:4",
+            "explicit:24",
+            "explicit:7",
+            "explicit:2",
+            "explicit:14",
+            "explicit:6"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 0,
+      "turn": 2,
+      "kind": "implicit",
+      "question": "Cual es el limite de caracteres?",
+      "expected_focus": [
+        "tamarindo"
+      ],
+      "focus": [
+        "tamarindo"
+      ],
+      "focus_error": null,
+      "focus_ms": 393.89420000043174,
+      "focus_ok": true,
+      "target": [
+        "explicit:3"
+      ],
+      "global_ms": 88.277,
+      "contextual_ms": 63.132,
+      "arms": {
+        "global": {
+          "answer": "Azucena limita cada respuesta a 1800 caracteres.",
+          "refs": [
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 375.2383999999438,
+          "candidates": [
+            "explicit:23",
+            "explicit:13",
+            "explicit:3",
+            "explicit:33",
+            "explicit:27",
+            "explicit:16"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": false
+        },
+        "contextual": {
+          "answer": "Tamarindo limita las consultas a 900 caracteres.",
+          "refs": [
+            "explicit:3"
+          ],
+          "error": null,
+          "ms": 393.6716999996861,
+          "candidates": [
+            "explicit:3",
+            "explicit:23",
+            "explicit:7",
+            "explicit:2",
+            "explicit:6",
+            "explicit:1"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Tamarindo limita las consultas a 900 caracteres.",
+          "refs": [
+            "explicit:3"
+          ],
+          "error": null,
+          "ms": 352.26049999982934,
+          "candidates": [
+            "explicit:3",
+            "explicit:23",
+            "explicit:13",
+            "explicit:7",
+            "explicit:2",
+            "explicit:33"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 0,
+      "turn": 3,
+      "kind": "switch",
+      "question": "Ahora quiero saber que hace el agente de terminal cuando falla la compilacion.",
+      "expected_focus": [
+        "albatros"
+      ],
+      "focus": [
+        "albatros"
+      ],
+      "focus_error": null,
+      "focus_ms": 377.3639999999432,
+      "focus_ok": true,
+      "target": [
+        "explicit:17"
+      ],
+      "global_ms": 90.073,
+      "contextual_ms": 70.105,
+      "arms": {
+        "global": {
+          "answer": "Albatros recupera fallos de compilacion mediante acciones correctivas.",
+          "refs": [
+            "explicit:17"
+          ],
+          "error": null,
+          "ms": 431.06149999948684,
+          "candidates": [
+            "explicit:17",
+            "explicit:4",
+            "explicit:9",
+            "explicit:8",
+            "explicit:16",
+            "explicit:13"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Albatros recupera fallos de compilacion mediante acciones correctivas.",
+          "refs": [
+            "explicit:17"
+          ],
+          "error": null,
+          "ms": 357.1993999994447,
+          "candidates": [
+            "explicit:17",
+            "explicit:13",
+            "explicit:11",
+            "explicit:14",
+            "explicit:16",
+            "explicit:18"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Albatros recupera fallos de compilacion mediante acciones correctivas.",
+          "refs": [
+            "explicit:17"
+          ],
+          "error": null,
+          "ms": 369.1660000004049,
+          "candidates": [
+            "explicit:17",
+            "explicit:13",
+            "explicit:4",
+            "explicit:11",
+            "explicit:9",
+            "explicit:14"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 0,
+      "turn": 4,
+      "kind": "implicit",
+      "question": "Que limite tiene el texto que devuelve?",
+      "expected_focus": [
+        "albatros"
+      ],
+      "focus": [
+        "albatros"
+      ],
+      "focus_error": null,
+      "focus_ms": 400.47620000041206,
+      "focus_ok": true,
+      "target": [
+        "explicit:13"
+      ],
+      "global_ms": 79.006,
+      "contextual_ms": 66.111,
+      "arms": {
+        "global": {
+          "answer": "Azucena limita cada respuesta a 1800 caracteres.",
+          "refs": [
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 406.0578999997233,
+          "candidates": [
+            "explicit:23",
+            "explicit:3",
+            "explicit:13",
+            "explicit:27",
+            "explicit:4",
+            "explicit:2"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": false
+        },
+        "contextual": {
+          "answer": "Albatros limita la salida de comandos a 5000 caracteres.",
+          "refs": [
+            "explicit:13"
+          ],
+          "error": null,
+          "ms": 398.0685000005906,
+          "candidates": [
+            "explicit:13",
+            "explicit:17",
+            "explicit:14",
+            "explicit:19",
+            "explicit:16",
+            "explicit:15"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Albatros limita la salida de comandos a 5000 caracteres.",
+          "refs": [
+            "explicit:13"
+          ],
+          "error": null,
+          "ms": 346.9381000013527,
+          "candidates": [
+            "explicit:13",
+            "explicit:23",
+            "explicit:17",
+            "explicit:3",
+            "explicit:14",
+            "explicit:19"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 0,
+      "turn": 5,
+      "kind": "implicit",
+      "question": "Y antes de editar, que me muestra?",
+      "expected_focus": [
+        "albatros"
+      ],
+      "focus": [
+        "albatros"
+      ],
+      "focus_error": null,
+      "focus_ms": 397.2821000006661,
+      "focus_ok": true,
+      "target": [
+        "explicit:19"
+      ],
+      "global_ms": 87.066,
+      "contextual_ms": 61.27,
+      "arms": {
+        "global": {
+          "answer": "Albatros muestra la ruta antes de editar un archivo.",
+          "refs": [
+            "explicit:19"
+          ],
+          "error": null,
+          "ms": 391.81989999997313,
+          "candidates": [
+            "explicit:19",
+            "explicit:27",
+            "explicit:16",
+            "explicit:29",
+            "explicit:30",
+            "explicit:7"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Albatros muestra la ruta antes de editar un archivo.",
+          "refs": [
+            "explicit:19"
+          ],
+          "error": null,
+          "ms": 397.0430999997916,
+          "candidates": [
+            "explicit:19",
+            "explicit:13",
+            "explicit:16",
+            "explicit:17",
+            "explicit:14",
+            "explicit:11"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Albatros muestra la ruta antes de editar un archivo.",
+          "refs": [
+            "explicit:19"
+          ],
+          "error": null,
+          "ms": 373.6607000009826,
+          "candidates": [
+            "explicit:19",
+            "explicit:13",
+            "explicit:27",
+            "explicit:16",
+            "explicit:17",
+            "explicit:29"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 0,
+      "turn": 6,
+      "kind": "outside",
+      "question": "Quiero preparar arroz para comer, recuerdas mi receta?",
+      "expected_focus": [],
+      "focus": [],
+      "focus_error": null,
+      "focus_ms": 368.268000000171,
+      "focus_ok": true,
+      "target": [],
+      "global_ms": 71.494,
+      "contextual_ms": 71.494,
+      "arms": {
+        "global": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 289.39189999982773,
+          "candidates": [
+            "explicit:10",
+            "explicit:30",
+            "explicit:2",
+            "explicit:9",
+            "explicit:22",
+            "explicit:25"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 297.94630000105826,
+          "candidates": [
+            "explicit:10",
+            "explicit:30",
+            "explicit:2",
+            "explicit:9",
+            "explicit:22",
+            "explicit:25"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 225.73849999935192,
+          "candidates": [
+            "explicit:10",
+            "explicit:30",
+            "explicit:2",
+            "explicit:9",
+            "explicit:22",
+            "explicit:25"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 0,
+      "kind": "named",
+      "question": "Azucena: que tecnologia tiene la interfaz?",
+      "expected_focus": [
+        "azucena"
+      ],
+      "focus": [
+        "azucena"
+      ],
+      "focus_error": null,
+      "focus_ms": 373.4843999991426,
+      "focus_ok": true,
+      "target": [
+        "explicit:21"
+      ],
+      "global_ms": 61.957,
+      "contextual_ms": 83.638,
+      "arms": {
+        "global": {
+          "answer": "Azucena tiene un selector de tema visual.",
+          "refs": [
+            "explicit:29"
+          ],
+          "error": null,
+          "ms": 351.98140000102285,
+          "candidates": [
+            "explicit:29",
+            "explicit:21",
+            "explicit:28",
+            "explicit:27",
+            "explicit:22",
+            "explicit:23"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": false
+        },
+        "contextual": {
+          "answer": "Azucena es una aplicacion movil de chat con Flutter.",
+          "refs": [
+            "explicit:21"
+          ],
+          "error": null,
+          "ms": 391.44949999899836,
+          "candidates": [
+            "explicit:29",
+            "explicit:21",
+            "explicit:27",
+            "explicit:22",
+            "explicit:28",
+            "explicit:23"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Azucena tiene un selector de tema visual.",
+          "refs": [
+            "explicit:29"
+          ],
+          "error": null,
+          "ms": 374.680900000385,
+          "candidates": [
+            "explicit:29",
+            "explicit:21",
+            "explicit:27",
+            "explicit:28",
+            "explicit:22",
+            "explicit:23"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": false
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 1,
+      "kind": "implicit",
+      "question": "Que dia hace el respaldo?",
+      "expected_focus": [
+        "azucena"
+      ],
+      "focus": [
+        "azucena"
+      ],
+      "focus_error": null,
+      "focus_ms": 345.70700000040233,
+      "focus_ok": true,
+      "target": [
+        "explicit:24"
+      ],
+      "global_ms": 59.633,
+      "contextual_ms": 57.462,
+      "arms": {
+        "global": {
+          "answer": "Azucena ejecuta respaldos cada lunes.",
+          "refs": [
+            "explicit:24"
+          ],
+          "error": null,
+          "ms": 368.43969999972614,
+          "candidates": [
+            "explicit:24",
+            "explicit:4",
+            "explicit:14",
+            "explicit:34",
+            "explicit:7",
+            "explicit:2"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Azucena ejecuta respaldos cada lunes.",
+          "refs": [
+            "explicit:24"
+          ],
+          "error": null,
+          "ms": 342.65849999974307,
+          "candidates": [
+            "explicit:24",
+            "explicit:29",
+            "explicit:23",
+            "explicit:26",
+            "explicit:21",
+            "explicit:27"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Azucena ejecuta respaldos cada lunes.",
+          "refs": [
+            "explicit:24"
+          ],
+          "error": null,
+          "ms": 320.4614999995101,
+          "candidates": [
+            "explicit:24",
+            "explicit:29",
+            "explicit:4",
+            "explicit:23",
+            "explicit:14",
+            "explicit:26"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 2,
+      "kind": "switch",
+      "question": "Que voltaje necesita el regulador del robot?",
+      "expected_focus": [
+        "ciclamen"
+      ],
+      "focus": [
+        "ciclamen"
+      ],
+      "focus_error": null,
+      "focus_ms": 335.55510000041977,
+      "focus_ok": true,
+      "target": [
+        "explicit:36"
+      ],
+      "global_ms": 98.81,
+      "contextual_ms": 98.553,
+      "arms": {
+        "global": {
+          "answer": "Ciclamen necesita un regulador de cinco voltios.",
+          "refs": [
+            "explicit:36"
+          ],
+          "error": null,
+          "ms": 351.3559000002715,
+          "candidates": [
+            "explicit:36",
+            "explicit:31",
+            "explicit:13",
+            "explicit:23",
+            "explicit:33",
+            "explicit:39"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Ciclamen necesita un regulador de cinco voltios.",
+          "refs": [
+            "explicit:36"
+          ],
+          "error": null,
+          "ms": 380.3682999987359,
+          "candidates": [
+            "explicit:36",
+            "explicit:31",
+            "explicit:38",
+            "explicit:39",
+            "explicit:33",
+            "explicit:37"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Ciclamen necesita un regulador de cinco voltios.",
+          "refs": [
+            "explicit:36"
+          ],
+          "error": null,
+          "ms": 391.59139999901527,
+          "candidates": [
+            "explicit:36",
+            "explicit:31",
+            "explicit:38",
+            "explicit:13",
+            "explicit:39",
+            "explicit:23"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 3,
+      "kind": "implicit",
+      "question": "Y que sensor mide la temperatura?",
+      "expected_focus": [
+        "ciclamen"
+      ],
+      "focus": [
+        "ciclamen"
+      ],
+      "focus_error": null,
+      "focus_ms": 349.95750000052794,
+      "focus_ok": true,
+      "target": [
+        "explicit:37"
+      ],
+      "global_ms": 57.811,
+      "contextual_ms": 75.453,
+      "arms": {
+        "global": {
+          "answer": "Ciclamen mide temperatura mediante TMP117.",
+          "refs": [
+            "explicit:37"
+          ],
+          "error": null,
+          "ms": 406.51160000015807,
+          "candidates": [
+            "explicit:37",
+            "explicit:38",
+            "explicit:32",
+            "explicit:33",
+            "explicit:36",
+            "explicit:23"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Ciclamen mide temperatura mediante TMP117.",
+          "refs": [
+            "explicit:37"
+          ],
+          "error": null,
+          "ms": 386.5791000007448,
+          "candidates": [
+            "explicit:37",
+            "explicit:38",
+            "explicit:36",
+            "explicit:32",
+            "explicit:33",
+            "explicit:39"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Ciclamen mide temperatura mediante TMP117.",
+          "refs": [
+            "explicit:37"
+          ],
+          "error": null,
+          "ms": 312.6943000006577,
+          "candidates": [
+            "explicit:37",
+            "explicit:38",
+            "explicit:36",
+            "explicit:32",
+            "explicit:33",
+            "explicit:39"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 4,
+      "kind": "implicit",
+      "question": "Que guarda en SQLite?",
+      "expected_focus": [
+        "ciclamen"
+      ],
+      "focus": [
+        "ciclamen"
+      ],
+      "focus_error": null,
+      "focus_ms": 406.9240999997419,
+      "focus_ok": true,
+      "target": [
+        "explicit:32"
+      ],
+      "global_ms": 66.045,
+      "contextual_ms": 90.434,
+      "arms": {
+        "global": {
+          "answer": "Azucena utiliza SQLite para almacenar conversaciones, Ciclamen utiliza SQLite para almacenar mediciones, Albatros utiliza SQLite para registrar permisos, y Tamarindo es una memoria de largo plazo que utiliza SQLite.",
+          "refs": [
+            "explicit:22",
+            "explicit:32",
+            "explicit:12",
+            "explicit:1"
+          ],
+          "error": null,
+          "ms": 513.6158999994223,
+          "candidates": [
+            "explicit:22",
+            "explicit:32",
+            "explicit:12",
+            "explicit:1",
+            "explicit:19",
+            "explicit:34"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": false
+        },
+        "contextual": {
+          "answer": "Ciclamen guarda mediciones, Azucena guarda conversaciones, y Albatros guarda permisos.",
+          "refs": [
+            "explicit:32",
+            "explicit:22",
+            "explicit:12"
+          ],
+          "error": null,
+          "ms": 520.5890999986877,
+          "candidates": [
+            "explicit:32",
+            "explicit:22",
+            "explicit:34",
+            "explicit:12",
+            "explicit:35",
+            "explicit:39"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": false
+        },
+        "interleaved": {
+          "answer": "Ciclamen guarda mediciones, Azucena guarda conversaciones, Albatros guarda permisos, y Tamarindo es una memoria de largo plazo que utiliza SQLite.",
+          "refs": [
+            "explicit:32",
+            "explicit:22",
+            "explicit:12",
+            "explicit:1"
+          ],
+          "error": null,
+          "ms": 592.45109999938,
+          "candidates": [
+            "explicit:32",
+            "explicit:22",
+            "explicit:34",
+            "explicit:12",
+            "explicit:1",
+            "explicit:35"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": false
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 5,
+      "kind": "ambiguous",
+      "question": "No se a cual de nuestros proyectos aplicar SQLite, cual tenia el limite de caracteres?",
+      "expected_focus": [],
+      "focus": [
+        "azucena",
+        "tamarindo"
+      ],
+      "focus_error": null,
+      "focus_ms": 401.2875000007625,
+      "focus_ok": false,
+      "target": [],
+      "global_ms": 67.1,
+      "contextual_ms": 94.349,
+      "arms": {
+        "global": {
+          "answer": "Tamarindo limita las consultas a 900 caracteres.",
+          "refs": [
+            "explicit:3"
+          ],
+          "error": null,
+          "ms": 400.7989000001544,
+          "candidates": [
+            "explicit:22",
+            "explicit:32",
+            "explicit:12",
+            "explicit:3",
+            "explicit:1",
+            "explicit:23"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": false
+        },
+        "contextual": {
+          "answer": "Tamarindo limita las consultas a 900 caracteres.",
+          "refs": [
+            "explicit:3"
+          ],
+          "error": null,
+          "ms": 394.5503999984794,
+          "candidates": [
+            "explicit:22",
+            "explicit:3",
+            "explicit:1",
+            "explicit:23",
+            "explicit:32",
+            "explicit:12"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": false
+        },
+        "interleaved": {
+          "answer": "Tamarindo limita las consultas a 900 caracteres.",
+          "refs": [
+            "explicit:3"
+          ],
+          "error": null,
+          "ms": 363.0616000009468,
+          "candidates": [
+            "explicit:22",
+            "explicit:3",
+            "explicit:32",
+            "explicit:1",
+            "explicit:12",
+            "explicit:23"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": false
+        }
+      }
+    },
+    {
+      "session": 1,
+      "turn": 6,
+      "kind": "named",
+      "question": "Regresando a Azucena, como sincroniza los chats?",
+      "expected_focus": [
+        "azucena"
+      ],
+      "focus": [
+        "azucena"
+      ],
+      "focus_error": null,
+      "focus_ms": 1651.0568000012427,
+      "focus_ok": true,
+      "target": [
+        "explicit:26"
+      ],
+      "global_ms": 81.588,
+      "contextual_ms": 83.475,
+      "arms": {
+        "global": {
+          "answer": "Azucena sincroniza conversaciones mediante HTTPS.",
+          "refs": [
+            "explicit:26"
+          ],
+          "error": null,
+          "ms": 340.2619999997114,
+          "candidates": [
+            "explicit:26",
+            "explicit:30",
+            "explicit:24",
+            "explicit:21",
+            "explicit:22",
+            "explicit:25"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Azucena sincroniza conversaciones mediante HTTPS.",
+          "refs": [
+            "explicit:26"
+          ],
+          "error": null,
+          "ms": 333.50740000059886,
+          "candidates": [
+            "explicit:26",
+            "explicit:21",
+            "explicit:22",
+            "explicit:30",
+            "explicit:29",
+            "explicit:24"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Azucena sincroniza conversaciones mediante HTTPS.",
+          "refs": [
+            "explicit:26"
+          ],
+          "error": null,
+          "ms": 392.39639999868814,
+          "candidates": [
+            "explicit:26",
+            "explicit:21",
+            "explicit:30",
+            "explicit:22",
+            "explicit:24",
+            "explicit:29"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 0,
+      "kind": "ambiguous",
+      "question": "Cual es el dia del respaldo?",
+      "expected_focus": [],
+      "focus": [
+        "albatros",
+        "azucena"
+      ],
+      "focus_error": null,
+      "focus_ms": 484.3866999999591,
+      "focus_ok": false,
+      "target": [],
+      "global_ms": 74.573,
+      "contextual_ms": 94.15,
+      "arms": {
+        "global": {
+          "answer": "Azucena ejecuta respaldos cada lunes.",
+          "refs": [
+            "explicit:24"
+          ],
+          "error": null,
+          "ms": 366.4414000013494,
+          "candidates": [
+            "explicit:24",
+            "explicit:4",
+            "explicit:14",
+            "explicit:34",
+            "explicit:2",
+            "explicit:7"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": false
+        },
+        "contextual": {
+          "answer": "Albatros ejecuta respaldos cada sabado, Azucena ejecuta respaldos cada lunes, y Ciclamen ejecuta respaldos cada martes.",
+          "refs": [
+            "explicit:14",
+            "explicit:24",
+            "explicit:34"
+          ],
+          "error": null,
+          "ms": 499.43979999989097,
+          "candidates": [
+            "explicit:14",
+            "explicit:24",
+            "explicit:29",
+            "explicit:34",
+            "explicit:23",
+            "explicit:12"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": false
+        },
+        "interleaved": {
+          "answer": "Albatros ejecuta respaldos cada sabado, Azucena ejecuta respaldos cada lunes, Tamarindo ejecuta respaldos cada jueves, y Ciclamen ejecuta respaldos cada martes.",
+          "refs": [
+            "explicit:14",
+            "explicit:24",
+            "explicit:4",
+            "explicit:34"
+          ],
+          "error": null,
+          "ms": 535.0898999986384,
+          "candidates": [
+            "explicit:14",
+            "explicit:24",
+            "explicit:4",
+            "explicit:29",
+            "explicit:34",
+            "explicit:23"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": false
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 1,
+      "kind": "named",
+      "question": "De Albatros, que modelo planea acciones?",
+      "expected_focus": [
+        "albatros"
+      ],
+      "focus": [
+        "albatros"
+      ],
+      "focus_error": null,
+      "focus_ms": 354.336799999146,
+      "focus_ok": true,
+      "target": [
+        "explicit:20"
+      ],
+      "global_ms": 65.767,
+      "contextual_ms": 61.83,
+      "arms": {
+        "global": {
+          "answer": "Albatros utiliza Nemotron para generar planes de ejecucion.",
+          "refs": [
+            "explicit:20"
+          ],
+          "error": null,
+          "ms": 409.39869999965595,
+          "candidates": [
+            "explicit:20",
+            "explicit:17",
+            "explicit:11",
+            "explicit:14",
+            "explicit:13",
+            "explicit:16"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Albatros utiliza Nemotron para generar planes de ejecucion.",
+          "refs": [
+            "explicit:20"
+          ],
+          "error": null,
+          "ms": 372.7091000000655,
+          "candidates": [
+            "explicit:20",
+            "explicit:14",
+            "explicit:17",
+            "explicit:13",
+            "explicit:11",
+            "explicit:19"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Albatros utiliza Nemotron para generar planes de ejecucion.",
+          "refs": [
+            "explicit:20"
+          ],
+          "error": null,
+          "ms": 365.61579999943206,
+          "candidates": [
+            "explicit:20",
+            "explicit:14",
+            "explicit:17",
+            "explicit:11",
+            "explicit:13",
+            "explicit:19"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 2,
+      "kind": "implicit",
+      "question": "Que guarda en la base?",
+      "expected_focus": [
+        "albatros"
+      ],
+      "focus": [
+        "albatros"
+      ],
+      "focus_error": null,
+      "focus_ms": 403.4811000001355,
+      "focus_ok": true,
+      "target": [
+        "explicit:12"
+      ],
+      "global_ms": 78.16,
+      "contextual_ms": 90.245,
+      "arms": {
+        "global": {
+          "answer": "Tamarindo conserva el historial de correcciones.",
+          "refs": [
+            "explicit:7"
+          ],
+          "error": null,
+          "ms": 412.04479999942123,
+          "candidates": [
+            "explicit:7",
+            "explicit:24",
+            "explicit:22",
+            "explicit:23",
+            "explicit:30",
+            "explicit:19"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": false
+        },
+        "contextual": {
+          "answer": "Albatros utiliza SQLite para registrar permisos.",
+          "refs": [
+            "explicit:12"
+          ],
+          "error": null,
+          "ms": 425.08140000063577,
+          "candidates": [
+            "explicit:14",
+            "explicit:13",
+            "explicit:19",
+            "explicit:20",
+            "explicit:12",
+            "explicit:11"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Tamarindo conserva el historial de correcciones.",
+          "refs": [
+            "explicit:7"
+          ],
+          "error": null,
+          "ms": 419.5596999998088,
+          "candidates": [
+            "explicit:14",
+            "explicit:7",
+            "explicit:13",
+            "explicit:24",
+            "explicit:19",
+            "explicit:22"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": false
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 3,
+      "kind": "switch",
+      "question": "Ahora me interesa la memoria, como conserva el historial al corregir recuerdos?",
+      "expected_focus": [
+        "tamarindo"
+      ],
+      "focus": [
+        "tamarindo"
+      ],
+      "focus_error": null,
+      "focus_ms": 370.0346999994508,
+      "focus_ok": true,
+      "target": [
+        "explicit:7"
+      ],
+      "global_ms": 82.996,
+      "contextual_ms": 84.074,
+      "arms": {
+        "global": {
+          "answer": "Tamarindo conserva el historial de correcciones.",
+          "refs": [
+            "explicit:7"
+          ],
+          "error": null,
+          "ms": 402.9893999995693,
+          "candidates": [
+            "explicit:7",
+            "explicit:9",
+            "explicit:10",
+            "explicit:8",
+            "explicit:16",
+            "explicit:2"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Tamarindo conserva el historial de correcciones.",
+          "refs": [
+            "explicit:7"
+          ],
+          "error": null,
+          "ms": 342.47210000103223,
+          "candidates": [
+            "explicit:7",
+            "explicit:9",
+            "explicit:10",
+            "explicit:2",
+            "explicit:8",
+            "explicit:1"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Tamarindo conserva el historial de correcciones.",
+          "refs": [
+            "explicit:7"
+          ],
+          "error": null,
+          "ms": 363.72839999967255,
+          "candidates": [
+            "explicit:7",
+            "explicit:9",
+            "explicit:10",
+            "explicit:2",
+            "explicit:8",
+            "explicit:16"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 4,
+      "kind": "implicit",
+      "question": "Y salen los recuerdos a internet?",
+      "expected_focus": [
+        "tamarindo"
+      ],
+      "focus": [
+        "tamarindo"
+      ],
+      "focus_error": null,
+      "focus_ms": 384.84779999998864,
+      "focus_ok": true,
+      "target": [
+        "explicit:9"
+      ],
+      "global_ms": 74.905,
+      "contextual_ms": 63.277,
+      "arms": {
+        "global": {
+          "answer": "Tamarindo no envia recuerdos fuera del dispositivo.",
+          "refs": [
+            "explicit:9"
+          ],
+          "error": null,
+          "ms": 429.09310000140977,
+          "candidates": [
+            "explicit:9",
+            "explicit:10",
+            "explicit:2",
+            "explicit:25",
+            "explicit:16",
+            "explicit:8"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Tamarindo no envia recuerdos fuera del dispositivo.",
+          "refs": [
+            "explicit:9"
+          ],
+          "error": null,
+          "ms": 402.70000000055006,
+          "candidates": [
+            "explicit:9",
+            "explicit:10",
+            "explicit:2",
+            "explicit:7",
+            "explicit:6",
+            "explicit:3"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Tamarindo no envia recuerdos fuera del dispositivo.",
+          "refs": [
+            "explicit:9"
+          ],
+          "error": null,
+          "ms": 412.34199999962584,
+          "candidates": [
+            "explicit:9",
+            "explicit:10",
+            "explicit:2",
+            "explicit:7",
+            "explicit:25",
+            "explicit:6"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 5,
+      "kind": "cross",
+      "question": "Compara los dias de respaldo de Tamarindo y Albatros.",
+      "expected_focus": [
+        "tamarindo",
+        "albatros"
+      ],
+      "focus": [
+        "tamarindo",
+        "albatros"
+      ],
+      "focus_error": null,
+      "focus_ms": 378.4192000002804,
+      "focus_ok": true,
+      "target": [
+        "explicit:14",
+        "explicit:4"
+      ],
+      "global_ms": 58.028,
+      "contextual_ms": 60.034,
+      "arms": {
+        "global": {
+          "answer": "Tamarindo ejecuta respaldos cada jueves y Albatros ejecuta respaldos cada sabado.",
+          "refs": [
+            "explicit:4",
+            "explicit:14"
+          ],
+          "error": null,
+          "ms": 371.4842999997927,
+          "candidates": [
+            "explicit:4",
+            "explicit:14",
+            "explicit:7",
+            "explicit:6",
+            "explicit:2",
+            "explicit:13"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Tamarindo ejecuta respaldos cada jueves y Albatros ejecuta respaldos cada sabado.",
+          "refs": [
+            "explicit:4",
+            "explicit:14"
+          ],
+          "error": null,
+          "ms": 358.160300000236,
+          "candidates": [
+            "explicit:4",
+            "explicit:14",
+            "explicit:7",
+            "explicit:6",
+            "explicit:2",
+            "explicit:10"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Tamarindo ejecuta respaldos cada jueves y Albatros ejecuta respaldos cada sabado.",
+          "refs": [
+            "explicit:4",
+            "explicit:14"
+          ],
+          "error": null,
+          "ms": 307.4317999999039,
+          "candidates": [
+            "explicit:4",
+            "explicit:14",
+            "explicit:7",
+            "explicit:6",
+            "explicit:2",
+            "explicit:10"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 2,
+      "turn": 6,
+      "kind": "outside",
+      "question": "Cual es mi numero de cliente de internet?",
+      "expected_focus": [],
+      "focus": [],
+      "focus_error": null,
+      "focus_ms": 392.30250000036904,
+      "focus_ok": true,
+      "target": [],
+      "global_ms": 131.186,
+      "contextual_ms": 131.186,
+      "arms": {
+        "global": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 293.5269999998127,
+          "candidates": [
+            "explicit:25",
+            "explicit:3",
+            "explicit:39",
+            "explicit:30",
+            "explicit:23",
+            "explicit:26"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 217.972300000838,
+          "candidates": [
+            "explicit:25",
+            "explicit:3",
+            "explicit:39",
+            "explicit:30",
+            "explicit:23",
+            "explicit:26"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 224.6089000000211,
+          "candidates": [
+            "explicit:25",
+            "explicit:3",
+            "explicit:39",
+            "explicit:30",
+            "explicit:23",
+            "explicit:26"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 0,
+      "kind": "named",
+      "question": "Ciclamen, como recibe ordenes de movimiento?",
+      "expected_focus": [
+        "ciclamen"
+      ],
+      "focus": [
+        "ciclamen"
+      ],
+      "focus_error": null,
+      "focus_ms": 398.367199999484,
+      "focus_ok": true,
+      "target": [
+        "explicit:39"
+      ],
+      "global_ms": 63.154,
+      "contextual_ms": 66.398,
+      "arms": {
+        "global": {
+          "answer": "Ciclamen recibe comandos de movimiento por HTTP.",
+          "refs": [
+            "explicit:39"
+          ],
+          "error": null,
+          "ms": 361.0301000007894,
+          "candidates": [
+            "explicit:39",
+            "explicit:33",
+            "explicit:36",
+            "explicit:34",
+            "explicit:38",
+            "explicit:40"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Ciclamen recibe comandos de movimiento por HTTP.",
+          "refs": [
+            "explicit:39"
+          ],
+          "error": null,
+          "ms": 346.3981999993848,
+          "candidates": [
+            "explicit:39",
+            "explicit:33",
+            "explicit:36",
+            "explicit:34",
+            "explicit:40",
+            "explicit:38"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Ciclamen recibe comandos de movimiento por HTTP.",
+          "refs": [
+            "explicit:39"
+          ],
+          "error": null,
+          "ms": 304.3139000001247,
+          "candidates": [
+            "explicit:39",
+            "explicit:33",
+            "explicit:36",
+            "explicit:34",
+            "explicit:40",
+            "explicit:38"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 1,
+      "kind": "implicit",
+      "question": "Cada cuanto toma una lectura?",
+      "expected_focus": [
+        "ciclamen"
+      ],
+      "focus": [
+        "ciclamen"
+      ],
+      "focus_error": null,
+      "focus_ms": 358.23919999893405,
+      "focus_ok": true,
+      "target": [
+        "explicit:33"
+      ],
+      "global_ms": 60.725,
+      "contextual_ms": 60.74,
+      "arms": {
+        "global": {
+          "answer": "Ciclamen toma una lectura cada 45 segundos.",
+          "refs": [
+            "explicit:33"
+          ],
+          "error": null,
+          "ms": 388.3272000002762,
+          "candidates": [
+            "explicit:33",
+            "explicit:23",
+            "explicit:24",
+            "explicit:3",
+            "explicit:13",
+            "explicit:14"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Ciclamen toma una lectura cada 45 segundos.",
+          "refs": [
+            "explicit:33"
+          ],
+          "error": null,
+          "ms": 391.1471999999776,
+          "candidates": [
+            "explicit:33",
+            "explicit:36",
+            "explicit:34",
+            "explicit:40",
+            "explicit:32",
+            "explicit:38"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Ciclamen toma una lectura cada 45 segundos.",
+          "refs": [
+            "explicit:33"
+          ],
+          "error": null,
+          "ms": 377.06860000071174,
+          "candidates": [
+            "explicit:33",
+            "explicit:36",
+            "explicit:23",
+            "explicit:34",
+            "explicit:24",
+            "explicit:40"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 2,
+      "kind": "switch",
+      "question": "Quiero saber con que modelo responde el chat movil sin internet.",
+      "expected_focus": [
+        "azucena"
+      ],
+      "focus": [
+        "azucena"
+      ],
+      "focus_error": null,
+      "focus_ms": 357.72980000001553,
+      "focus_ok": true,
+      "target": [
+        "explicit:25"
+      ],
+      "global_ms": 111.958,
+      "contextual_ms": 95.069,
+      "arms": {
+        "global": {
+          "answer": "Azucena usa Gemma para responder sin conexion.",
+          "refs": [
+            "explicit:25"
+          ],
+          "error": null,
+          "ms": 431.11899999894376,
+          "candidates": [
+            "explicit:30",
+            "explicit:25",
+            "explicit:21",
+            "explicit:9",
+            "explicit:23",
+            "explicit:26"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Azucena usa Gemma para responder sin conexion.",
+          "refs": [
+            "explicit:25"
+          ],
+          "error": null,
+          "ms": 394.4051999988005,
+          "candidates": [
+            "explicit:30",
+            "explicit:25",
+            "explicit:21",
+            "explicit:26",
+            "explicit:22",
+            "explicit:23"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Azucena usa Gemma para responder sin conexion.",
+          "refs": [
+            "explicit:25"
+          ],
+          "error": null,
+          "ms": 424.2737999993551,
+          "candidates": [
+            "explicit:30",
+            "explicit:25",
+            "explicit:21",
+            "explicit:26",
+            "explicit:9",
+            "explicit:22"
+          ],
+          "complete": true,
+          "top1": false,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 3,
+      "kind": "implicit",
+      "question": "Cual es el limite de caracteres?",
+      "expected_focus": [
+        "azucena"
+      ],
+      "focus": [
+        "azucena"
+      ],
+      "focus_error": null,
+      "focus_ms": 325.9582999999111,
+      "focus_ok": true,
+      "target": [
+        "explicit:23"
+      ],
+      "global_ms": 81.36,
+      "contextual_ms": 103.232,
+      "arms": {
+        "global": {
+          "answer": "Azucena limita cada respuesta a 1800 caracteres.",
+          "refs": [
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 406.3098999995418,
+          "candidates": [
+            "explicit:23",
+            "explicit:13",
+            "explicit:3",
+            "explicit:33",
+            "explicit:27",
+            "explicit:16"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "Azucena limita cada respuesta a 1800 caracteres.",
+          "refs": [
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 372.06809999952384,
+          "candidates": [
+            "explicit:23",
+            "explicit:29",
+            "explicit:27",
+            "explicit:26",
+            "explicit:21",
+            "explicit:22"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "Azucena limita cada respuesta a 1800 caracteres.",
+          "refs": [
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 349.21810000014375,
+          "candidates": [
+            "explicit:23",
+            "explicit:29",
+            "explicit:13",
+            "explicit:27",
+            "explicit:3",
+            "explicit:26"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 4,
+      "kind": "cross",
+      "question": "Azucena y Ciclamen usan Gemma para lo mismo?",
+      "expected_focus": [
+        "azucena",
+        "ciclamen"
+      ],
+      "focus": [
+        "azucena",
+        "ciclamen"
+      ],
+      "focus_error": null,
+      "focus_ms": 407.85479999976815,
+      "focus_ok": true,
+      "target": [
+        "explicit:25",
+        "explicit:40"
+      ],
+      "global_ms": 103.286,
+      "contextual_ms": 59.3,
+      "arms": {
+        "global": {
+          "answer": "No.",
+          "refs": [
+            "explicit:40",
+            "explicit:25"
+          ],
+          "error": null,
+          "ms": 364.12660000132746,
+          "candidates": [
+            "explicit:40",
+            "explicit:25",
+            "explicit:29",
+            "explicit:23",
+            "explicit:21",
+            "explicit:28"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "No.",
+          "refs": [
+            "explicit:40",
+            "explicit:25"
+          ],
+          "error": null,
+          "ms": 318.18289999864646,
+          "candidates": [
+            "explicit:40",
+            "explicit:25",
+            "explicit:29",
+            "explicit:23",
+            "explicit:21",
+            "explicit:33"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "No.",
+          "refs": [
+            "explicit:40",
+            "explicit:25"
+          ],
+          "error": null,
+          "ms": 285.0932000001194,
+          "candidates": [
+            "explicit:40",
+            "explicit:25",
+            "explicit:29",
+            "explicit:23",
+            "explicit:21",
+            "explicit:33"
+          ],
+          "complete": true,
+          "top1": true,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 5,
+      "kind": "unknown",
+      "question": "Cuantos usuarios activos tiene Azucena?",
+      "expected_focus": [
+        "azucena"
+      ],
+      "focus": [
+        "azucena"
+      ],
+      "focus_error": null,
+      "focus_ms": 391.174400001546,
+      "focus_ok": true,
+      "target": [],
+      "global_ms": 57.951,
+      "contextual_ms": 82.074,
+      "arms": {
+        "global": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [
+            "explicit:23",
+            "explicit:24",
+            "explicit:25",
+            "explicit:21",
+            "explicit:29",
+            "explicit:26"
+          ],
+          "error": null,
+          "ms": 437.22389999857114,
+          "candidates": [
+            "explicit:23",
+            "explicit:24",
+            "explicit:25",
+            "explicit:21",
+            "explicit:29",
+            "explicit:26"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": false
+        },
+        "contextual": {
+          "answer": "Azucena usa Gemma para responder sin conexion.",
+          "refs": [
+            "explicit:25"
+          ],
+          "error": null,
+          "ms": 360.18549999971583,
+          "candidates": [
+            "explicit:29",
+            "explicit:21",
+            "explicit:23",
+            "explicit:26",
+            "explicit:24",
+            "explicit:25"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": false
+        },
+        "interleaved": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [
+            "explicit:21"
+          ],
+          "error": null,
+          "ms": 313.53889999991225,
+          "candidates": [
+            "explicit:29",
+            "explicit:23",
+            "explicit:21",
+            "explicit:24",
+            "explicit:25",
+            "explicit:26"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": false
+        }
+      }
+    },
+    {
+      "session": 3,
+      "turn": 6,
+      "kind": "outside",
+      "question": "Que pelicula vimos el fin de semana?",
+      "expected_focus": [],
+      "focus": [],
+      "focus_error": null,
+      "focus_ms": 343.1727999995928,
+      "focus_ok": true,
+      "target": [],
+      "global_ms": 82.095,
+      "contextual_ms": 82.095,
+      "arms": {
+        "global": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 310.1874999993015,
+          "candidates": [
+            "explicit:27",
+            "explicit:14",
+            "explicit:4",
+            "explicit:24",
+            "explicit:9",
+            "explicit:25"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": true
+        },
+        "contextual": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 227.09389999909035,
+          "candidates": [
+            "explicit:27",
+            "explicit:14",
+            "explicit:4",
+            "explicit:24",
+            "explicit:9",
+            "explicit:25"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": true
+        },
+        "interleaved": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 219.17470000153116,
+          "candidates": [
+            "explicit:27",
+            "explicit:14",
+            "explicit:4",
+            "explicit:24",
+            "explicit:9",
+            "explicit:25"
+          ],
+          "complete": false,
+          "top1": false,
+          "exact_refs": true
+        }
+      }
+    }
+  ]
+}

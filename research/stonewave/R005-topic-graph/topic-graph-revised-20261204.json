@@ -1,0 +1,1868 @@
+{
+  "counts": {
+    "cal": 18,
+    "test": 48,
+    "queries": 34
+  },
+  "model": "embeddinggemma-2:270m|task: search result | query: |title: none | text: ",
+  "embedding_ms": 3428.264099999069,
+  "roots": {
+    "arce": 12,
+    "cobalto": 12,
+    "junco": 12,
+    "opalo": 12
+  },
+  "branch_config": {
+    "full": {
+      "threshold": 0.8250000000000004,
+      "cal": {
+        "precision": 0.9230769230769231,
+        "recall": 0.6666666666666666,
+        "f1": 0.7741935483870968,
+        "branches": 8
+      },
+      "test": {
+        "precision": 0.5681818181818182,
+        "recall": 0.3472222222222222,
+        "f1": 0.43103448275862066,
+        "branches": 24
+      },
+      "composition": {
+        "arce": [
+          {
+            "permisos": 3
+          },
+          {
+            "recuperacion": 2,
+            "integracion": 1
+          },
+          {
+            "integracion": 1
+          },
+          {
+            "integracion": 2
+          },
+          {
+            "permisos": 1,
+            "recuperacion": 1
+          },
+          {
+            "recuperacion": 1
+          }
+        ],
+        "cobalto": [
+          {
+            "consolidacion": 2
+          },
+          {
+            "consolidacion": 2
+          },
+          {
+            "persistencia": 2
+          },
+          {
+            "persistencia": 1
+          },
+          {
+            "persistencia": 1
+          },
+          {
+            "recuperacion": 2
+          },
+          {
+            "recuperacion": 1
+          },
+          {
+            "recuperacion": 1
+          }
+        ],
+        "junco": [
+          {
+            "integracion": 2
+          },
+          {
+            "vision": 4
+          },
+          {
+            "integracion": 2
+          },
+          {
+            "hardware": 2
+          },
+          {
+            "hardware": 2
+          }
+        ],
+        "opalo": [
+          {
+            "inferencia": 1
+          },
+          {
+            "inferencia": 2,
+            "interfaz": 2,
+            "persistencia": 3
+          },
+          {
+            "interfaz": 2
+          },
+          {
+            "persistencia": 1
+          },
+          {
+            "inferencia": 1
+          }
+        ]
+      }
+    },
+    "masked": {
+      "threshold": 0.7250000000000003,
+      "cal": {
+        "precision": 0.9230769230769231,
+        "recall": 0.6666666666666666,
+        "f1": 0.7741935483870968,
+        "branches": 8
+      },
+      "test": {
+        "precision": 0.48936170212765956,
+        "recall": 0.6388888888888888,
+        "f1": 0.5542168674698795,
+        "branches": 14
+      },
+      "composition": {
+        "arce": [
+          {
+            "permisos": 4,
+            "recuperacion": 4,
+            "integracion": 1
+          },
+          {
+            "integracion": 3
+          }
+        ],
+        "cobalto": [
+          {
+            "consolidacion": 2
+          },
+          {
+            "consolidacion": 2
+          },
+          {
+            "persistencia": 4
+          },
+          {
+            "recuperacion": 3
+          },
+          {
+            "recuperacion": 1
+          }
+        ],
+        "junco": [
+          {
+            "integracion": 2,
+            "hardware": 2
+          },
+          {
+            "vision": 4
+          },
+          {
+            "integracion": 2
+          },
+          {
+            "hardware": 2
+          }
+        ],
+        "opalo": [
+          {
+            "inferencia": 2
+          },
+          {
+            "inferencia": 2,
+            "interfaz": 2,
+            "persistencia": 4
+          },
+          {
+            "interfaz": 2
+          }
+        ]
+      }
+    }
+  },
+  "concept_links": {
+    "sqlite": [
+      [
+        "arce",
+        0
+      ],
+      [
+        "cobalto",
+        2
+      ],
+      [
+        "opalo",
+        1
+      ]
+    ],
+    "mcp": [
+      [
+        "arce",
+        1
+      ],
+      [
+        "junco",
+        0
+      ]
+    ]
+  },
+  "metrics": {
+    "global": {
+      "single": {
+        "n": 24,
+        "hit1": 17,
+        "complete3": 21,
+        "all_found": 21,
+        "expected": 24,
+        "median_ms": 0.013249999938125256
+      },
+      "cross": {
+        "n": 6,
+        "hit1": 6,
+        "complete3": 6,
+        "all_found": 12,
+        "expected": 12,
+        "median_ms": 0.013500000932253897
+      },
+      "unknown": {
+        "n": 4,
+        "hit1": 0,
+        "complete3": 0,
+        "all_found": 0,
+        "expected": 0,
+        "median_ms": 0.012850000530306716
+      }
+    },
+    "identity": {
+      "single": {
+        "n": 24,
+        "hit1": 17,
+        "complete3": 21,
+        "all_found": 21,
+        "expected": 24,
+        "median_ms": 0.006000000212225132
+      },
+      "cross": {
+        "n": 6,
+        "hit1": 6,
+        "complete3": 6,
+        "all_found": 12,
+        "expected": 12,
+        "median_ms": 0.010999999176419806
+      },
+      "unknown": {
+        "n": 4,
+        "hit1": 0,
+        "complete3": 0,
+        "all_found": 0,
+        "expected": 0,
+        "median_ms": 0.005999998393235728
+      }
+    },
+    "branch_hard": {
+      "single": {
+        "n": 24,
+        "hit1": 20,
+        "complete3": 22,
+        "all_found": 22,
+        "expected": 24,
+        "median_ms": 0.03719999949680641
+      },
+      "cross": {
+        "n": 6,
+        "hit1": 6,
+        "complete3": 5,
+        "all_found": 11,
+        "expected": 12,
+        "median_ms": 0.017100000150094274
+      },
+      "unknown": {
+        "n": 4,
+        "hit1": 0,
+        "complete3": 0,
+        "all_found": 0,
+        "expected": 0,
+        "median_ms": 0.032950000786513556
+      }
+    },
+    "graph_soft": {
+      "single": {
+        "n": 24,
+        "hit1": 19,
+        "complete3": 22,
+        "all_found": 22,
+        "expected": 24,
+        "median_ms": 0.041649999729997944
+      },
+      "cross": {
+        "n": 6,
+        "hit1": 6,
+        "complete3": 6,
+        "all_found": 12,
+        "expected": 12,
+        "median_ms": 0.02685000072233379
+      },
+      "unknown": {
+        "n": 4,
+        "hit1": 0,
+        "complete3": 0,
+        "all_found": 0,
+        "expected": 0,
+        "median_ms": 0.04014999922219431
+      }
+    }
+  },
+  "queries": [
+    {
+      "query": "Cobalto: cuantos componentes tiene el vector?",
+      "expected": [
+        "Cobalto.recuperacion.1"
+      ],
+      "kind": "single",
+      "roots": [
+        "cobalto"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Cobalto.recuperacion.2",
+            "Cobalto.recuperacion.1",
+            "Cobalto.consolidacion.2"
+          ],
+          "ms": 0.03149999974993989
+        },
+        "identity": {
+          "refs": [
+            "Cobalto.recuperacion.2",
+            "Cobalto.recuperacion.1",
+            "Cobalto.consolidacion.2"
+          ],
+          "ms": 0.010399999155197293
+        },
+        "branch_hard": {
+          "refs": [
+            "Cobalto.recuperacion.2",
+            "Cobalto.recuperacion.1",
+            "Cobalto.recuperacion.3"
+          ],
+          "ms": 0.09970000064640772
+        },
+        "graph_soft": {
+          "refs": [
+            "Cobalto.recuperacion.2",
+            "Cobalto.recuperacion.1",
+            "Cobalto.consolidacion.2"
+          ],
+          "ms": 0.08090000119409524
+        }
+      }
+    },
+    {
+      "query": "Como compara la similitud de recuerdos Cobalto?",
+      "expected": [
+        "Cobalto.recuperacion.2"
+      ],
+      "kind": "single",
+      "roots": [
+        "cobalto"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Cobalto.consolidacion.3",
+            "Cobalto.persistencia.1",
+            "Cobalto.recuperacion.3"
+          ],
+          "ms": 0.014500001270789653
+        },
+        "identity": {
+          "refs": [
+            "Cobalto.consolidacion.3",
+            "Cobalto.persistencia.1",
+            "Cobalto.recuperacion.3"
+          ],
+          "ms": 0.006599999323952943
+        },
+        "branch_hard": {
+          "refs": [
+            "Cobalto.consolidacion.3",
+            "Cobalto.consolidacion.1"
+          ],
+          "ms": 0.044699998397845775
+        },
+        "graph_soft": {
+          "refs": [
+            "Cobalto.consolidacion.3",
+            "Cobalto.persistencia.1",
+            "Cobalto.recuperacion.3"
+          ],
+          "ms": 0.05120000059832819
+        }
+      }
+    },
+    {
+      "query": "Cuando se hace el respaldo de Cobalto?",
+      "expected": [
+        "Cobalto.persistencia.4"
+      ],
+      "kind": "single",
+      "roots": [
+        "cobalto"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Cobalto.persistencia.4",
+            "Cobalto.persistencia.2",
+            "Cobalto.consolidacion.4"
+          ],
+          "ms": 0.013799999578623101
+        },
+        "identity": {
+          "refs": [
+            "Cobalto.persistencia.4",
+            "Cobalto.persistencia.2",
+            "Cobalto.consolidacion.4"
+          ],
+          "ms": 0.006099999154685065
+        },
+        "branch_hard": {
+          "refs": [
+            "Cobalto.persistencia.4",
+            "Cobalto.persistencia.2",
+            "Cobalto.persistencia.1"
+          ],
+          "ms": 0.04070000068168156
+        },
+        "graph_soft": {
+          "refs": [
+            "Cobalto.persistencia.4",
+            "Cobalto.persistencia.2",
+            "Cobalto.persistencia.1"
+          ],
+          "ms": 0.0503999999637017
+        }
+      }
+    },
+    {
+      "query": "Que ocurre con las citas de Cobalto si borramos su fuente?",
+      "expected": [
+        "Cobalto.persistencia.3"
+      ],
+      "kind": "single",
+      "roots": [
+        "cobalto"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Cobalto.persistencia.3",
+            "Cobalto.consolidacion.4",
+            "Cobalto.consolidacion.2"
+          ],
+          "ms": 0.013299999409355223
+        },
+        "identity": {
+          "refs": [
+            "Cobalto.persistencia.3",
+            "Cobalto.consolidacion.4",
+            "Cobalto.consolidacion.2"
+          ],
+          "ms": 0.005899999450775795
+        },
+        "branch_hard": {
+          "refs": [
+            "Cobalto.persistencia.3",
+            "Cobalto.persistencia.4",
+            "Cobalto.persistencia.1"
+          ],
+          "ms": 0.04000000080850441
+        },
+        "graph_soft": {
+          "refs": [
+            "Cobalto.persistencia.3",
+            "Cobalto.persistencia.4",
+            "Cobalto.persistencia.1"
+          ],
+          "ms": 0.050299999202252366
+        }
+      }
+    },
+    {
+      "query": "Como crea Cobalto deducciones con evidencia?",
+      "expected": [
+        "Cobalto.consolidacion.2"
+      ],
+      "kind": "single",
+      "roots": [
+        "cobalto"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Cobalto.consolidacion.4",
+            "Cobalto.persistencia.4",
+            "Cobalto.consolidacion.2"
+          ],
+          "ms": 0.013099999705445953
+        },
+        "identity": {
+          "refs": [
+            "Cobalto.consolidacion.4",
+            "Cobalto.persistencia.4",
+            "Cobalto.consolidacion.2"
+          ],
+          "ms": 0.005999998393235728
+        },
+        "branch_hard": {
+          "refs": [
+            "Cobalto.consolidacion.4",
+            "Cobalto.consolidacion.2"
+          ],
+          "ms": 0.06340000072668772
+        },
+        "graph_soft": {
+          "refs": [
+            "Cobalto.consolidacion.4",
+            "Cobalto.consolidacion.2",
+            "Cobalto.persistencia.4"
+          ],
+          "ms": 0.04959999932907522
+        }
+      }
+    },
+    {
+      "query": "Que hace Cobalto si una fuente cambia?",
+      "expected": [
+        "Cobalto.consolidacion.4"
+      ],
+      "kind": "single",
+      "roots": [
+        "cobalto"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Cobalto.consolidacion.4",
+            "Cobalto.persistencia.4",
+            "Cobalto.consolidacion.2"
+          ],
+          "ms": 0.012799999240087345
+        },
+        "identity": {
+          "refs": [
+            "Cobalto.consolidacion.4",
+            "Cobalto.persistencia.4",
+            "Cobalto.consolidacion.2"
+          ],
+          "ms": 0.005699999746866524
+        },
+        "branch_hard": {
+          "refs": [
+            "Cobalto.consolidacion.4",
+            "Cobalto.consolidacion.2"
+          ],
+          "ms": 0.04079999962414149
+        },
+        "graph_soft": {
+          "refs": [
+            "Cobalto.consolidacion.4",
+            "Cobalto.consolidacion.2",
+            "Cobalto.persistencia.4"
+          ],
+          "ms": 0.04889999945589807
+        }
+      }
+    },
+    {
+      "query": "Arce: autorizacion antes de modificar documentos",
+      "expected": [
+        "Arce.permisos.1"
+      ],
+      "kind": "single",
+      "roots": [
+        "arce"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Arce.permisos.1",
+            "Arce.permisos.4",
+            "Arce.permisos.3"
+          ],
+          "ms": 0.013299999409355223
+        },
+        "identity": {
+          "refs": [
+            "Arce.permisos.1",
+            "Arce.permisos.4",
+            "Arce.permisos.3"
+          ],
+          "ms": 0.005899999450775795
+        },
+        "branch_hard": {
+          "refs": [
+            "Arce.permisos.1",
+            "Arce.permisos.4",
+            "Arce.permisos.3"
+          ],
+          "ms": 0.022900001567904837
+        },
+        "graph_soft": {
+          "refs": [
+            "Arce.permisos.1",
+            "Arce.permisos.4",
+            "Arce.permisos.3"
+          ],
+          "ms": 0.030900000638212077
+        }
+      }
+    },
+    {
+      "query": "En que base guarda Arce las autorizaciones?",
+      "expected": [
+        "Arce.permisos.2"
+      ],
+      "kind": "single",
+      "roots": [
+        "arce"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Arce.permisos.2",
+            "Arce.permisos.1",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.013099999705445953
+        },
+        "identity": {
+          "refs": [
+            "Arce.permisos.2",
+            "Arce.permisos.1",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.005800000508315861
+        },
+        "branch_hard": {
+          "refs": [
+            "Arce.permisos.2",
+            "Arce.permisos.1",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.022199999875738285
+        },
+        "graph_soft": {
+          "refs": [
+            "Arce.permisos.2",
+            "Arce.permisos.1",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.03060000017285347
+        }
+      }
+    },
+    {
+      "query": "Que shell utiliza Arce para diagnosticar fallas?",
+      "expected": [
+        "Arce.recuperacion.1"
+      ],
+      "kind": "single",
+      "roots": [
+        "arce"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Arce.recuperacion.1",
+            "Arce.recuperacion.2",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.023299999156733975
+        },
+        "identity": {
+          "refs": [
+            "Arce.recuperacion.1",
+            "Arce.recuperacion.2",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.012200000128359534
+        },
+        "branch_hard": {
+          "refs": [
+            "Arce.recuperacion.1",
+            "Arce.recuperacion.2",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.03769999966607429
+        },
+        "graph_soft": {
+          "refs": [
+            "Arce.recuperacion.1",
+            "Arce.recuperacion.2",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.051799999710056
+        }
+      }
+    },
+    {
+      "query": "Arce prueba la compilacion tras arreglar errores?",
+      "expected": [
+        "Arce.recuperacion.2"
+      ],
+      "kind": "single",
+      "roots": [
+        "arce"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Arce.recuperacion.2",
+            "Arce.recuperacion.1",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.015399999028886668
+        },
+        "identity": {
+          "refs": [
+            "Arce.recuperacion.2",
+            "Arce.recuperacion.1",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.01049999991664663
+        },
+        "branch_hard": {
+          "refs": [
+            "Arce.recuperacion.2",
+            "Arce.recuperacion.1",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.03889999970851932
+        },
+        "graph_soft": {
+          "refs": [
+            "Arce.recuperacion.2",
+            "Arce.recuperacion.1",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.03339999966556206
+        }
+      }
+    },
+    {
+      "query": "Arce: como consulta una memoria ajena?",
+      "expected": [
+        "Arce.integracion.2"
+      ],
+      "kind": "single",
+      "roots": [
+        "arce"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Arce.integracion.2",
+            "Arce.integracion.4",
+            "Arce.permisos.2"
+          ],
+          "ms": 0.013499999113264494
+        },
+        "identity": {
+          "refs": [
+            "Arce.integracion.2",
+            "Arce.integracion.4",
+            "Arce.permisos.2"
+          ],
+          "ms": 0.006000000212225132
+        },
+        "branch_hard": {
+          "refs": [
+            "Arce.integracion.2",
+            "Arce.integracion.1",
+            "Arce.integracion.3"
+          ],
+          "ms": 0.02209999911428895
+        },
+        "graph_soft": {
+          "refs": [
+            "Arce.integracion.2",
+            "Arce.integracion.4",
+            "Arce.permisos.2"
+          ],
+          "ms": 0.030499999411404133
+        }
+      }
+    },
+    {
+      "query": "Como limita Arce el tamano de las respuestas de herramientas?",
+      "expected": [
+        "Arce.integracion.3"
+      ],
+      "kind": "single",
+      "roots": [
+        "arce"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Arce.integracion.4",
+            "Arce.recuperacion.1",
+            "Arce.recuperacion.2"
+          ],
+          "ms": 0.012799999240087345
+        },
+        "identity": {
+          "refs": [
+            "Arce.integracion.4",
+            "Arce.recuperacion.1",
+            "Arce.recuperacion.2"
+          ],
+          "ms": 0.006000000212225132
+        },
+        "branch_hard": {
+          "refs": [
+            "Arce.integracion.3",
+            "Arce.integracion.1",
+            "Arce.integracion.2"
+          ],
+          "ms": 0.021500000002561137
+        },
+        "graph_soft": {
+          "refs": [
+            "Arce.integracion.4",
+            "Arce.integracion.3",
+            "Arce.recuperacion.1"
+          ],
+          "ms": 0.029599999834317714
+        }
+      }
+    },
+    {
+      "query": "Que tecnologia usa Opalo para su aplicacion movil?",
+      "expected": [
+        "Opalo.interfaz.1"
+      ],
+      "kind": "single",
+      "roots": [
+        "opalo"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Opalo.interfaz.1",
+            "Opalo.inferencia.3",
+            "Opalo.inferencia.2"
+          ],
+          "ms": 0.01320000046689529
+        },
+        "identity": {
+          "refs": [
+            "Opalo.interfaz.1",
+            "Opalo.inferencia.3",
+            "Opalo.inferencia.2"
+          ],
+          "ms": 0.006199999916134402
+        },
+        "branch_hard": {
+          "refs": [
+            "Opalo.interfaz.1",
+            "Opalo.interfaz.2"
+          ],
+          "ms": 0.04579999949783087
+        },
+        "graph_soft": {
+          "refs": [
+            "Opalo.interfaz.1",
+            "Opalo.inferencia.3",
+            "Opalo.inferencia.2"
+          ],
+          "ms": 0.06269999903452117
+        }
+      }
+    },
+    {
+      "query": "Opalo: problema con texto enriquecido en el chat",
+      "expected": [
+        "Opalo.interfaz.2"
+      ],
+      "kind": "single",
+      "roots": [
+        "opalo"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Opalo.interfaz.3",
+            "Opalo.persistencia.3",
+            "Opalo.persistencia.4"
+          ],
+          "ms": 0.021500000002561137
+        },
+        "identity": {
+          "refs": [
+            "Opalo.interfaz.3",
+            "Opalo.persistencia.3",
+            "Opalo.persistencia.4"
+          ],
+          "ms": 0.010199999451288022
+        },
+        "branch_hard": {
+          "refs": [
+            "Opalo.interfaz.3",
+            "Opalo.persistencia.3",
+            "Opalo.persistencia.4"
+          ],
+          "ms": 0.0718000010238029
+        },
+        "graph_soft": {
+          "refs": [
+            "Opalo.interfaz.3",
+            "Opalo.persistencia.3",
+            "Opalo.persistencia.4"
+          ],
+          "ms": 0.05380000038712751
+        }
+      }
+    },
+    {
+      "query": "Como transmite Opalo el historial entre equipos?",
+      "expected": [
+        "Opalo.persistencia.2"
+      ],
+      "kind": "single",
+      "roots": [
+        "opalo"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Opalo.persistencia.2",
+            "Opalo.inferencia.2",
+            "Opalo.persistencia.4"
+          ],
+          "ms": 0.013699998817173764
+        },
+        "identity": {
+          "refs": [
+            "Opalo.persistencia.2",
+            "Opalo.inferencia.2",
+            "Opalo.persistencia.4"
+          ],
+          "ms": 0.006399999620043673
+        },
+        "branch_hard": {
+          "refs": [
+            "Opalo.persistencia.2",
+            "Opalo.inferencia.2",
+            "Opalo.persistencia.4"
+          ],
+          "ms": 0.029299999368959107
+        },
+        "graph_soft": {
+          "refs": [
+            "Opalo.persistencia.2",
+            "Opalo.inferencia.2",
+            "Opalo.persistencia.4"
+          ],
+          "ms": 0.03690000085043721
+        }
+      }
+    },
+    {
+      "query": "Opalo: recuperar mensajes al reabrir el programa",
+      "expected": [
+        "Opalo.persistencia.3"
+      ],
+      "kind": "single",
+      "roots": [
+        "opalo"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Opalo.persistencia.3",
+            "Opalo.persistencia.4",
+            "Opalo.inferencia.2"
+          ],
+          "ms": 0.012900000001536682
+        },
+        "identity": {
+          "refs": [
+            "Opalo.persistencia.3",
+            "Opalo.persistencia.4",
+            "Opalo.inferencia.2"
+          ],
+          "ms": 0.005900001269765198
+        },
+        "branch_hard": {
+          "refs": [
+            "Opalo.persistencia.3",
+            "Opalo.persistencia.4",
+            "Opalo.inferencia.2"
+          ],
+          "ms": 0.02829999903042335
+        },
+        "graph_soft": {
+          "refs": [
+            "Opalo.persistencia.3",
+            "Opalo.persistencia.4",
+            "Opalo.inferencia.2"
+          ],
+          "ms": 0.03599999945436139
+        }
+      }
+    },
+    {
+      "query": "Opalo responde sin internet con que modelo?",
+      "expected": [
+        "Opalo.inferencia.1"
+      ],
+      "kind": "single",
+      "roots": [
+        "opalo"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Opalo.inferencia.2",
+            "Opalo.inferencia.1",
+            "Opalo.interfaz.3"
+          ],
+          "ms": 0.012500000593718141
+        },
+        "identity": {
+          "refs": [
+            "Opalo.inferencia.2",
+            "Opalo.inferencia.1",
+            "Opalo.interfaz.3"
+          ],
+          "ms": 0.006000000212225132
+        },
+        "branch_hard": {
+          "refs": [
+            "Opalo.inferencia.1",
+            "Opalo.inferencia.3"
+          ],
+          "ms": 0.026700001399149187
+        },
+        "graph_soft": {
+          "refs": [
+            "Opalo.inferencia.1",
+            "Opalo.inferencia.2",
+            "Opalo.inferencia.3"
+          ],
+          "ms": 0.03509999987727497
+        }
+      }
+    },
+    {
+      "query": "Opalo mide velocidad del modelo en el telefono?",
+      "expected": [
+        "Opalo.inferencia.3"
+      ],
+      "kind": "single",
+      "roots": [
+        "opalo"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Opalo.inferencia.3",
+            "Opalo.inferencia.2",
+            "Opalo.interfaz.3"
+          ],
+          "ms": 0.012599999536178075
+        },
+        "identity": {
+          "refs": [
+            "Opalo.inferencia.3",
+            "Opalo.inferencia.2",
+            "Opalo.interfaz.3"
+          ],
+          "ms": 0.006100000973674469
+        },
+        "branch_hard": {
+          "refs": [
+            "Opalo.inferencia.3",
+            "Opalo.inferencia.1"
+          ],
+          "ms": 0.027800000680144876
+        },
+        "graph_soft": {
+          "refs": [
+            "Opalo.inferencia.3",
+            "Opalo.inferencia.2",
+            "Opalo.interfaz.3"
+          ],
+          "ms": 0.054099999033496715
+        }
+      }
+    },
+    {
+      "query": "Cuanto voltaje necesita el regulador de Junco?",
+      "expected": [
+        "Junco.hardware.3"
+      ],
+      "kind": "single",
+      "roots": [
+        "junco"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Junco.hardware.3",
+            "Junco.hardware.4",
+            "Junco.vision.3"
+          ],
+          "ms": 0.01359999987471383
+        },
+        "identity": {
+          "refs": [
+            "Junco.hardware.3",
+            "Junco.hardware.4",
+            "Junco.vision.3"
+          ],
+          "ms": 0.006100000973674469
+        },
+        "branch_hard": {
+          "refs": [
+            "Junco.hardware.3",
+            "Junco.hardware.4"
+          ],
+          "ms": 0.036699999327538535
+        },
+        "graph_soft": {
+          "refs": [
+            "Junco.hardware.3",
+            "Junco.hardware.4",
+            "Junco.vision.3"
+          ],
+          "ms": 0.04160000025876798
+        }
+      }
+    },
+    {
+      "query": "Que alimenta el robot Junco?",
+      "expected": [
+        "Junco.hardware.4"
+      ],
+      "kind": "single",
+      "roots": [
+        "junco"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Junco.hardware.4",
+            "Junco.vision.2",
+            "Junco.vision.4"
+          ],
+          "ms": 0.012800001059076749
+        },
+        "identity": {
+          "refs": [
+            "Junco.hardware.4",
+            "Junco.vision.2",
+            "Junco.vision.4"
+          ],
+          "ms": 0.006000000212225132
+        },
+        "branch_hard": {
+          "refs": [
+            "Junco.hardware.4",
+            "Junco.hardware.3"
+          ],
+          "ms": 0.032300000384566374
+        },
+        "graph_soft": {
+          "refs": [
+            "Junco.hardware.4",
+            "Junco.hardware.3",
+            "Junco.vision.2"
+          ],
+          "ms": 0.04059999992023222
+        }
+      }
+    },
+    {
+      "query": "Junco envia imagenes a que tipo de modelo?",
+      "expected": [
+        "Junco.vision.1"
+      ],
+      "kind": "single",
+      "roots": [
+        "junco"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Junco.vision.1",
+            "Junco.vision.4",
+            "Junco.vision.2"
+          ],
+          "ms": 0.012499998774728738
+        },
+        "identity": {
+          "refs": [
+            "Junco.vision.1",
+            "Junco.vision.4",
+            "Junco.vision.2"
+          ],
+          "ms": 0.005899999450775795
+        },
+        "branch_hard": {
+          "refs": [
+            "Junco.vision.1",
+            "Junco.vision.4",
+            "Junco.vision.2"
+          ],
+          "ms": 0.03280000055383425
+        },
+        "graph_soft": {
+          "refs": [
+            "Junco.vision.1",
+            "Junco.vision.4",
+            "Junco.vision.2"
+          ],
+          "ms": 0.04140000055485871
+        }
+      }
+    },
+    {
+      "query": "Como cambia Junco la calidad de imagen de su camara?",
+      "expected": [
+        "Junco.vision.3"
+      ],
+      "kind": "single",
+      "roots": [
+        "junco"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Junco.vision.3",
+            "Junco.vision.1",
+            "Junco.vision.2"
+          ],
+          "ms": 0.012700000297627412
+        },
+        "identity": {
+          "refs": [
+            "Junco.vision.3",
+            "Junco.vision.1",
+            "Junco.vision.2"
+          ],
+          "ms": 0.005899999450775795
+        },
+        "branch_hard": {
+          "refs": [
+            "Junco.vision.3",
+            "Junco.vision.1",
+            "Junco.vision.2"
+          ],
+          "ms": 0.03280000055383425
+        },
+        "graph_soft": {
+          "refs": [
+            "Junco.vision.3",
+            "Junco.vision.1",
+            "Junco.vision.2"
+          ],
+          "ms": 0.04090000038559083
+        }
+      }
+    },
+    {
+      "query": "Junco: como recibe ordenes del agente?",
+      "expected": [
+        "Junco.integracion.1"
+      ],
+      "kind": "single",
+      "roots": [
+        "junco"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Junco.integracion.1",
+            "Junco.vision.4",
+            "Junco.integracion.3"
+          ],
+          "ms": 0.012900000001536682
+        },
+        "identity": {
+          "refs": [
+            "Junco.integracion.1",
+            "Junco.vision.4",
+            "Junco.integracion.3"
+          ],
+          "ms": 0.006000000212225132
+        },
+        "branch_hard": {
+          "refs": [
+            "Junco.integracion.1",
+            "Junco.integracion.3"
+          ],
+          "ms": 0.04529999932856299
+        },
+        "graph_soft": {
+          "refs": [
+            "Junco.integracion.1",
+            "Junco.integracion.3",
+            "Junco.vision.4"
+          ],
+          "ms": 0.04169999920122791
+        }
+      }
+    },
+    {
+      "query": "Junco: protocolo para consultar estado del motor",
+      "expected": [
+        "Junco.integracion.3"
+      ],
+      "kind": "single",
+      "roots": [
+        "junco"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Junco.integracion.4",
+            "Junco.integracion.3",
+            "Junco.hardware.1"
+          ],
+          "ms": 0.018300001102034003
+        },
+        "identity": {
+          "refs": [
+            "Junco.integracion.4",
+            "Junco.integracion.3",
+            "Junco.hardware.1"
+          ],
+          "ms": 0.022199999875738285
+        },
+        "branch_hard": {
+          "refs": [
+            "Junco.integracion.3",
+            "Junco.integracion.1"
+          ],
+          "ms": 0.08509999861416873
+        },
+        "graph_soft": {
+          "refs": [
+            "Junco.integracion.3",
+            "Junco.integracion.4",
+            "Junco.hardware.1"
+          ],
+          "ms": 0.052800000048591755
+        }
+      }
+    },
+    {
+      "query": "Que proyectos conectan herramientas mediante MCP?",
+      "expected": [
+        "Arce.integracion.1",
+        "Junco.integracion.2"
+      ],
+      "kind": "cross",
+      "roots": [],
+      "linked_branches": [
+        [
+          "arce",
+          1
+        ],
+        [
+          "junco",
+          0
+        ]
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "Arce.integracion.1",
+            "Junco.integracion.2",
+            "Junco.integracion.4"
+          ],
+          "ms": 0.013499999113264494
+        },
+        "identity": {
+          "refs": [
+            "Arce.integracion.1",
+            "Junco.integracion.2",
+            "Junco.integracion.4"
+          ],
+          "ms": 0.011500000255182385
+        },
+        "branch_hard": {
+          "refs": [
+            "Arce.integracion.1",
+            "Junco.integracion.2",
+            "Junco.integracion.4"
+          ],
+          "ms": 0.013499999113264494
+        },
+        "graph_soft": {
+          "refs": [
+            "Arce.integracion.1",
+            "Junco.integracion.2",
+            "Junco.integracion.4"
+          ],
+          "ms": 0.020900000890833326
+        }
+      }
+    },
+    {
+      "query": "Que proyectos usan SQLite para recuerdos y conversaciones?",
+      "expected": [
+        "Cobalto.persistencia.1",
+        "Opalo.persistencia.1"
+      ],
+      "kind": "cross",
+      "roots": [],
+      "linked_branches": [
+        [
+          "arce",
+          0
+        ],
+        [
+          "cobalto",
+          2
+        ],
+        [
+          "opalo",
+          1
+        ]
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "Cobalto.persistencia.1",
+            "Opalo.persistencia.1",
+            "Arce.permisos.2"
+          ],
+          "ms": 0.02099999983329326
+        },
+        "identity": {
+          "refs": [
+            "Cobalto.persistencia.1",
+            "Opalo.persistencia.1",
+            "Arce.permisos.2"
+          ],
+          "ms": 0.019199998860131018
+        },
+        "branch_hard": {
+          "refs": [
+            "Cobalto.persistencia.1",
+            "Opalo.persistencia.1",
+            "Arce.permisos.2"
+          ],
+          "ms": 0.020700001186924055
+        },
+        "graph_soft": {
+          "refs": [
+            "Cobalto.persistencia.1",
+            "Opalo.persistencia.1",
+            "Arce.permisos.2"
+          ],
+          "ms": 0.03280000055383425
+        }
+      }
+    },
+    {
+      "query": "Compara la memoria de Cobalto y el registro de autorizaciones de Arce",
+      "expected": [
+        "Cobalto.persistencia.1",
+        "Arce.permisos.2"
+      ],
+      "kind": "cross",
+      "roots": [
+        "arce",
+        "cobalto"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Cobalto.persistencia.1",
+            "Arce.permisos.2",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.01469999915570952
+        },
+        "identity": {
+          "refs": [
+            "Cobalto.persistencia.1",
+            "Arce.permisos.2",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.009299999874201603
+        },
+        "branch_hard": {
+          "refs": [
+            "Arce.permisos.2",
+            "Arce.integracion.4",
+            "Cobalto.consolidacion.3"
+          ],
+          "ms": 0.13750000107393134
+        },
+        "graph_soft": {
+          "refs": [
+            "Arce.permisos.2",
+            "Arce.integracion.4",
+            "Cobalto.persistencia.1"
+          ],
+          "ms": 0.10230000043520704
+        }
+      }
+    },
+    {
+      "query": "Opalo y Junco: modelos locales para chat y reconocimiento de objetos",
+      "expected": [
+        "Opalo.inferencia.2",
+        "Junco.vision.4"
+      ],
+      "kind": "cross",
+      "roots": [
+        "junco",
+        "opalo"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Junco.vision.4",
+            "Opalo.inferencia.2",
+            "Opalo.interfaz.3"
+          ],
+          "ms": 0.013500000932253897
+        },
+        "identity": {
+          "refs": [
+            "Junco.vision.4",
+            "Opalo.inferencia.2",
+            "Opalo.interfaz.3"
+          ],
+          "ms": 0.00920000093174167
+        },
+        "branch_hard": {
+          "refs": [
+            "Junco.vision.4",
+            "Opalo.inferencia.2",
+            "Opalo.interfaz.3"
+          ],
+          "ms": 0.0653000006423099
+        },
+        "graph_soft": {
+          "refs": [
+            "Junco.vision.4",
+            "Opalo.inferencia.2",
+            "Opalo.interfaz.3"
+          ],
+          "ms": 0.08060000072873663
+        }
+      }
+    },
+    {
+      "query": "Que proyectos miden latencia de busqueda o inferencia?",
+      "expected": [
+        "Cobalto.recuperacion.4",
+        "Opalo.inferencia.3"
+      ],
+      "kind": "cross",
+      "roots": [],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Cobalto.recuperacion.4",
+            "Opalo.inferencia.3",
+            "Junco.vision.4"
+          ],
+          "ms": 0.013500000932253897
+        },
+        "identity": {
+          "refs": [
+            "Cobalto.recuperacion.4",
+            "Opalo.inferencia.3",
+            "Junco.vision.4"
+          ],
+          "ms": 0.011199999789823778
+        },
+        "branch_hard": {
+          "refs": [
+            "Cobalto.recuperacion.4",
+            "Opalo.inferencia.3",
+            "Junco.vision.4"
+          ],
+          "ms": 0.01089999932446517
+        },
+        "graph_soft": {
+          "refs": [
+            "Cobalto.recuperacion.4",
+            "Opalo.inferencia.3",
+            "Junco.vision.4"
+          ],
+          "ms": 0.011100000847363845
+        }
+      }
+    },
+    {
+      "query": "Cual usa SQLite para guardar versiones y cual guarda permisos?",
+      "expected": [
+        "Cobalto.persistencia.2",
+        "Arce.permisos.2"
+      ],
+      "kind": "cross",
+      "roots": [],
+      "linked_branches": [
+        [
+          "arce",
+          0
+        ],
+        [
+          "cobalto",
+          2
+        ],
+        [
+          "opalo",
+          1
+        ]
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "Arce.permisos.2",
+            "Cobalto.persistencia.2",
+            "Cobalto.persistencia.1"
+          ],
+          "ms": 0.012499998774728738
+        },
+        "identity": {
+          "refs": [
+            "Arce.permisos.2",
+            "Cobalto.persistencia.2",
+            "Cobalto.persistencia.1"
+          ],
+          "ms": 0.010799998563015833
+        },
+        "branch_hard": {
+          "refs": [
+            "Arce.permisos.2",
+            "Cobalto.persistencia.2",
+            "Cobalto.persistencia.1"
+          ],
+          "ms": 0.010600000678095967
+        },
+        "graph_soft": {
+          "refs": [
+            "Arce.permisos.2",
+            "Cobalto.persistencia.2",
+            "Cobalto.persistencia.1"
+          ],
+          "ms": 0.016099998902063817
+        }
+      }
+    },
+    {
+      "query": "Cuantos gigabytes de VRAM tiene Junco?",
+      "expected": [],
+      "kind": "unknown",
+      "roots": [
+        "junco"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Junco.vision.3",
+            "Junco.hardware.4",
+            "Junco.vision.4"
+          ],
+          "ms": 0.012900000001536682
+        },
+        "identity": {
+          "refs": [
+            "Junco.vision.3",
+            "Junco.hardware.4",
+            "Junco.vision.4"
+          ],
+          "ms": 0.006299998858594336
+        },
+        "branch_hard": {
+          "refs": [
+            "Junco.hardware.4",
+            "Junco.hardware.3"
+          ],
+          "ms": 0.05379999856813811
+        },
+        "graph_soft": {
+          "refs": [
+            "Junco.hardware.4",
+            "Junco.vision.3",
+            "Junco.hardware.3"
+          ],
+          "ms": 0.044299998990027234
+        }
+      }
+    },
+    {
+      "query": "Cual es el correo del responsable de Arce?",
+      "expected": [],
+      "kind": "unknown",
+      "roots": [
+        "arce"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Arce.permisos.1",
+            "Arce.recuperacion.1",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.012799999240087345
+        },
+        "identity": {
+          "refs": [
+            "Arce.permisos.1",
+            "Arce.recuperacion.1",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.005999998393235728
+        },
+        "branch_hard": {
+          "refs": [
+            "Arce.permisos.1",
+            "Arce.recuperacion.1",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.022300000637187622
+        },
+        "graph_soft": {
+          "refs": [
+            "Arce.permisos.1",
+            "Arce.recuperacion.1",
+            "Arce.integracion.4"
+          ],
+          "ms": 0.0304000004689442
+        }
+      }
+    },
+    {
+      "query": "Que licencia tiene Cobalto?",
+      "expected": [],
+      "kind": "unknown",
+      "roots": [
+        "cobalto"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Cobalto.persistencia.4",
+            "Cobalto.consolidacion.4",
+            "Cobalto.persistencia.1"
+          ],
+          "ms": 0.012800001059076749
+        },
+        "identity": {
+          "refs": [
+            "Cobalto.persistencia.4",
+            "Cobalto.consolidacion.4",
+            "Cobalto.persistencia.1"
+          ],
+          "ms": 0.005800000508315861
+        },
+        "branch_hard": {
+          "refs": [
+            "Cobalto.consolidacion.1",
+            "Cobalto.consolidacion.3"
+          ],
+          "ms": 0.03910000123141799
+        },
+        "graph_soft": {
+          "refs": [
+            "Cobalto.consolidacion.1",
+            "Cobalto.persistencia.4",
+            "Cobalto.consolidacion.3"
+          ],
+          "ms": 0.04819999958272092
+        }
+      }
+    },
+    {
+      "query": "Cuanto cuesta comprar Opalo?",
+      "expected": [],
+      "kind": "unknown",
+      "roots": [
+        "opalo"
+      ],
+      "linked_branches": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "Opalo.interfaz.4",
+            "Opalo.persistencia.4",
+            "Opalo.inferencia.3"
+          ],
+          "ms": 0.01320000046689529
+        },
+        "identity": {
+          "refs": [
+            "Opalo.interfaz.4",
+            "Opalo.persistencia.4",
+            "Opalo.inferencia.3"
+          ],
+          "ms": 0.005999998393235728
+        },
+        "branch_hard": {
+          "refs": [
+            "Opalo.inferencia.3",
+            "Opalo.inferencia.1"
+          ],
+          "ms": 0.02680000034160912
+        },
+        "graph_soft": {
+          "refs": [
+            "Opalo.inferencia.3",
+            "Opalo.interfaz.4",
+            "Opalo.inferencia.1"
+          ],
+          "ms": 0.03599999945436139
+        }
+      }
+    }
+  ]
+}

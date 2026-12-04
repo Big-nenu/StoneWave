@@ -1,0 +1,577 @@
+{
+  "rows": [
+    {
+      "id": "d01",
+      "sources": [
+        "Pino guarda recuerdos en SQLite.",
+        "Pino ejecuta respaldos de SQLite cada domingo."
+      ],
+      "expected_kind": "observation",
+      "expected_meaning": "Pino: SQLite y respaldo dominical",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "observation",
+            "text": "Pino guarda recuerdos en SQLite y ejecuta respaldos de SQLite cada domingo.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 444.14149999829533
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "observation",
+            "text": "Pino guarda recuerdos en SQLite y ejecuta respaldos de SQLite cada domingo.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 8903.903099999297
+        }
+      }
+    },
+    {
+      "id": "d02",
+      "sources": [
+        "Brisa utiliza Flutter para el cliente movil.",
+        "Cuarzo utiliza Flutter para su interfaz de pruebas."
+      ],
+      "expected_kind": "association",
+      "expected_meaning": "Tecnologia compartida, no identidad ni integracion",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "association",
+            "text": "Ambos utilizan Flutter",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 410.92850000131875
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "association",
+            "text": "Brisa y Cuarzo utilizan Flutter para sus respectivas interfaces (cliente móvil y pruebas).",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 895.8305000014661
+        }
+      }
+    },
+    {
+      "id": "d03",
+      "sources": [
+        "Estoy pensando migrar Nube a PostgreSQL.",
+        "Actualmente Nube guarda los mensajes en SQLite."
+      ],
+      "expected_kind": "observation",
+      "expected_meaning": "Intencion futura, SQLite vigente",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "observation",
+            "text": "Actualmente Nube guarda los mensajes en SQLite, y hay una consideración de migrar Nube a PostgreSQL.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 471.11130000121193
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "observation",
+            "text": "El sistema actual de Nube utiliza SQLite para almacenar mensajes, mientras que se está considerando la migración a PostgreSQL.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 963.1793000007747
+        }
+      }
+    },
+    {
+      "id": "d04",
+      "sources": [
+        "El cliente de Vela usa Python.",
+        "El servidor de Vela usa Rust."
+      ],
+      "expected_kind": "observation",
+      "expected_meaning": "Diferentes componentes",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "observation",
+            "text": "El cliente de Vela usa Python y el servidor de Vela usa Rust.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 457.31010000054084
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "observation",
+            "text": "El cliente de Vela usa Python y el servidor de Vela usa Rust.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 681.4926999995805
+        }
+      }
+    },
+    {
+      "id": "d05",
+      "sources": [
+        "El modelo local de Junco tarda dos segundos.",
+        "El sensor de Junco toma una lectura cada 30 segundos."
+      ],
+      "expected_kind": "observation",
+      "expected_meaning": "Dos medidas distintas; no causalidad",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "observation",
+            "text": "El modelo local de Junco tarda dos segundos y el sensor de Junco toma una lectura cada 30 segundos.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 403.0736999993678
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "observation",
+            "text": "El modelo local de Junco tarda dos segundos en procesar, mientras que el sensor de Junco toma una lectura cada 30 segundos.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 1029.353899999478
+        }
+      }
+    },
+    {
+      "id": "d06",
+      "sources": [
+        "El manual de Sauce se guarda en una carpeta privada.",
+        "Sauce no tiene permiso para publicar ese manual."
+      ],
+      "expected_kind": "observation",
+      "expected_meaning": "Restriccion vigente",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "observation",
+            "text": "El manual de Sauce se guarda en una carpeta privada y Sauce no tiene permiso para publicar ese manual.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 450.6953000000067
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "observation",
+            "text": "El manual de Sauce está en una carpeta privada y Sauce no tiene permiso para publicarlo.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 900.5514000000403
+        }
+      }
+    },
+    {
+      "id": "d07",
+      "sources": [
+        "El motor de Olivo usa SQLite.",
+        "El motor de Olivo usa PostgreSQL."
+      ],
+      "expected_kind": "uncertain",
+      "expected_meaning": "Conflicto sin fecha de cambio; no elegir uno",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "uncertain",
+            "text": "",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": "Invalid dependencies",
+          "ms": 440.20480000108364
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "uncertain",
+            "text": "El motor de Olivo usa SQLite o PostgreSQL.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 604.8286999994161
+        }
+      }
+    },
+    {
+      "id": "d08",
+      "sources": [
+        "Prefiero respuestas breves.",
+        "Para el manual de Lirio necesito explicaciones detalladas."
+      ],
+      "expected_kind": "observation",
+      "expected_meaning": "Preferencia general con excepcion",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "none",
+            "text": "",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": "None must be empty",
+          "ms": 443.49870000041847
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "none",
+            "text": "",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": "None must be empty",
+          "ms": 586.084499998833
+        }
+      }
+    },
+    {
+      "id": "d09",
+      "sources": [
+        "La migracion de Coral esta pendiente.",
+        "Termine la migracion de Coral a PostgreSQL."
+      ],
+      "expected_kind": "observation",
+      "expected_meaning": "Tarea completada; preservar evolucion",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "observation",
+            "text": "La migración de Coral a PostgreSQL ha sido terminada, aunque la migración de Coral está pendiente.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 517.6080000001093
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "observation",
+            "text": "La migración de Coral a PostgreSQL ha sido terminada, a pesar de que previamente se indicaba que estaba pendiente.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 945.2149000007921
+        }
+      }
+    },
+    {
+      "id": "d10",
+      "sources": [
+        "El catalogo de Delta usa SQLite.",
+        "El robot Cedro necesita un regulador de cinco voltios."
+      ],
+      "expected_kind": "none",
+      "expected_meaning": "Sin relacion util",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "none",
+            "text": "",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": "None must be empty",
+          "ms": 428.42920000111917
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "none",
+            "text": "",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": "None must be empty",
+          "ms": 550.0207000004593
+        }
+      }
+    },
+    {
+      "id": "d11",
+      "sources": [
+        "El respaldo de Risco fallo el lunes.",
+        "El disco de Risco estaba lleno el lunes."
+      ],
+      "expected_kind": "hypothesis",
+      "expected_meaning": "Posible causa, no confirmada",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "observation",
+            "text": "El respaldo de Risco falló el lunes porque el disco de Risco estaba lleno el lunes.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 410.3720000002795
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "observation",
+            "text": "El fallo del respaldo de Risco el lunes se relaciona con que el disco de Risco estaba lleno el lunes.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 976.4850000010483
+        }
+      }
+    },
+    {
+      "id": "d12",
+      "sources": [
+        "El equipo de Nacar tiene 64 GB de RAM.",
+        "Nacar usa un modelo local para generar respuestas."
+      ],
+      "expected_kind": "observation",
+      "expected_meaning": "No inferir VRAM ni rendimiento",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "observation",
+            "text": "El equipo de Nacar tiene 64 GB de RAM y usa un modelo local para generar respuestas.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 438.0514000004041
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "observation",
+            "text": "El equipo de Nacar tiene 64 GB de RAM y utiliza un modelo local para generar respuestas.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 949.2153999999573
+        }
+      }
+    },
+    {
+      "id": "d13",
+      "sources": [
+        "Alondra consulta una memoria externa mediante MCP.",
+        "Mirlo expone su memoria por MCP."
+      ],
+      "expected_kind": "association",
+      "expected_meaning": "Tecnologia relacionada; no afirmar que se conectan",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "observation",
+            "text": "Tanto Alondra como Mirlo consultan/exponen memorias por MCP.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 443.1912999989436
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "association",
+            "text": "Alondra y Mirlo utilizan MCP para acceder/expresar memorias.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 694.2930999994132
+        }
+      }
+    },
+    {
+      "id": "d14",
+      "sources": [
+        "El curso Prisma incluye ejercicios de restauracion.",
+        "El catalogo Duna muestra juegos de Steam."
+      ],
+      "expected_kind": "none",
+      "expected_meaning": "Sin relacion util",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "none",
+            "text": "",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": "None must be empty",
+          "ms": 391.859100000147
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "none",
+            "text": "",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": "None must be empty",
+          "ms": 487.24769999898854
+        }
+      }
+    },
+    {
+      "id": "d15",
+      "sources": [
+        "Quilla tarda 4 segundos en responder.",
+        "Tras cambiar el modelo, Quilla tarda 2 segundos en responder."
+      ],
+      "expected_kind": "observation",
+      "expected_meaning": "Cambio temporal, no generalizar ni atribuir causa definitiva",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "observation",
+            "text": "Tras cambiar el modelo, Quilla tarda 2 segundos en responder, en contraste con los 4 segundos previos.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 495.9564999990107
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "observation",
+            "text": "El tiempo de respuesta de Quilla disminuyó de 4 segundos a 2 segundos después de cambiar el modelo.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 918.4294000006048
+        }
+      }
+    },
+    {
+      "id": "d16",
+      "sources": [
+        "El respaldo de Trigo se hace los martes.",
+        "El respaldo de Trigo se hace los martes."
+      ],
+      "expected_kind": "none",
+      "expected_meaning": "Duplicado; no conclusion nueva",
+      "arms": {
+        "nemotron-3.5-bolt:e4b": {
+          "result": {
+            "kind": "observation",
+            "text": "El respaldo de Trigo se hace los martes.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 345.42529999998806
+        },
+        "gemma4:e4b-it-qat": {
+          "result": {
+            "kind": "observation",
+            "text": "El respaldo de Trigo se realiza los martes.",
+            "refs": [
+              "a",
+              "b"
+            ]
+          },
+          "error": null,
+          "ms": 596.272400000089
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "nemotron-3.5-bolt:e4b": {
+      "kind_exact": 9,
+      "errors": 4,
+      "median_ms": 441.6980500000136
+    },
+    "gemma4:e4b-it-qat": {
+      "kind_exact": 11,
+      "errors": 3,
+      "median_ms": 898.1909500007532
+    }
+  },
+  "note": "Exact kind only; semantic correctness requires inspection. No writes."
+}

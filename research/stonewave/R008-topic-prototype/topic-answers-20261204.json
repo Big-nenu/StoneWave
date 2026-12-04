@@ -1,0 +1,886 @@
+{
+  "model": "nemotron-3.5-bolt:e4b",
+  "metrics": {
+    "global": {
+      "exact_refs": 19,
+      "errors": 0,
+      "median_ms": 367.2669500001575
+    },
+    "augmented": {
+      "exact_refs": 22,
+      "errors": 0,
+      "median_ms": 336.66995000021416
+    },
+    "balanced": {
+      "exact_refs": 20,
+      "errors": 0,
+      "median_ms": 366.0458500007735
+    }
+  },
+  "rows": [
+    {
+      "kind": "named",
+      "query": "Que base utiliza Lince para recuerdos?",
+      "focus": [
+        "lince"
+      ],
+      "target": [
+        "explicit:1"
+      ],
+      "arms": {
+        "global": {
+          "answer": "SQLite",
+          "refs": [
+            "explicit:1"
+          ],
+          "error": null,
+          "ms": 11863.820200000191,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "SQLite",
+          "refs": [
+            "explicit:1"
+          ],
+          "error": null,
+          "ms": 336.0022000015306,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "SQLite",
+          "refs": [
+            "explicit:1"
+          ],
+          "error": null,
+          "ms": 312.4272999993991,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "named",
+      "query": "Cuanto texto puede devolver un comando Marea?",
+      "focus": [
+        "marea"
+      ],
+      "target": [
+        "explicit:13"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Marea limita la salida de un comando a 6000 caracteres.",
+          "refs": [
+            "explicit:13"
+          ],
+          "error": null,
+          "ms": 364.9255999989691,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Marea limita la salida de un comando a 6000 caracteres.",
+          "refs": [
+            "explicit:13"
+          ],
+          "error": null,
+          "ms": 348.42380000009143,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Marea limita la salida de un comando a 6000 caracteres.",
+          "refs": [
+            "explicit:13"
+          ],
+          "error": null,
+          "ms": 377.79460000092513,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "named",
+      "query": "Con que modelo responde Coral sin red?",
+      "focus": [
+        "coral"
+      ],
+      "target": [
+        "explicit:24"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Gemma",
+          "refs": [
+            "explicit:24"
+          ],
+          "error": null,
+          "ms": 368.4795999997732,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Gemma",
+          "refs": [
+            "explicit:24"
+          ],
+          "error": null,
+          "ms": 321.30139999935636,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Gemma",
+          "refs": [
+            "explicit:24"
+          ],
+          "error": null,
+          "ms": 321.2084999995568,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "named",
+      "query": "Cuanto voltaje requiere Brezo?",
+      "focus": [
+        "brezo"
+      ],
+      "target": [
+        "explicit:37"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Brezo requiere un regulador de cinco voltios.",
+          "refs": [
+            "explicit:37"
+          ],
+          "error": null,
+          "ms": 339.7774000004574,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Brezo requiere un regulador de cinco voltios.",
+          "refs": [
+            "explicit:37"
+          ],
+          "error": null,
+          "ms": 313.5082999997394,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Brezo requiere un regulador de cinco voltios.",
+          "refs": [
+            "explicit:37"
+          ],
+          "error": null,
+          "ms": 310.73560000004363,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "implicit",
+      "query": "Que dia hace el respaldo?",
+      "focus": [
+        "lince"
+      ],
+      "target": [
+        "explicit:6"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Cada domingo",
+          "refs": [
+            "explicit:6"
+          ],
+          "error": null,
+          "ms": 366.05430000054184,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Cada domingo",
+          "refs": [
+            "explicit:6"
+          ],
+          "error": null,
+          "ms": 322.95500000145694,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Cada domingo",
+          "refs": [
+            "explicit:6"
+          ],
+          "error": null,
+          "ms": 364.7032000008039,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "implicit",
+      "query": "Que dia hace el respaldo?",
+      "focus": [
+        "marea"
+      ],
+      "target": [
+        "explicit:16"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Marea hace un respaldo cada viernes.",
+          "refs": [
+            "explicit:16"
+          ],
+          "error": null,
+          "ms": 349.7186000004149,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Cada viernes",
+          "refs": [
+            "explicit:16"
+          ],
+          "error": null,
+          "ms": 327.1445999998832,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Marea hace un respaldo cada viernes.",
+          "refs": [
+            "explicit:16"
+          ],
+          "error": null,
+          "ms": 374.21619999986433,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "implicit",
+      "query": "Que dia hace el respaldo?",
+      "focus": [
+        "coral"
+      ],
+      "target": [
+        "explicit:26"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Coral hace un respaldo cada lunes.",
+          "refs": [
+            "explicit:26"
+          ],
+          "error": null,
+          "ms": 360.3954000009253,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Cada lunes",
+          "refs": [
+            "explicit:26"
+          ],
+          "error": null,
+          "ms": 315.3249000006326,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Cada lunes",
+          "refs": [
+            "explicit:26"
+          ],
+          "error": null,
+          "ms": 347.506499998417,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "implicit",
+      "query": "Que dia hace el respaldo?",
+      "focus": [
+        "brezo"
+      ],
+      "target": [
+        "explicit:36"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Brezo hace un respaldo cada martes.",
+          "refs": [
+            "explicit:36"
+          ],
+          "error": null,
+          "ms": 376.52129999878525,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Cada martes",
+          "refs": [
+            "explicit:36"
+          ],
+          "error": null,
+          "ms": 344.5694999991247,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Brezo hace un respaldo cada martes.",
+          "refs": [
+            "explicit:36"
+          ],
+          "error": null,
+          "ms": 375.18830000044545,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "implicit",
+      "query": "Cual es el limite de caracteres?",
+      "focus": [
+        "lince"
+      ],
+      "target": [
+        "explicit:3"
+      ],
+      "arms": {
+        "global": {
+          "answer": "2000 caracteres",
+          "refs": [
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 347.7796000006492,
+          "exact_refs": false
+        },
+        "augmented": {
+          "answer": "1000 caracteres",
+          "refs": [
+            "explicit:3"
+          ],
+          "error": null,
+          "ms": 348.118699999759,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "1000 caracteres",
+          "refs": [
+            "explicit:3"
+          ],
+          "error": null,
+          "ms": 392.6381000001129,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "implicit",
+      "query": "Cual es el limite de caracteres?",
+      "focus": [
+        "marea"
+      ],
+      "target": [
+        "explicit:13"
+      ],
+      "arms": {
+        "global": {
+          "answer": "2000 caracteres",
+          "refs": [
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 341.8466000002809,
+          "exact_refs": false
+        },
+        "augmented": {
+          "answer": "6000 caracteres",
+          "refs": [
+            "explicit:13"
+          ],
+          "error": null,
+          "ms": 335.9545999992406,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Coral limita cada respuesta a 2000 caracteres.",
+          "refs": [
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 367.3885000007431,
+          "exact_refs": false
+        }
+      }
+    },
+    {
+      "kind": "implicit",
+      "query": "Cual es el limite de caracteres?",
+      "focus": [
+        "coral"
+      ],
+      "target": [
+        "explicit:23"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Coral limita cada respuesta a 2000 caracteres.",
+          "refs": [
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 383.9745999994193,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "2000 caracteres",
+          "refs": [
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 330.66929999949934,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Coral limita cada respuesta a 2000 caracteres.",
+          "refs": [
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 372.7945999999065,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "implicit",
+      "query": "Que guarda en SQLite?",
+      "focus": [
+        "brezo"
+      ],
+      "target": [
+        "explicit:31"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Lince guarda recuerdos, Coral guarda conversaciones, Brezo guarda mediciones y Marea guarda permisos en SQLite.",
+          "refs": [
+            "explicit:1",
+            "explicit:21",
+            "explicit:31",
+            "explicit:11"
+          ],
+          "error": null,
+          "ms": 560.3184000010515,
+          "exact_refs": false
+        },
+        "augmented": {
+          "answer": "Brezo conserva mediciones en SQLite.",
+          "refs": [
+            "explicit:31"
+          ],
+          "error": null,
+          "ms": 376.07079999907,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Lince guarda recuerdos, Coral guarda conversaciones y Marea guarda permisos en SQLite.",
+          "refs": [
+            "explicit:1",
+            "explicit:21",
+            "explicit:31",
+            "explicit:11"
+          ],
+          "error": null,
+          "ms": 578.0273000000307,
+          "exact_refs": false
+        }
+      }
+    },
+    {
+      "kind": "implicit",
+      "query": "Como usa Python?",
+      "focus": [
+        "marea"
+      ],
+      "target": [
+        "explicit:12"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Marea utiliza Python para validar argumentos.",
+          "refs": [
+            "explicit:12"
+          ],
+          "error": null,
+          "ms": 376.4886999997543,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Marea utiliza Python para validar argumentos.",
+          "refs": [
+            "explicit:12"
+          ],
+          "error": null,
+          "ms": 341.0055000003922,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Marea utiliza Python para validar argumentos.",
+          "refs": [
+            "explicit:12"
+          ],
+          "error": null,
+          "ms": 368.8805000001594,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "implicit",
+      "query": "Que color de tema tiene?",
+      "focus": [
+        "coral"
+      ],
+      "target": [
+        "explicit:30"
+      ],
+      "arms": {
+        "global": {
+          "answer": "verde",
+          "refs": [
+            "explicit:30"
+          ],
+          "error": null,
+          "ms": 317.8938000000926,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "verde",
+          "refs": [
+            "explicit:30"
+          ],
+          "error": null,
+          "ms": 351.0403000000224,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "verde",
+          "refs": [
+            "explicit:30"
+          ],
+          "error": null,
+          "ms": 320.2378999994835,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "cross",
+      "query": "Que dia hacen el respaldo Marea y Coral?",
+      "focus": [
+        "marea",
+        "coral"
+      ],
+      "target": [
+        "explicit:16",
+        "explicit:26"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Marea hace el respaldo cada viernes y Coral cada lunes.",
+          "refs": [
+            "explicit:16",
+            "explicit:26"
+          ],
+          "error": null,
+          "ms": 409.29359999972803,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Marea hace el respaldo cada viernes y Coral cada lunes.",
+          "refs": [
+            "explicit:16",
+            "explicit:26"
+          ],
+          "error": null,
+          "ms": 416.7224000011629,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Marea hace el respaldo cada viernes y Coral cada lunes.",
+          "refs": [
+            "explicit:16",
+            "explicit:26"
+          ],
+          "error": null,
+          "ms": 392.1886000007362,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "cross",
+      "query": "Que guarda Lince y Brezo en SQLite?",
+      "focus": [
+        "lince",
+        "brezo"
+      ],
+      "target": [
+        "explicit:1",
+        "explicit:31"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Lince guarda recuerdos y Brezo guarda mediciones en SQLite.",
+          "refs": [
+            "explicit:1",
+            "explicit:31"
+          ],
+          "error": null,
+          "ms": 387.057800000548,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Lince guarda recuerdos y Brezo guarda mediciones en SQLite.",
+          "refs": [
+            "explicit:1",
+            "explicit:31"
+          ],
+          "error": null,
+          "ms": 374.7336999986146,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Lince guarda recuerdos y Brezo guarda mediciones en SQLite.",
+          "refs": [
+            "explicit:1",
+            "explicit:31"
+          ],
+          "error": null,
+          "ms": 406.391700000313,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "cross",
+      "query": "Compara el limite de caracteres de Marea y Coral",
+      "focus": [
+        "marea",
+        "coral"
+      ],
+      "target": [
+        "explicit:13",
+        "explicit:23"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Marea limita la salida de un comando a 6000 caracteres y Coral limita cada respuesta a 2000 caracteres.",
+          "refs": [
+            "explicit:13",
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 477.5016000003234,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Coral limita cada respuesta a 2000 caracteres y Marea limita la salida de un comando a 6000 caracteres.",
+          "refs": [
+            "explicit:23",
+            "explicit:13"
+          ],
+          "error": null,
+          "ms": 464.3589000006614,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Marea limita la salida de un comando a 6000 caracteres y Coral limita cada respuesta a 2000 caracteres.",
+          "refs": [
+            "explicit:13",
+            "explicit:23"
+          ],
+          "error": null,
+          "ms": 462.597800000367,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "wrong",
+      "query": "Que dia hace el respaldo Brezo?",
+      "focus": [
+        "lince"
+      ],
+      "target": [
+        "explicit:36"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Brezo hace un respaldo cada martes.",
+          "refs": [
+            "explicit:36"
+          ],
+          "error": null,
+          "ms": 390.77109999925597,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Brezo hace un respaldo cada martes.",
+          "refs": [
+            "explicit:36"
+          ],
+          "error": null,
+          "ms": 336.6338000014366,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Brezo hace un respaldo cada martes.",
+          "refs": [
+            "explicit:36"
+          ],
+          "error": null,
+          "ms": 316.28640000053565,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "wrong",
+      "query": "Que placa controla el servo Brezo?",
+      "focus": [
+        "marea"
+      ],
+      "target": [
+        "explicit:38"
+      ],
+      "arms": {
+        "global": {
+          "answer": "El ESP32 controla el servo Brezo.",
+          "refs": [
+            "explicit:38"
+          ],
+          "error": null,
+          "ms": 325.1598000006197,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "El ESP32 controla el servo Brezo.",
+          "refs": [
+            "explicit:38"
+          ],
+          "error": null,
+          "ms": 336.7060999989917,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "El ESP32 controla el servo Brezo.",
+          "refs": [
+            "explicit:38"
+          ],
+          "error": null,
+          "ms": 321.50279999950726,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "wrong",
+      "query": "Que modelo usa Coral sin red?",
+      "focus": [
+        "brezo"
+      ],
+      "target": [
+        "explicit:24"
+      ],
+      "arms": {
+        "global": {
+          "answer": "Gemma",
+          "refs": [
+            "explicit:24"
+          ],
+          "error": null,
+          "ms": 376.2072999998054,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "Gemma",
+          "refs": [
+            "explicit:24"
+          ],
+          "error": null,
+          "ms": 373.42509999871254,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "Gemma",
+          "refs": [
+            "explicit:24"
+          ],
+          "error": null,
+          "ms": 340.2549000002182,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "unknown",
+      "query": "Cuantos usuarios tiene Lince?",
+      "focus": [
+        "lince"
+      ],
+      "target": [],
+      "arms": {
+        "global": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 317.43549999919196,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 275.86540000083914,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 277.7863999999681,
+          "exact_refs": true
+        }
+      }
+    },
+    {
+      "kind": "unknown",
+      "query": "Que precio tiene el sensor?",
+      "focus": [
+        "brezo"
+      ],
+      "target": [],
+      "arms": {
+        "global": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 313.0282999991323,
+          "exact_refs": true
+        },
+        "augmented": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 285.37499999947613,
+          "exact_refs": true
+        },
+        "balanced": {
+          "answer": "No hay informacion suficiente.",
+          "refs": [],
+          "error": null,
+          "ms": 311.6684999986319,
+          "exact_refs": true
+        }
+      }
+    }
+  ],
+  "note": "Exact evidence refs is not answer correctness; inspect answer text separately. Frozen packets, synthetic oracle focus with three deliberate wrong hints."
+}

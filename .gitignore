@@ -13,3 +13,17 @@ data/
 # Resultados de las pruebas de modelos (se vuelven a generar)
 bench_*.json
 
+# Archivos locales y pesos de modelos (no publicar)
+*.log
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+.env
+.env.*
+*.onnx
+*.gguf
+*.safetensors
+research/stonewave/hs-rerank-1-onnx/

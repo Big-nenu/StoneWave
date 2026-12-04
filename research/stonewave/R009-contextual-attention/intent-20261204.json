@@ -1,0 +1,326 @@
+{
+  "n": 16,
+  "old_correct": 10,
+  "new_correct": 13,
+  "old_errors": 0,
+  "new_errors": 0,
+  "old_median_ms": 361.6041499990388,
+  "new_median_ms": 638.3658500008096,
+  "rows": [
+    {
+      "question": "Cuando se hace el respaldo?",
+      "expected": [],
+      "mode": "clarify",
+      "old": [
+        "albatros",
+        "azucena"
+      ],
+      "old_error": null,
+      "old_ms": 444.1862999992736,
+      "old_correct": false,
+      "new": [],
+      "new_mode": "clarify",
+      "new_error": null,
+      "new_ms": 642.3060000015539,
+      "new_correct": true
+    },
+    {
+      "question": "Cuanto texto admite la consulta?",
+      "expected": [],
+      "mode": "clarify",
+      "old": [
+        "tamarindo"
+      ],
+      "old_error": null,
+      "old_ms": 391.799600000013,
+      "old_correct": false,
+      "new": [
+        "albatros",
+        "azucena",
+        "ciclamen",
+        "tamarindo"
+      ],
+      "new_mode": "compare",
+      "new_error": null,
+      "new_ms": 699.5289000005869,
+      "new_correct": false
+    },
+    {
+      "question": "No he decidido de cual proyecto hablar, cual usa SQLite?",
+      "expected": [],
+      "mode": "clarify",
+      "old": [
+        "tamarindo",
+        "azucena"
+      ],
+      "old_error": null,
+      "old_ms": 484.7836000008101,
+      "old_correct": false,
+      "new": [],
+      "new_mode": "clarify",
+      "new_error": null,
+      "new_ms": 646.4282999986608,
+      "new_correct": true
+    },
+    {
+      "question": "Olvida el tema anterior por ahora. Que proyecto tenia el limite mas alto?",
+      "expected": [
+        "tamarindo",
+        "albatros",
+        "azucena"
+      ],
+      "mode": "compare",
+      "old": [
+        "azucena"
+      ],
+      "old_error": null,
+      "old_ms": 350.85480000088864,
+      "old_correct": false,
+      "new": [
+        "albatros",
+        "azucena",
+        "ciclamen",
+        "tamarindo"
+      ],
+      "new_mode": "compare",
+      "new_error": null,
+      "new_ms": 735.0287999997818,
+      "new_correct": false
+    },
+    {
+      "question": "Y que hace si la compilacion falla?",
+      "expected": [
+        "albatros"
+      ],
+      "mode": "single",
+      "old": [
+        "albatros"
+      ],
+      "old_error": null,
+      "old_ms": 354.16299999997136,
+      "old_correct": true,
+      "new": [
+        "albatros"
+      ],
+      "new_mode": "single",
+      "new_error": null,
+      "new_ms": 630.2065999989281,
+      "new_correct": true
+    },
+    {
+      "question": "Cuanto texto admite?",
+      "expected": [
+        "azucena"
+      ],
+      "mode": "single",
+      "old": [
+        "azucena"
+      ],
+      "old_error": null,
+      "old_ms": 369.69460000000254,
+      "old_correct": true,
+      "new": [
+        "azucena"
+      ],
+      "new_mode": "single",
+      "new_error": null,
+      "new_ms": 522.7906000000075,
+      "new_correct": true
+    },
+    {
+      "question": "Ahora dime el voltaje del regulador del robot.",
+      "expected": [
+        "ciclamen"
+      ],
+      "mode": "single",
+      "old": [
+        "ciclamen"
+      ],
+      "old_error": null,
+      "old_ms": 359.48329999882844,
+      "old_correct": true,
+      "new": [
+        "ciclamen"
+      ],
+      "new_mode": "single",
+      "new_error": null,
+      "new_ms": 650.3600999985792,
+      "new_correct": true
+    },
+    {
+      "question": "Y que modelo usa el chat del telefono para responder sin red?",
+      "expected": [
+        "azucena"
+      ],
+      "mode": "single",
+      "old": [
+        "azucena"
+      ],
+      "old_error": null,
+      "old_ms": 363.7249999992491,
+      "old_correct": true,
+      "new": [
+        "azucena"
+      ],
+      "new_mode": "single",
+      "new_error": null,
+      "new_ms": 670.6343999994715,
+      "new_correct": true
+    },
+    {
+      "question": "Compara los respaldos de Albatros y Tamarindo.",
+      "expected": [
+        "albatros",
+        "tamarindo"
+      ],
+      "mode": "compare",
+      "old": [
+        "albatros",
+        "tamarindo"
+      ],
+      "old_error": null,
+      "old_ms": 353.7381000005553,
+      "old_correct": true,
+      "new": [
+        "albatros",
+        "tamarindo"
+      ],
+      "new_mode": "compare",
+      "new_error": null,
+      "new_ms": 619.2128999991837,
+      "new_correct": true
+    },
+    {
+      "question": "Azucena y Ciclamen usan el modelo para lo mismo?",
+      "expected": [
+        "azucena",
+        "ciclamen"
+      ],
+      "mode": "compare",
+      "old": [
+        "azucena",
+        "ciclamen"
+      ],
+      "old_error": null,
+      "old_ms": 359.29919999944104,
+      "old_correct": true,
+      "new": [
+        "azucena",
+        "ciclamen"
+      ],
+      "new_mode": "compare",
+      "new_error": null,
+      "new_ms": 618.9978999991581,
+      "new_correct": true
+    },
+    {
+      "question": "Que proyectos guardan algo en SQLite?",
+      "expected": [
+        "albatros",
+        "azucena",
+        "ciclamen",
+        "tamarindo"
+      ],
+      "mode": "compare",
+      "old": [
+        "albatros",
+        "azucena"
+      ],
+      "old_error": null,
+      "old_ms": 406.3024000006408,
+      "old_correct": false,
+      "new": [
+        "albatros",
+        "azucena",
+        "ciclamen",
+        "tamarindo"
+      ],
+      "new_mode": "compare",
+      "new_error": null,
+      "new_ms": 667.549699999654,
+      "new_correct": true
+    },
+    {
+      "question": "Voy a comprar verduras, recuerdas mi lista?",
+      "expected": [],
+      "mode": "outside",
+      "old": [],
+      "old_error": null,
+      "old_ms": 333.94549999866285,
+      "old_correct": true,
+      "new": [],
+      "new_mode": "outside",
+      "new_error": null,
+      "new_ms": 620.5943999993906,
+      "new_correct": true
+    },
+    {
+      "question": "Que numero de telefono tiene mi proveedor?",
+      "expected": [],
+      "mode": "outside",
+      "old": [],
+      "old_error": null,
+      "old_ms": 355.2184000000125,
+      "old_correct": true,
+      "new": [],
+      "new_mode": "outside",
+      "new_error": null,
+      "new_ms": 616.2846000006539,
+      "new_correct": true
+    },
+    {
+      "question": "Cuantos usuarios tiene Azucena?",
+      "expected": [
+        "azucena"
+      ],
+      "mode": "single",
+      "old": [
+        "azucena"
+      ],
+      "old_error": null,
+      "old_ms": 351.96670000004815,
+      "old_correct": true,
+      "new": [],
+      "new_mode": "clarify",
+      "new_error": null,
+      "new_ms": 631.7493000005925,
+      "new_correct": false
+    },
+    {
+      "question": "En Tamarindo que modelo produce los embeddings?",
+      "expected": [
+        "tamarindo"
+      ],
+      "mode": "single",
+      "old": [
+        "tamarindo"
+      ],
+      "old_error": null,
+      "old_ms": 365.76830000012706,
+      "old_correct": true,
+      "new": [
+        "tamarindo"
+      ],
+      "new_mode": "single",
+      "new_error": null,
+      "new_ms": 634.4257000000653,
+      "new_correct": true
+    },
+    {
+      "question": "No se si era el robot o el chat que se respaldaba el lunes. De cual hablabamos?",
+      "expected": [],
+      "mode": "clarify",
+      "old": [
+        "azucena"
+      ],
+      "old_error": null,
+      "old_ms": 377.66690000171366,
+      "old_correct": false,
+      "new": [],
+      "new_mode": "clarify",
+      "new_error": null,
+      "new_ms": 1939.9059999996098,
+      "new_correct": true
+    }
+  ]
+}

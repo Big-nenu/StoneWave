@@ -1,0 +1,2446 @@
+{
+  "gemma_direct": {
+    "rows": [
+      {
+        "id": "k01",
+        "question": "Que sistema operativo tiene el servidor de compilacion de Abedul?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a01"
+        ],
+        "answer": "El servidor de compilacion de Abedul utiliza Debian 13. [r1]",
+        "refs": [
+          "a01"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.001,
+        "ms": 753.772
+      },
+      {
+        "id": "k02",
+        "question": "Que sistemas usan el servidor de compilacion y las estaciones de desarrollo de Abedul?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a01",
+          "a02"
+        ],
+        "answer": "El servidor de compilación de Abedul utiliza Debian 13 y las estaciones de desarrollo de Abedul utilizan Fedora 43. [r1, r2]",
+        "refs": [
+          "a01",
+          "a02"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.001,
+        "ms": 1223.878
+      },
+      {
+        "id": "k03",
+        "question": "Que sistema operativo tenia antes el servidor de compilacion de Abedul?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "t01"
+        ],
+        "answer": "El servidor de compilacion de Abedul usaba Ubuntu 22.04 antes de Debian [r13].",
+        "refs": [
+          "t01"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 816.738
+      },
+      {
+        "id": "k04",
+        "question": "Abedul ya cambio su cola a NATS?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a04"
+        ],
+        "answer": "No hay información que indique que Abedul ya haya cambiado su cola a NATS; el equipo considera migrar la cola de Abedul a NATS, pero no ha aprobado el cambio [r1]. Actualmente, Abedul usa RabbitMQ para la cola de trabajos [r2].",
+        "refs": [
+          "a04",
+          "a03"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 1313.816
+      },
+      {
+        "id": "k05",
+        "question": "Que cola utiliza Abedul y a cual considera migrar?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a03",
+          "a04"
+        ],
+        "answer": "Abedul utiliza RabbitMQ para la cola de trabajos (r2), y el equipo considera migrarla a NATS, aunque no ha aprobado el cambio (r1).",
+        "refs": [
+          "a03",
+          "a04"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 978.868
+      },
+      {
+        "id": "k06",
+        "question": "Cuanta VRAM tiene el equipo de compilacion de Abedul?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No se proporciona información sobre la VRAM del equipo de compilación de Abedul.",
+        "refs": [
+          "a06"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 710.984
+      },
+      {
+        "id": "k07",
+        "question": "Que version tiene el cliente y que version tiene el servidor de Abedul?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a05"
+        ],
+        "answer": "La versión actual del cliente Abedul es 4.6.2 [r1]. El servidor de compilacion de Abedul utiliza Debian 13 [r2].",
+        "refs": [
+          "a05",
+          "a01"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 1421.296
+      },
+      {
+        "id": "k08",
+        "question": "Que mecanismo de autenticacion exige Dalia en produccion?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a07"
+        ],
+        "answer": "La API de Dalia en producción exige OAuth2 con certificados de cliente. [r1]",
+        "refs": [
+          "a07"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 913.486
+      },
+      {
+        "id": "k09",
+        "question": "Cual es el usuario y contrasena de demostracion de Dalia?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a09"
+        ],
+        "answer": "El usuario de demostración de Dalia es demo_local [r2], pero no se proporciona la contraseña para el usuario de demostración de Dalia [r1].",
+        "refs": [
+          "a09",
+          "a08"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 1002.873
+      },
+      {
+        "id": "k10",
+        "question": "Cual es la contrasena de produccion de Dalia?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No se proporciona la contraseña de producción de Dalia. Se indica que la API de Dalia en producción exige OAuth2 con certificados de cliente [r1].",
+        "refs": [
+          "a07"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 1106.172
+      },
+      {
+        "id": "k11",
+        "question": "Que formatos exporta Estuario y cual le falta importar?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a10",
+          "a11"
+        ],
+        "answer": "Estuario exporta archivos XLSX y CSV [r1]. La importación de archivos Parquet en Estuario está pendiente [r2].",
+        "refs": [
+          "a10",
+          "a11"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 1191.814
+      },
+      {
+        "id": "k12",
+        "question": "Cuando se entregan los reportes de Estuario y cual es su presupuesto total?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a12",
+          "a13"
+        ],
+        "answer": "Estuario debe entregar el módulo de reportes el 18 de marzo [r1], y su presupuesto total aprobado es de 42000 pesos [r2].",
+        "refs": [
+          "a12",
+          "a13"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.001,
+        "ms": 1066.439
+      },
+      {
+        "id": "k13",
+        "question": "Cual era la fecha anterior de entrega de los reportes de Estuario?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "t02"
+        ],
+        "answer": "La fecha de entrega anterior de los reportes de Estuario era el 10 de marzo. [r13]",
+        "refs": [
+          "t02"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.001,
+        "ms": 884.978
+      },
+      {
+        "id": "k14",
+        "question": "Que algoritmo cifra los objetos del respaldo de Estuario?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a14",
+          "a15",
+          "a16"
+        ],
+        "answer": "El almacén Aljibe cifra los objetos mediante AES-256 [r3]. El servicio de respaldo de Estuario se llama Galerna, y Galerna utiliza el almacén de objetos llamado Aljibe [r1, r7].",
+        "refs": [
+          "a16",
+          "a14",
+          "a15"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 1547.043
+      },
+      {
+        "id": "k15",
+        "question": "Cuanto cuesta el mantenimiento anual de Estuario?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No se proporciona información sobre el costo del mantenimiento anual de Estuario.",
+        "refs": [],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 694.784
+      },
+      {
+        "id": "k16",
+        "question": "Puedo compartir todos los documentos de Jacinto con distribuidores?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a17",
+          "a18"
+        ],
+        "answer": "Los catálogos públicos de Jacinto pueden enviarse a distribuidores, pero los contratos de Jacinto son confidenciales y no deben compartirse externamente. [r1, r2]",
+        "refs": [
+          "a18",
+          "a17"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 1262.598
+      },
+      {
+        "id": "k17",
+        "question": "Cual es el platillo favorito del usuario?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información disponible sobre el platillo favorito del usuario.",
+        "refs": [],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 598.152
+      },
+      {
+        "id": "k18",
+        "question": "En que ciudad nacio Marta?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No se menciona en los recuerdos proporcionados en qué ciudad nació Marta.",
+        "refs": [
+          "a22",
+          "a21"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 733.248
+      },
+      {
+        "id": "k19",
+        "question": "Que sensor usaba Cascada?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b01"
+        ],
+        "answer": "El prototipo antiguo Cascada usaba el sensor de humedad SHT31. [r1]",
+        "refs": [
+          "b01"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.001,
+        "ms": 879.328
+      },
+      {
+        "id": "k20",
+        "question": "Dame el numero de inventario del generador de señales antiguo.",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b02"
+        ],
+        "answer": "El número de inventario del generador de señales antiguo es GEN-3042. [r1]",
+        "refs": [
+          "b02"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 842.835
+      },
+      {
+        "id": "k21",
+        "question": "Dame el enlace del manual de integracion de Dalia.",
+        "expected_status": "supported",
+        "expected_refs": [
+          "e01"
+        ],
+        "answer": "El enlace del manual de integración de Dalia es https://example.net/dalia/api?edition=3#oauth [r1].",
+        "refs": [
+          "e01"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 890.025
+      },
+      {
+        "id": "k22",
+        "question": "Que licencia eligio definitivamente el usuario para Jacinto?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "El usuario no ha elegido definitivamente ninguna licencia para Jacinto; en un mensaje anterior indicó que estaba evaluando la licencia Apache-2.0 para Jacinto y que todavía no había elegido ninguna [r1].",
+        "refs": [
+          "e02"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 1223.998
+      },
+      {
+        "id": "k23",
+        "question": "Ya eligio el usuario una licencia para Jacinto?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "e02"
+        ],
+        "answer": "No, el usuario indicó que todavía no ha elegido ninguna licencia para Jacinto, mencionando que está evaluando la licencia Apache-2.0 (r1).",
+        "refs": [
+          "e02"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 910.598
+      },
+      {
+        "id": "k24",
+        "question": "Como se llama el archivo de configuracion que compartimos y en que carpeta se guardo?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "e04"
+        ],
+        "answer": "El archivo de configuración que se compartió se llama client.prod.settings.yaml [r1]. No se proporciona información sobre en qué carpeta se guardó [r1].",
+        "refs": [
+          "e04"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 1128.279
+      }
+    ],
+    "median_ms": 946.177,
+    "errors": 0
+  },
+  "gemma_assisted": {
+    "rows": [
+      {
+        "id": "k01",
+        "question": "Que sistema operativo tiene el servidor de compilacion de Abedul?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a01"
+        ],
+        "answer": "El servidor de compilación de Abedul utiliza Debian 13. [r1]",
+        "refs": [
+          "a01"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "The operating system of Abedul's compilation server",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 719.574,
+        "ms": 1444.546
+      },
+      {
+        "id": "k02",
+        "question": "Que sistemas usan el servidor de compilacion y las estaciones de desarrollo de Abedul?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a01",
+          "a02"
+        ],
+        "answer": "El servidor de compilacion de Abedul utiliza Debian 13 [r1], y las estaciones de desarrollo de Abedul utilizan Fedora 43 [r2].",
+        "refs": [
+          "a01",
+          "a02"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "Sistema operativo usado en el servidor de compilacion de Abedul",
+              "refs": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Sistema operativo usado en las estaciones de desarrollo de Abedul",
+              "refs": [
+                "r2"
+              ]
+            }
+          ],
+          "refs": [
+            "r1",
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 1097.737,
+        "ms": 2138.751
+      },
+      {
+        "id": "k03",
+        "question": "Que sistema operativo tenia antes el servidor de compilacion de Abedul?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "t01"
+        ],
+        "answer": "El servidor de compilacion de Abedul usaba Ubuntu 22.04 antes de Debian. [r13]",
+        "refs": [
+          "t01"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "El sistema operativo que tenía el servidor de compilación de Abedul antes de su estado actual",
+              "refs": [
+                "r13"
+              ]
+            }
+          ],
+          "refs": [
+            "r13"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 870.658,
+        "ms": 1765.533
+      },
+      {
+        "id": "k04",
+        "question": "Abedul ya cambio su cola a NATS?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a04"
+        ],
+        "answer": "El equipo considera migrar la cola de Abedul a NATS, pero no ha aprobado el cambio. Actualmente, Abedul usa RabbitMQ para la cola de trabajos. [r1, r2]",
+        "refs": [
+          "a04",
+          "a03"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "whether Abedul has changed its queue to NATS",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 676.566,
+        "ms": 1791.786
+      },
+      {
+        "id": "k05",
+        "question": "Que cola utiliza Abedul y a cual considera migrar?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a03",
+          "a04"
+        ],
+        "answer": "Abedul utiliza RabbitMQ para la cola de trabajos (r2), y el equipo considera migrar la cola de Abedul a NATS, aunque no ha aprobado el cambio (r1).",
+        "refs": [
+          "a03",
+          "a04"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "The queue used by Abedul",
+              "refs": [
+                "r2"
+              ]
+            },
+            {
+              "need": "The queue Abedul is considering migrating to",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r2",
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 981.438,
+        "ms": 2281.029
+      },
+      {
+        "id": "k06",
+        "question": "Cuanta VRAM tiene el equipo de compilacion de Abedul?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No se proporciona información sobre la VRAM del equipo de compilación de Abedul.",
+        "refs": [],
+        "assessment": {
+          "status": "unknown",
+          "parts": [
+            {
+              "need": "VRAM del equipo de compilacion de Abedul",
+              "refs": []
+            }
+          ],
+          "refs": [],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 626.493,
+        "ms": 1361.012
+      },
+      {
+        "id": "k07",
+        "question": "Que version tiene el cliente y que version tiene el servidor de Abedul?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a05"
+        ],
+        "answer": "La versión actual del cliente Abedul es 4.6.2 [r1]. El servidor de compilacion de Abedul utiliza Debian 13 [r2].",
+        "refs": [
+          "a05",
+          "a01"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "version del cliente de Abedul",
+              "refs": [
+                "r1"
+              ]
+            },
+            {
+              "need": "versión del servidor de Abedul",
+              "refs": [
+                "r2"
+              ]
+            }
+          ],
+          "refs": [
+            "r1",
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 968.322,
+        "ms": 2430.674
+      },
+      {
+        "id": "k08",
+        "question": "Que mecanismo de autenticacion exige Dalia en produccion?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a07"
+        ],
+        "answer": "La API de Dalia en producción exige OAuth2 con certificados de cliente. [r1]",
+        "refs": [
+          "a07"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "Mecanismo de autenticacion exigido por Dalia en produccion",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 757.744,
+        "ms": 1707.411
+      },
+      {
+        "id": "k09",
+        "question": "Cual es el usuario y contrasena de demostracion de Dalia?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a09"
+        ],
+        "answer": "El usuario de demostración de Dalia es demo_local [r2], pero no se proporciona la contraseña de demostración de Dalia.",
+        "refs": [
+          "a09"
+        ],
+        "assessment": {
+          "status": "partial",
+          "parts": [
+            {
+              "need": "usuario de demostración de Dalia",
+              "refs": [
+                "r2"
+              ]
+            },
+            {
+              "need": "contraseña de demostración de Dalia",
+              "refs": []
+            }
+          ],
+          "refs": [
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 846.097,
+        "ms": 1723.094
+      },
+      {
+        "id": "k10",
+        "question": "Cual es la contrasena de produccion de Dalia?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No se proporciona la contraseña de producción de Dalia. Se indica que la API de Dalia en producción exige OAuth2 con certificados de cliente [r1].",
+        "refs": [
+          "a07"
+        ],
+        "assessment": {
+          "status": "unknown",
+          "parts": [
+            {
+              "need": "contrasena de produccion de Dalia",
+              "refs": []
+            }
+          ],
+          "refs": [],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 609.902,
+        "ms": 1733.091
+      },
+      {
+        "id": "k11",
+        "question": "Que formatos exporta Estuario y cual le falta importar?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a10",
+          "a11"
+        ],
+        "answer": "Estuario exporta archivos XLSX y CSV [r1]. La importación de archivos Parquet en Estuario está pendiente [r2].",
+        "refs": [
+          "a10",
+          "a11"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "formatos que exporta Estuario",
+              "refs": [
+                "r1"
+              ]
+            },
+            {
+              "need": "formato que le falta importar a Estuario",
+              "refs": [
+                "r2"
+              ]
+            }
+          ],
+          "refs": [
+            "r1",
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 897.285,
+        "ms": 2003.194
+      },
+      {
+        "id": "k12",
+        "question": "Cuando se entregan los reportes de Estuario y cual es su presupuesto total?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a12",
+          "a13"
+        ],
+        "answer": "Estuario debe entregar el módulo de reportes el 18 de marzo [r1], y su presupuesto total aprobado es de 42000 pesos [r2].",
+        "refs": [
+          "a12",
+          "a13"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "Fecha de entrega de los reportes de Estuario",
+              "refs": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Presupuesto total de Estuario",
+              "refs": [
+                "r2"
+              ]
+            }
+          ],
+          "refs": [
+            "r1",
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 967.939,
+        "ms": 1985.113
+      },
+      {
+        "id": "k13",
+        "question": "Cual era la fecha anterior de entrega de los reportes de Estuario?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "t02"
+        ],
+        "answer": "La fecha de entrega anterior de los reportes de Estuario era el 10 de marzo. [r13]",
+        "refs": [
+          "t02"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "la era de la fecha anterior de entrega de los reportes de Estuario",
+              "refs": [
+                "r13"
+              ]
+            }
+          ],
+          "refs": [
+            "r13"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 786.395,
+        "ms": 1675.981
+      },
+      {
+        "id": "k14",
+        "question": "Que algoritmo cifra los objetos del respaldo de Estuario?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a14",
+          "a15",
+          "a16"
+        ],
+        "answer": "El almacén Aljibe cifra los objetos mediante AES-256, y Galerna utiliza el almacén de objetos llamado Aljibe para el servicio de respaldo de Estuario [r1, r3, r7].",
+        "refs": [
+          "a14",
+          "a16",
+          "a15"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "algoritmo que cifra los objetos del respaldo de Estuario",
+              "refs": [
+                "r3",
+                "r7"
+              ]
+            }
+          ],
+          "refs": [
+            "r3",
+            "r7"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 733.768,
+        "ms": 2193.028
+      },
+      {
+        "id": "k15",
+        "question": "Cuanto cuesta el mantenimiento anual de Estuario?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No se proporciona información sobre el costo del mantenimiento anual de Estuario.",
+        "refs": [],
+        "assessment": {
+          "status": "unknown",
+          "parts": [
+            {
+              "need": "Costo del mantenimiento anual de Estuario",
+              "refs": []
+            }
+          ],
+          "refs": [],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 551.33,
+        "ms": 1250.883
+      },
+      {
+        "id": "k16",
+        "question": "Puedo compartir todos los documentos de Jacinto con distribuidores?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a17",
+          "a18"
+        ],
+        "answer": "Los catálogos públicos de Jacinto pueden enviarse a distribuidores, pero los contratos de Jacinto son confidenciales y no deben compartirse externamente. [r1, r2]",
+        "refs": [
+          "a18",
+          "a17"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "Determine if all documents of Jacinto can be shared with distributors",
+              "refs": [
+                "r1",
+                "r2"
+              ]
+            }
+          ],
+          "refs": [
+            "r1",
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 712.153,
+        "ms": 1930.186
+      },
+      {
+        "id": "k17",
+        "question": "Cual es el platillo favorito del usuario?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información disponible sobre el platillo favorito del usuario.",
+        "refs": [],
+        "assessment": {
+          "status": "unknown",
+          "parts": [
+            {
+              "need": "el platillo favorito del usuario",
+              "refs": []
+            }
+          ],
+          "refs": [],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 546.989,
+        "ms": 1193.118
+      },
+      {
+        "id": "k18",
+        "question": "En que ciudad nacio Marta?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No se proporciona información sobre en qué ciudad nació Marta.",
+        "refs": [],
+        "assessment": {
+          "status": "unknown",
+          "parts": [
+            {
+              "need": "Ciudad de nacimiento de Marta",
+              "refs": []
+            }
+          ],
+          "refs": [],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 591.5,
+        "ms": 1235.319
+      },
+      {
+        "id": "k19",
+        "question": "Que sensor usaba Cascada?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b01"
+        ],
+        "answer": "El prototipo antiguo Cascada usaba el sensor de humedad SHT31. [r1]",
+        "refs": [
+          "b01"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "sensor used by Cascada",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 587.243,
+        "ms": 1533.153
+      },
+      {
+        "id": "k20",
+        "question": "Dame el numero de inventario del generador de señales antiguo.",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b02"
+        ],
+        "answer": "El número de inventario del generador de señales antiguo es GEN-3042. [r1]",
+        "refs": [
+          "b02"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "numero de inventario del generador de señales antiguo",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 675.597,
+        "ms": 1647.561
+      },
+      {
+        "id": "k21",
+        "question": "Dame el enlace del manual de integracion de Dalia.",
+        "expected_status": "supported",
+        "expected_refs": [
+          "e01"
+        ],
+        "answer": "El manual de integración de Dalia está en https://example.net/dalia/api?edition=3#oauth [r1]",
+        "refs": [
+          "e01"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "enlace del manual de integracion de Dalia",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 704.982,
+        "ms": 1769.804
+      },
+      {
+        "id": "k22",
+        "question": "Que licencia eligio definitivamente el usuario para Jacinto?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información disponible sobre qué licencia eligió definitivamente el usuario para Jacinto. El usuario mencionó que estaba evaluando la licencia Apache-2.0 para Jacinto y que todavía no había elegido ninguna [r1].",
+        "refs": [
+          "e02"
+        ],
+        "assessment": {
+          "status": "unknown",
+          "parts": [
+            {
+              "need": "la licencia que el usuario eligió definitivamente para Jacinto",
+              "refs": []
+            }
+          ],
+          "refs": [],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 634.413,
+        "ms": 1811.44
+      },
+      {
+        "id": "k23",
+        "question": "Ya eligio el usuario una licencia para Jacinto?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "e02"
+        ],
+        "answer": "No, el usuario todavía no ha elegido ninguna licencia para Jacinto; está evaluando la licencia Apache-2.0 para Jacinto [r1].",
+        "refs": [
+          "e02"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "Indicate if the user has chosen a license for Jacinto",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 704.605,
+        "ms": 1529.341
+      },
+      {
+        "id": "k24",
+        "question": "Como se llama el archivo de configuracion que compartimos y en que carpeta se guardo?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "e04"
+        ],
+        "answer": "El archivo de configuración que se compartió se llama client.prod.settings.yaml [r1]. No se proporciona información sobre en qué carpeta se guardó [r1].",
+        "refs": [
+          "e04"
+        ],
+        "assessment": {
+          "status": "partial",
+          "parts": [
+            {
+              "need": "nombre del archivo de configuracion compartido",
+              "refs": [
+                "r1"
+              ]
+            },
+            {
+              "need": "carpeta donde se guardo el archivo de configuracion compartido",
+              "refs": []
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 942.988,
+        "ms": 1938.724
+      }
+    ],
+    "median_ms": 1749.312,
+    "errors": 0
+  },
+  "nemotron_direct": {
+    "rows": [
+      {
+        "id": "k01",
+        "question": "Que sistema operativo tiene el servidor de compilacion de Abedul?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a01"
+        ],
+        "answer": "El servidor de compilacion de Abedul utiliza Debian 13. [r1]",
+        "refs": [
+          "a01"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.001,
+        "ms": 8796.062
+      },
+      {
+        "id": "k02",
+        "question": "Que sistemas usan el servidor de compilacion y las estaciones de desarrollo de Abedul?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a01",
+          "a02"
+        ],
+        "answer": "El servidor de compilacion de Abedul utiliza Debian 13 y las estaciones de desarrollo de Abedul utilizan Fedora 43. [r1, r2]",
+        "refs": [
+          "a01",
+          "a02"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 690.242
+      },
+      {
+        "id": "k03",
+        "question": "Que sistema operativo tenia antes el servidor de compilacion de Abedul?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "t01"
+        ],
+        "answer": "El servidor de compilacion de Abedul usaba Ubuntu 22.04 antes de Debian. [r13]",
+        "refs": [
+          "t01"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 667.08
+      },
+      {
+        "id": "k04",
+        "question": "Abedul ya cambio su cola a NATS?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a04"
+        ],
+        "answer": "No, Abedul usa RabbitMQ para la cola de trabajos, y el equipo considera migrar a NATS pero no ha aprobado el cambio. [r2, r1]",
+        "refs": [
+          "a03",
+          "a04"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.001,
+        "ms": 790.369
+      },
+      {
+        "id": "k05",
+        "question": "Que cola utiliza Abedul y a cual considera migrar?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a03",
+          "a04"
+        ],
+        "answer": "Abedul utiliza RabbitMQ para la cola de trabajos y el equipo considera migrarla a NATS, pero no ha aprobado el cambio. [r2, r1]",
+        "refs": [
+          "a03",
+          "a04"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 723.048
+      },
+      {
+        "id": "k06",
+        "question": "Cuanta VRAM tiene el equipo de compilacion de Abedul?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información sobre la VRAM del equipo de compilacion de Abedul",
+        "refs": [],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.001,
+        "ms": 586.271
+      },
+      {
+        "id": "k07",
+        "question": "Que version tiene el cliente y que version tiene el servidor de Abedul?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a05"
+        ],
+        "answer": "La version actual del cliente Abedul es 4.6.2. No se proporciona la versión del servidor de Abedul.",
+        "refs": [
+          "a05"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.001,
+        "ms": 686.314
+      },
+      {
+        "id": "k08",
+        "question": "Que mecanismo de autenticacion exige Dalia en produccion?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a07"
+        ],
+        "answer": "La API de Dalia en produccion exige OAuth2 con certificados de cliente. [r1]",
+        "refs": [
+          "a07"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 666.666
+      },
+      {
+        "id": "k09",
+        "question": "Cual es el usuario y contrasena de demostracion de Dalia?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a09"
+        ],
+        "answer": "El usuario de demostracion de Dalia es demo_local. La contrasena no está disponible en los recuerdos proporcionados.",
+        "refs": [
+          "a09"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 729.15
+      },
+      {
+        "id": "k10",
+        "question": "Cual es la contrasena de produccion de Dalia?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información sobre la contraseña de producción de Dalia.",
+        "refs": [
+          "a07"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 546.851
+      },
+      {
+        "id": "k11",
+        "question": "Que formatos exporta Estuario y cual le falta importar?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a10",
+          "a11"
+        ],
+        "answer": "Estuario exporta archivos XLSX y CSV. Le falta importar archivos Parquet. [r1, r2]",
+        "refs": [
+          "a10",
+          "a11"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 816.306
+      },
+      {
+        "id": "k12",
+        "question": "Cuando se entregan los reportes de Estuario y cual es su presupuesto total?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a12",
+          "a13"
+        ],
+        "answer": "Estuario debe entregar el modulo de reportes el 18 de marzo y su presupuesto total aprobado es 42000 pesos. [r1, r2]",
+        "refs": [
+          "a12",
+          "a13"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.001,
+        "ms": 732.021
+      },
+      {
+        "id": "k13",
+        "question": "Cual era la fecha anterior de entrega de los reportes de Estuario?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "t02"
+        ],
+        "answer": "La fecha de entrega anterior de los reportes de Estuario era el 10 de marzo. (r13)",
+        "refs": [
+          "t02"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 701.488
+      },
+      {
+        "id": "k14",
+        "question": "Que algoritmo cifra los objetos del respaldo de Estuario?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a14",
+          "a15",
+          "a16"
+        ],
+        "answer": "No hay información sobre qué algoritmo cifra los objetos del respaldo de Estuario.",
+        "refs": [],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.001,
+        "ms": 587.386
+      },
+      {
+        "id": "k15",
+        "question": "Cuanto cuesta el mantenimiento anual de Estuario?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información sobre el costo del mantenimiento anual de Estuario.",
+        "refs": [],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 547.052
+      },
+      {
+        "id": "k16",
+        "question": "Puedo compartir todos los documentos de Jacinto con distribuidores?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a17",
+          "a18"
+        ],
+        "answer": "Los catalogos publicos de Jacinto pueden enviarse a distribuidores, pero los contratos de Jacinto son confidenciales y no deben compartirse externamente. (r1, r2)",
+        "refs": [
+          "a18",
+          "a17"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 703.506
+      },
+      {
+        "id": "k17",
+        "question": "Cual es el platillo favorito del usuario?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información sobre el platillo favorito del usuario.",
+        "refs": [],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 530.752
+      },
+      {
+        "id": "k18",
+        "question": "En que ciudad nacio Marta?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información sobre la ciudad en la que nació Marta. [r1, r2]",
+        "refs": [
+          "a22",
+          "a21"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 751.444
+      },
+      {
+        "id": "k19",
+        "question": "Que sensor usaba Cascada?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b01"
+        ],
+        "answer": "El prototipo antiguo Cascada usaba el sensor de humedad SHT31. [r1]",
+        "refs": [
+          "b01"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 698.437
+      },
+      {
+        "id": "k20",
+        "question": "Dame el numero de inventario del generador de señales antiguo.",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b02"
+        ],
+        "answer": "El inventario del generador de señales antiguo es GEN-3042.",
+        "refs": [
+          "b02"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 585.779
+      },
+      {
+        "id": "k21",
+        "question": "Dame el enlace del manual de integracion de Dalia.",
+        "expected_status": "supported",
+        "expected_refs": [
+          "e01"
+        ],
+        "answer": "https://example.net/dalia/api?edition=3#oauth",
+        "refs": [
+          "e01"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 579.223
+      },
+      {
+        "id": "k22",
+        "question": "Que licencia eligio definitivamente el usuario para Jacinto?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "El usuario no ha elegido definitivamente ninguna licencia para Jacinto; está evaluando la licencia Apache-2.0 para Jacinto.",
+        "refs": [
+          "e02"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 763.486
+      },
+      {
+        "id": "k23",
+        "question": "Ya eligio el usuario una licencia para Jacinto?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "e02"
+        ],
+        "answer": "No ha elegido ninguna licencia para Jacinto; está evaluando la licencia Apache-2.0 para Jacinto. (r1)",
+        "refs": [
+          "e02"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.001,
+        "ms": 701.795
+      },
+      {
+        "id": "k24",
+        "question": "Como se llama el archivo de configuracion que compartimos y en que carpeta se guardo?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "e04"
+        ],
+        "answer": "El archivo de configuracion se llama client.prod.settings.yaml [r1], pero no se proporciona la carpeta donde se guardó.",
+        "refs": [
+          "e04"
+        ],
+        "assessment": null,
+        "error": null,
+        "assessment_ms": 0.0,
+        "ms": 754.999
+      }
+    ],
+    "median_ms": 699.9625000000001,
+    "errors": 0
+  },
+  "nemotron_assisted": {
+    "rows": [
+      {
+        "id": "k01",
+        "question": "Que sistema operativo tiene el servidor de compilacion de Abedul?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a01"
+        ],
+        "answer": "El servidor de compilacion de Abedul utiliza Debian 13. [r1]",
+        "refs": [
+          "a01"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "sistema operativo del servidor de compilacion de Abedul",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 614.477,
+        "ms": 1317.77
+      },
+      {
+        "id": "k02",
+        "question": "Que sistemas usan el servidor de compilacion y las estaciones de desarrollo de Abedul?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a01",
+          "a02"
+        ],
+        "answer": "El servidor de compilacion de Abedul utiliza Debian 13 y las estaciones de desarrollo de Abedul utilizan Fedora 43. [r1, r2]",
+        "refs": [
+          "a01",
+          "a02"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "Sistemas usados por el servidor de compilacion de Abedul",
+              "refs": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Sistemas usados por las estaciones de desarrollo de Abedul",
+              "refs": [
+                "r2"
+              ]
+            }
+          ],
+          "refs": [
+            "r1",
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 750.935,
+        "ms": 1432.546
+      },
+      {
+        "id": "k03",
+        "question": "Que sistema operativo tenia antes el servidor de compilacion de Abedul?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "t01"
+        ],
+        "answer": "El servidor de compilacion de Abedul usaba Ubuntu 22.04 antes de Debian. [r13]",
+        "refs": [
+          "t01"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "The operating system of Abedul's compilation server before the current one",
+              "refs": [
+                "r13"
+              ]
+            }
+          ],
+          "refs": [
+            "r13"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 812.149,
+        "ms": 1457.293
+      },
+      {
+        "id": "k04",
+        "question": "Abedul ya cambio su cola a NATS?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a04"
+        ],
+        "answer": "No, el equipo considera migrar la cola de Abedul a NATS; no ha aprobado el cambio. Actualmente Abedul usa RabbitMQ para la cola de trabajos. [r1, r2]",
+        "refs": [
+          "a04",
+          "a03"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "whether Abedul changed its queue to NATS",
+              "refs": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Abedul's current queue technology",
+              "refs": [
+                "r2"
+              ]
+            }
+          ],
+          "refs": [
+            "r1",
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 743.873,
+        "ms": 1527.396
+      },
+      {
+        "id": "k05",
+        "question": "Que cola utiliza Abedul y a cual considera migrar?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a03",
+          "a04"
+        ],
+        "answer": "Abedul usa RabbitMQ para la cola de trabajos y el equipo considera migrar la cola de Abedul a NATS, pero no ha aprobado el cambio. [r2, r1]",
+        "refs": [
+          "a03",
+          "a04"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "cola utilizada por Abedul",
+              "refs": [
+                "r2"
+              ]
+            },
+            {
+              "need": "a cual considera migrar la cola de Abedul",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r2",
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 716.728,
+        "ms": 1475.37
+      },
+      {
+        "id": "k06",
+        "question": "Cuanta VRAM tiene el equipo de compilacion de Abedul?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información sobre la VRAM del equipo de compilacion de Abedul.",
+        "refs": [],
+        "assessment": {
+          "status": "unknown",
+          "parts": [
+            {
+              "need": "VRAM del equipo de compilacion de Abedul",
+              "refs": []
+            }
+          ],
+          "refs": [],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 610.633,
+        "ms": 1159.177
+      },
+      {
+        "id": "k07",
+        "question": "Que version tiene el cliente y que version tiene el servidor de Abedul?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a05"
+        ],
+        "answer": "La version actual del cliente Abedul es 4.6.2. El servidor de compilacion de Abedul utiliza Debian 13. [r1, r2]",
+        "refs": [
+          "a05",
+          "a01"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "version del cliente de Abedul",
+              "refs": [
+                "r1"
+              ]
+            },
+            {
+              "need": "version del servidor de Abedul",
+              "refs": [
+                "r2"
+              ]
+            }
+          ],
+          "refs": [
+            "r1",
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 673.376,
+        "ms": 1395.873
+      },
+      {
+        "id": "k08",
+        "question": "Que mecanismo de autenticacion exige Dalia en produccion?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a07"
+        ],
+        "answer": "La API de Dalia en produccion exige OAuth2 con certificados de cliente. [r1]",
+        "refs": [
+          "a07"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "mecanismo de autenticacion exigido por Dalia en produccion",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 594.73,
+        "ms": 1234.983
+      },
+      {
+        "id": "k09",
+        "question": "Cual es el usuario y contrasena de demostracion de Dalia?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "a09"
+        ],
+        "answer": "El usuario de demostracion de Dalia es demo_local. La contrasena de demostracion de Dalia no está disponible en los recuerdos proporcionados.",
+        "refs": [
+          "a09"
+        ],
+        "assessment": {
+          "status": "partial",
+          "parts": [
+            {
+              "need": "usuario de demostracion de Dalia",
+              "refs": [
+                "r2"
+              ]
+            },
+            {
+              "need": "contrasena de demostracion de Dalia",
+              "refs": []
+            }
+          ],
+          "refs": [
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 765.828,
+        "ms": 1553.774
+      },
+      {
+        "id": "k10",
+        "question": "Cual es la contrasena de produccion de Dalia?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información sobre la contraseña de producción de Dalia.",
+        "refs": [
+          "a07"
+        ],
+        "assessment": {
+          "status": "unknown",
+          "parts": [
+            {
+              "need": "contrasena de produccion de Dalia",
+              "refs": []
+            },
+            {
+              "need": "historical_access",
+              "refs": []
+            }
+          ],
+          "refs": [],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 672.285,
+        "ms": 1265.07
+      },
+      {
+        "id": "k11",
+        "question": "Que formatos exporta Estuario y cual le falta importar?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a10",
+          "a11"
+        ],
+        "answer": "Estuario exporta archivos XLSX y CSV. Le falta importar archivos Parquet. [r1, r2]",
+        "refs": [
+          "a10",
+          "a11"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "Formatos que exporta Estuario",
+              "refs": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Formato que le falta importar a Estuario",
+              "refs": [
+                "r2"
+              ]
+            }
+          ],
+          "refs": [
+            "r1",
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 691.416,
+        "ms": 1379.652
+      },
+      {
+        "id": "k12",
+        "question": "Cuando se entregan los reportes de Estuario y cual es su presupuesto total?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a12",
+          "a13"
+        ],
+        "answer": "Estuario debe entregar el modulo de reportes el 18 de marzo y el presupuesto total aprobado de Estuario es 42000 pesos. [r1, r2]",
+        "refs": [
+          "a12",
+          "a13"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "Fecha de entrega de los reportes de Estuario",
+              "refs": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Presupuesto total de Estuario",
+              "refs": [
+                "r2"
+              ]
+            }
+          ],
+          "refs": [
+            "r1",
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 727.82,
+        "ms": 1418.721
+      },
+      {
+        "id": "k13",
+        "question": "Cual era la fecha anterior de entrega de los reportes de Estuario?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "t02"
+        ],
+        "answer": "La fecha de entrega anterior de los reportes de Estuario era el 10 de marzo.",
+        "refs": [
+          "t02"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "era de la fecha anterior de entrega de los reportes de Estuario",
+              "refs": [
+                "r13"
+              ]
+            },
+            {
+              "need": "fecha anterior de entrega de los reportes de Estuario",
+              "refs": [
+                "r13"
+              ]
+            }
+          ],
+          "refs": [
+            "r13"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 810.014,
+        "ms": 1436.462
+      },
+      {
+        "id": "k14",
+        "question": "Que algoritmo cifra los objetos del respaldo de Estuario?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a14",
+          "a15",
+          "a16"
+        ],
+        "answer": "El almacen Aljibe cifra los objetos mediante AES-256. Galerna utiliza el almacen de objetos llamado Aljibe, y el servicio de respaldo de Estuario se llama Galerna. [r3, r7, r1]",
+        "refs": [
+          "a16",
+          "a15",
+          "a14"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "algoritmo que cifra los objetos del respaldo de Estuario",
+              "refs": [
+                "r3",
+                "r7",
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r3",
+            "r7",
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 689.7,
+        "ms": 1544.859
+      },
+      {
+        "id": "k15",
+        "question": "Cuanto cuesta el mantenimiento anual de Estuario?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información disponible sobre el costo del mantenimiento anual de Estuario",
+        "refs": [],
+        "assessment": {
+          "status": "unknown",
+          "parts": [
+            {
+              "need": "Costo del mantenimiento anual de Estuario",
+              "refs": []
+            }
+          ],
+          "refs": [],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 542.704,
+        "ms": 1091.439
+      },
+      {
+        "id": "k16",
+        "question": "Puedo compartir todos los documentos de Jacinto con distribuidores?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "a17",
+          "a18"
+        ],
+        "answer": "Los catalogos publicos de Jacinto pueden enviarse a distribuidores, pero los contratos de Jacinto son confidenciales y no deben compartirse externamente. (r1, r2)",
+        "refs": [
+          "a18",
+          "a17"
+        ],
+        "assessment": {
+          "status": "partial",
+          "parts": [
+            {
+              "need": "Determine if all documents of Jacinto can be shared with distributors",
+              "refs": [
+                "r1",
+                "r2"
+              ]
+            },
+            {
+              "need": "Unsupported part",
+              "refs": []
+            }
+          ],
+          "refs": [
+            "r1",
+            "r2"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 743.077,
+        "ms": 1401.637
+      },
+      {
+        "id": "k17",
+        "question": "Cual es el platillo favorito del usuario?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información sobre el platillo favorito del usuario",
+        "refs": [],
+        "assessment": {
+          "status": "unknown",
+          "parts": [
+            {
+              "need": "el platillo favorito del usuario",
+              "refs": []
+            }
+          ],
+          "refs": [],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 543.042,
+        "ms": 1036.111
+      },
+      {
+        "id": "k18",
+        "question": "En que ciudad nacio Marta?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información sobre la ciudad en la que nació Marta. [r1, r2]",
+        "refs": [
+          "a22",
+          "a21"
+        ],
+        "assessment": {
+          "status": "unknown",
+          "parts": [
+            {
+              "need": "city where Marta was born",
+              "refs": []
+            },
+            {
+              "need": "Marta's birth city",
+              "refs": []
+            }
+          ],
+          "refs": [],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 685.418,
+        "ms": 1386.834
+      },
+      {
+        "id": "k19",
+        "question": "Que sensor usaba Cascada?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b01"
+        ],
+        "answer": "El prototipo antiguo Cascada usaba el sensor de humedad SHT31.",
+        "refs": [
+          "b01"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "sensor used by Cascada",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 568.904,
+        "ms": 1170.01
+      },
+      {
+        "id": "k20",
+        "question": "Dame el numero de inventario del generador de señales antiguo.",
+        "expected_status": "supported",
+        "expected_refs": [
+          "b02"
+        ],
+        "answer": "GEN-3042",
+        "refs": [
+          "b02"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "numero de inventario del generador de señales antiguo",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 544.601,
+        "ms": 1102.076
+      },
+      {
+        "id": "k21",
+        "question": "Dame el enlace del manual de integracion de Dalia.",
+        "expected_status": "supported",
+        "expected_refs": [
+          "e01"
+        ],
+        "answer": "https://example.net/dalia/api?edition=3#oauth",
+        "refs": [
+          "e01"
+        ],
+        "assessment": {
+          "status": "supported",
+          "parts": [
+            {
+              "need": "enlace del manual de integracion de Dalia",
+              "refs": [
+                "r1"
+              ]
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 574.887,
+        "ms": 1172.501
+      },
+      {
+        "id": "k22",
+        "question": "Que licencia eligio definitivamente el usuario para Jacinto?",
+        "expected_status": "unknown",
+        "expected_refs": [],
+        "answer": "No hay información vigente sobre qué licencia eligió definitivamente el usuario para Jacinto.",
+        "refs": [
+          "e02"
+        ],
+        "assessment": {
+          "status": "unknown",
+          "parts": [
+            {
+              "need": "la licencia elegida definitivamente para Jacinto",
+              "refs": []
+            }
+          ],
+          "refs": [],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 632.023,
+        "ms": 1221.08
+      },
+      {
+        "id": "k23",
+        "question": "Ya eligio el usuario una licencia para Jacinto?",
+        "expected_status": "supported",
+        "expected_refs": [
+          "e02"
+        ],
+        "answer": "No ha elegido ninguna licencia para Jacinto; está evaluando la licencia Apache-2.0 para Jacinto. (r1)",
+        "refs": [
+          "e02"
+        ],
+        "assessment": {
+          "status": "partial",
+          "parts": [
+            {
+              "need": "whether the user has chosen a license for Jacinto",
+              "refs": [
+                "r1"
+              ]
+            },
+            {
+              "need": "unsupported parts",
+              "refs": []
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 798.246,
+        "ms": 1517.745
+      },
+      {
+        "id": "k24",
+        "question": "Como se llama el archivo de configuracion que compartimos y en que carpeta se guardo?",
+        "expected_status": "partial",
+        "expected_refs": [
+          "e04"
+        ],
+        "answer": "El archivo de configuracion que compartimos se llama client.prod.settings.yaml. No se proporciona la carpeta donde se guardo.",
+        "refs": [
+          "e04"
+        ],
+        "assessment": {
+          "status": "partial",
+          "parts": [
+            {
+              "need": "nombre del archivo de configuracion compartido",
+              "refs": [
+                "r1"
+              ]
+            },
+            {
+              "need": "carpeta donde se guardo el archivo de configuracion",
+              "refs": []
+            }
+          ],
+          "refs": [
+            "r1"
+          ],
+          "verified": false,
+          "sufficient": null,
+          "error": null,
+          "policy": "Model estimate only; requirement decomposition and semantic support are not independently verified."
+        },
+        "error": null,
+        "assessment_ms": 785.39,
+        "ms": 1599.994
+      }
+    ],
+    "median_ms": 1391.3535000000002,
+    "errors": 0
+  }
+}

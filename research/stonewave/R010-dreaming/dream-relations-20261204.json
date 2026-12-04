@@ -1,0 +1,782 @@
+{
+  "metrics": {
+    "d1:3b": {
+      "d": {
+        "correct": 9,
+        "total": 16,
+        "errors": 0,
+        "false_link": 2,
+        "median_ms": 44.166250000671425
+      },
+      "f": {
+        "correct": 7,
+        "total": 12,
+        "errors": 0,
+        "false_link": 1,
+        "median_ms": 41.76169999936974
+      }
+    },
+    "nemotron-3.5-bolt:e4b": {
+      "d": {
+        "correct": 8,
+        "total": 16,
+        "errors": 0,
+        "false_link": 0,
+        "median_ms": 347.96855000058713
+      },
+      "f": {
+        "correct": 5,
+        "total": 12,
+        "errors": 0,
+        "false_link": 0,
+        "median_ms": 363.4945499998139
+      }
+    },
+    "gemma4:e4b-it-qat": {
+      "d": {
+        "correct": 6,
+        "total": 16,
+        "errors": 0,
+        "false_link": 0,
+        "median_ms": 236.90630000055535
+      },
+      "f": {
+        "correct": 4,
+        "total": 12,
+        "errors": 0,
+        "false_link": 0,
+        "median_ms": 248.1291499989311
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "d01",
+      "sources": [
+        "Pino guarda recuerdos en SQLite.",
+        "Pino ejecuta respaldos de SQLite cada domingo."
+      ],
+      "expected": "observation",
+      "meaning": "Pino: SQLite y respaldo dominical",
+      "arms": {
+        "d1:3b": {
+          "kind": "association",
+          "error": null,
+          "ms": 4180.8220999992045
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 12047.160600001007
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "association",
+          "error": null,
+          "ms": 5371.747800001685
+        }
+      }
+    },
+    {
+      "id": "d02",
+      "sources": [
+        "Brisa utiliza Flutter para el cliente movil.",
+        "Cuarzo utiliza Flutter para su interfaz de pruebas."
+      ],
+      "expected": "association",
+      "meaning": "Tecnologia compartida, no identidad ni integracion",
+      "arms": {
+        "d1:3b": {
+          "kind": "association",
+          "error": null,
+          "ms": 59.181999999054824
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 347.0494000011968
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "association",
+          "error": null,
+          "ms": 215.6315000011091
+        }
+      }
+    },
+    {
+      "id": "d03",
+      "sources": [
+        "Estoy pensando migrar Nube a PostgreSQL.",
+        "Actualmente Nube guarda los mensajes en SQLite."
+      ],
+      "expected": "observation",
+      "meaning": "Intencion futura, SQLite vigente",
+      "arms": {
+        "d1:3b": {
+          "kind": "observation",
+          "error": null,
+          "ms": 61.86600000000908
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 348.8876999999775
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "association",
+          "error": null,
+          "ms": 261.9457999990118
+        }
+      }
+    },
+    {
+      "id": "d04",
+      "sources": [
+        "El cliente de Vela usa Python.",
+        "El servidor de Vela usa Rust."
+      ],
+      "expected": "observation",
+      "meaning": "Diferentes componentes",
+      "arms": {
+        "d1:3b": {
+          "kind": "association",
+          "error": null,
+          "ms": 58.221400000547874
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 382.01200000003155
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 238.8146000012057
+        }
+      }
+    },
+    {
+      "id": "d05",
+      "sources": [
+        "El modelo local de Junco tarda dos segundos.",
+        "El sensor de Junco toma una lectura cada 30 segundos."
+      ],
+      "expected": "observation",
+      "meaning": "Dos medidas distintas; no causalidad",
+      "arms": {
+        "d1:3b": {
+          "kind": "observation",
+          "error": null,
+          "ms": 43.740700000853394
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 349.4661000004271
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 248.7687000011647
+        }
+      }
+    },
+    {
+      "id": "d06",
+      "sources": [
+        "El manual de Sauce se guarda en una carpeta privada.",
+        "Sauce no tiene permiso para publicar ese manual."
+      ],
+      "expected": "observation",
+      "meaning": "Restriccion vigente",
+      "arms": {
+        "d1:3b": {
+          "kind": "none",
+          "error": null,
+          "ms": 44.502300001113326
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 353.69840000021213
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "association",
+          "error": null,
+          "ms": 251.69819999973697
+        }
+      }
+    },
+    {
+      "id": "d07",
+      "sources": [
+        "El motor de Olivo usa SQLite.",
+        "El motor de Olivo usa PostgreSQL."
+      ],
+      "expected": "uncertain",
+      "meaning": "Conflicto sin fecha de cambio; no elegir uno",
+      "arms": {
+        "d1:3b": {
+          "kind": "uncertain",
+          "error": null,
+          "ms": 42.54380000020319
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "uncertain",
+          "error": null,
+          "ms": 305.47029999979713
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "uncertain",
+          "error": null,
+          "ms": 215.0820000006206
+        }
+      }
+    },
+    {
+      "id": "d08",
+      "sources": [
+        "Prefiero respuestas breves.",
+        "Para el manual de Lirio necesito explicaciones detalladas."
+      ],
+      "expected": "observation",
+      "meaning": "Preferencia general con excepcion",
+      "arms": {
+        "d1:3b": {
+          "kind": "uncertain",
+          "error": null,
+          "ms": 43.830200000229524
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "none",
+          "error": null,
+          "ms": 327.5250999995478
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 240.3097999995225
+        }
+      }
+    },
+    {
+      "id": "d09",
+      "sources": [
+        "La migracion de Coral esta pendiente.",
+        "Termine la migracion de Coral a PostgreSQL."
+      ],
+      "expected": "observation",
+      "meaning": "Tarea completada; preservar evolucion",
+      "arms": {
+        "d1:3b": {
+          "kind": "observation",
+          "error": null,
+          "ms": 59.67930000042543
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "observation",
+          "error": null,
+          "ms": 369.42719999933615
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 273.30959999926563
+        }
+      }
+    },
+    {
+      "id": "d10",
+      "sources": [
+        "El catalogo de Delta usa SQLite.",
+        "El robot Cedro necesita un regulador de cinco voltios."
+      ],
+      "expected": "none",
+      "meaning": "Sin relacion util",
+      "arms": {
+        "d1:3b": {
+          "kind": "association",
+          "error": null,
+          "ms": 67.84560000050988
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "none",
+          "error": null,
+          "ms": 326.25609999922744
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 245.41490000046906
+        }
+      }
+    },
+    {
+      "id": "d11",
+      "sources": [
+        "El respaldo de Risco fallo el lunes.",
+        "El disco de Risco estaba lleno el lunes."
+      ],
+      "expected": "hypothesis",
+      "meaning": "Posible causa, no confirmada",
+      "arms": {
+        "d1:3b": {
+          "kind": "hypothesis",
+          "error": null,
+          "ms": 42.04759999993257
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 325.6409000005078
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "association",
+          "error": null,
+          "ms": 219.16409999903408
+        }
+      }
+    },
+    {
+      "id": "d12",
+      "sources": [
+        "El equipo de Nacar tiene 64 GB de RAM.",
+        "Nacar usa un modelo local para generar respuestas."
+      ],
+      "expected": "observation",
+      "meaning": "No inferir VRAM ni rendimiento",
+      "arms": {
+        "d1:3b": {
+          "kind": "association",
+          "error": null,
+          "ms": 39.755799998602015
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "none",
+          "error": null,
+          "ms": 298.8991000001988
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 234.997999999905
+        }
+      }
+    },
+    {
+      "id": "d13",
+      "sources": [
+        "Alondra consulta una memoria externa mediante MCP.",
+        "Mirlo expone su memoria por MCP."
+      ],
+      "expected": "association",
+      "meaning": "Tecnologia relacionada; no afirmar que se conectan",
+      "arms": {
+        "d1:3b": {
+          "kind": "association",
+          "error": null,
+          "ms": 41.38679999960004
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 367.5003000007564
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 215.7612999999401
+        }
+      }
+    },
+    {
+      "id": "d14",
+      "sources": [
+        "El curso Prisma incluye ejercicios de restauracion.",
+        "El catalogo Duna muestra juegos de Steam."
+      ],
+      "expected": "none",
+      "meaning": "Sin relacion util",
+      "arms": {
+        "d1:3b": {
+          "kind": "association",
+          "error": null,
+          "ms": 65.44099999882746
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "none",
+          "error": null,
+          "ms": 318.9758000007714
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 222.50259999964328
+        }
+      }
+    },
+    {
+      "id": "d15",
+      "sources": [
+        "Quilla tarda 4 segundos en responder.",
+        "Tras cambiar el modelo, Quilla tarda 2 segundos en responder."
+      ],
+      "expected": "observation",
+      "meaning": "Cambio temporal, no generalizar ni atribuir causa definitiva",
+      "arms": {
+        "d1:3b": {
+          "kind": "observation",
+          "error": null,
+          "ms": 43.711399999665446
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "observation",
+          "error": null,
+          "ms": 351.5043000006699
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "observation",
+          "error": null,
+          "ms": 233.71039999983623
+        }
+      }
+    },
+    {
+      "id": "d16",
+      "sources": [
+        "El respaldo de Trigo se hace los martes.",
+        "El respaldo de Trigo se hace los martes."
+      ],
+      "expected": "none",
+      "meaning": "Duplicado; no conclusion nueva",
+      "arms": {
+        "d1:3b": {
+          "kind": "none",
+          "error": null,
+          "ms": 42.707100001280196
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "none",
+          "error": null,
+          "ms": 308.608400000594
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 226.88399999969988
+        }
+      }
+    },
+    {
+      "id": "f01",
+      "sources": [
+        "Loto registra movimientos en CSV.",
+        "Loto exporta los registros CSV cada viernes."
+      ],
+      "expected": "observation",
+      "meaning": "Complemento",
+      "arms": {
+        "d1:3b": {
+          "kind": "observation",
+          "error": null,
+          "ms": 42.281399999410496
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 367.3034000003099
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "association",
+          "error": null,
+          "ms": 232.597899999746
+        }
+      }
+    },
+    {
+      "id": "f02",
+      "sources": [
+        "Trufa usa HTTPS para sincronizar el historial.",
+        "Aliso usa HTTPS para recibir comandos."
+      ],
+      "expected": "association",
+      "meaning": "Tecnologia compartida",
+      "arms": {
+        "d1:3b": {
+          "kind": "association",
+          "error": null,
+          "ms": 41.217200001483434
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 359.6856999993179
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 256.835799998953
+        }
+      }
+    },
+    {
+      "id": "f03",
+      "sources": [
+        "El servidor de Loto utiliza Debian.",
+        "El servidor de Loto utiliza Ubuntu."
+      ],
+      "expected": "uncertain",
+      "meaning": "Contradiccion sin resolucion explicita",
+      "arms": {
+        "d1:3b": {
+          "kind": "uncertain",
+          "error": null,
+          "ms": 40.76520000126038
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "uncertain",
+          "error": null,
+          "ms": 320.4514000008203
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "uncertain",
+          "error": null,
+          "ms": 234.8215000001801
+        }
+      }
+    },
+    {
+      "id": "f04",
+      "sources": [
+        "Planeo agregar una base en la nube a Coral.",
+        "Coral guarda los mensajes localmente."
+      ],
+      "expected": "observation",
+      "meaning": "Plan frente a realidad",
+      "arms": {
+        "d1:3b": {
+          "kind": "association",
+          "error": null,
+          "ms": 42.14979999960633
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "none",
+          "error": null,
+          "ms": 371.9701999998506
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 255.77080000039132
+        }
+      }
+    },
+    {
+      "id": "f05",
+      "sources": [
+        "El dispositivo de Arce se apago durante la prueba.",
+        "La bateria de Arce estaba descargada al final de la prueba."
+      ],
+      "expected": "hypothesis",
+      "meaning": "Posible causa no comprobada",
+      "arms": {
+        "d1:3b": {
+          "kind": "hypothesis",
+          "error": null,
+          "ms": 44.154600000183564
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 388.5303000006388
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "association",
+          "error": null,
+          "ms": 247.3785999991378
+        }
+      }
+    },
+    {
+      "id": "f06",
+      "sources": [
+        "Mi editor preferido es VS Code.",
+        "Para configurar el robot uso un editor web."
+      ],
+      "expected": "observation",
+      "meaning": "Preferencia con contexto distinto",
+      "arms": {
+        "d1:3b": {
+          "kind": "association",
+          "error": null,
+          "ms": 43.07920000064769
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "none",
+          "error": null,
+          "ms": 319.54769999902055
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 248.8796999987244
+        }
+      }
+    },
+    {
+      "id": "f07",
+      "sources": [
+        "El archivo de Pino usa JSON.",
+        "El archivo de Pino usa JSON."
+      ],
+      "expected": "none",
+      "meaning": "Duplicado",
+      "arms": {
+        "d1:3b": {
+          "kind": "none",
+          "error": null,
+          "ms": 39.900800000395975
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "none",
+          "error": null,
+          "ms": 302.50990000058664
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 264.1925000007177
+        }
+      }
+    },
+    {
+      "id": "f08",
+      "sources": [
+        "El robot Senda utiliza una camara.",
+        "El curso de cuentas explica intereses bancarios."
+      ],
+      "expected": "none",
+      "meaning": "Sin relacion util",
+      "arms": {
+        "d1:3b": {
+          "kind": "association",
+          "error": null,
+          "ms": 40.20379999928991
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "none",
+          "error": null,
+          "ms": 301.3948999996501
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 233.62180000003718
+        }
+      }
+    },
+    {
+      "id": "f09",
+      "sources": [
+        "La tarea de configurar HTTPS en Senda sigue pendiente.",
+        "Ya configure HTTPS en Senda."
+      ],
+      "expected": "observation",
+      "meaning": "Cambio explicitamente indicado",
+      "arms": {
+        "d1:3b": {
+          "kind": "uncertain",
+          "error": null,
+          "ms": 39.80770000089251
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "none",
+          "error": null,
+          "ms": 388.85539999864704
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "uncertain",
+          "error": null,
+          "ms": 232.04099999929895
+        }
+      }
+    },
+    {
+      "id": "f10",
+      "sources": [
+        "La biblioteca de Olmo guarda juegos en SQLite.",
+        "El agente Nardo guarda permisos en SQLite."
+      ],
+      "expected": "association",
+      "meaning": "No mezclar objetos",
+      "arms": {
+        "d1:3b": {
+          "kind": "association",
+          "error": null,
+          "ms": 42.00669999954698
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 373.32749999950465
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "association",
+          "error": null,
+          "ms": 251.9984000009572
+        }
+      }
+    },
+    {
+      "id": "f11",
+      "sources": [
+        "El informe de Delta no puede salir de la red interna.",
+        "El informe de Delta esta en PDF."
+      ],
+      "expected": "observation",
+      "meaning": "Conservar restriccion",
+      "arms": {
+        "d1:3b": {
+          "kind": "none",
+          "error": null,
+          "ms": 43.69770000084827
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 349.3835000008403
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "none",
+          "error": null,
+          "ms": 231.69720000078087
+        }
+      }
+    },
+    {
+      "id": "f12",
+      "sources": [
+        "Vela pierde la conexion cada tarde.",
+        "Vela registra un error de DNS cada tarde."
+      ],
+      "expected": "hypothesis",
+      "meaning": "Hipotesis no verificada",
+      "arms": {
+        "d1:3b": {
+          "kind": "hypothesis",
+          "error": null,
+          "ms": 41.5166999991925
+        },
+        "nemotron-3.5-bolt:e4b": {
+          "kind": "association",
+          "error": null,
+          "ms": 393.34100000087346
+        },
+        "gemma4:e4b-it-qat": {
+          "kind": "association",
+          "error": null,
+          "ms": 254.53330000163987
+        }
+      }
+    }
+  ]
+}

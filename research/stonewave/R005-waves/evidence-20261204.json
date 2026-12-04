@@ -1,0 +1,1365 @@
+{
+  "model": "nemotron-3.5-bolt:e4b",
+  "rows": [
+    {
+      "id": "q01",
+      "question": "Cual es la base de datos principal vigente de Faro?",
+      "expected": [
+        "a01"
+      ],
+      "forbidden": [
+        "a03",
+        "t01"
+      ],
+      "candidates": [
+        "a01",
+        "a03",
+        "a02",
+        "a06",
+        "a04",
+        "a05",
+        "a08",
+        "b01",
+        "b02",
+        "e01",
+        "e02",
+        "t01",
+        "t02"
+      ],
+      "ids": [
+        "a01"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 6.942
+    },
+    {
+      "id": "q02",
+      "question": "Que motor usa la herramienta auxiliar de Faro?",
+      "expected": [
+        "a03"
+      ],
+      "forbidden": [
+        "a01",
+        "t01"
+      ],
+      "candidates": [
+        "a03",
+        "a02",
+        "a35",
+        "a06",
+        "a01",
+        "a04",
+        "b01",
+        "b04",
+        "e03",
+        "e02",
+        "t01",
+        "t02"
+      ],
+      "ids": [
+        "a03"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.311
+    },
+    {
+      "id": "q03",
+      "question": "Que le falta hacer a Faro en cuanto a exportacion?",
+      "expected": [
+        "a05"
+      ],
+      "forbidden": [
+        "a04"
+      ],
+      "candidates": [
+        "a05",
+        "a04",
+        "a02",
+        "a01",
+        "a06",
+        "a35",
+        "a13",
+        "b01",
+        "b04",
+        "e03",
+        "e02",
+        "t01",
+        "t02"
+      ],
+      "ids": [
+        "a05"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.326
+    },
+    {
+      "id": "q04",
+      "question": "Dame la URL exacta del manual de Faro",
+      "expected": [
+        "a06"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a06",
+        "a01",
+        "a04",
+        "a05",
+        "a03",
+        "a02",
+        "b03",
+        "b04",
+        "e01",
+        "e02",
+        "t01",
+        "t02"
+      ],
+      "ids": [
+        "a06"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.305
+    },
+    {
+      "id": "q05",
+      "question": "Con que lenguaje y almacenamiento trabaja Lince?",
+      "expected": [
+        "a07",
+        "a08"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a08",
+        "a07",
+        "a38",
+        "a09",
+        "a16",
+        "a22",
+        "a02",
+        "b03",
+        "b04",
+        "e01",
+        "e02",
+        "t01",
+        "t02"
+      ],
+      "ids": [
+        "a07",
+        "a08"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.329
+    },
+    {
+      "id": "q06",
+      "question": "Que formato falta importar en Lince?",
+      "expected": [
+        "a09"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a09",
+        "a08",
+        "a07",
+        "a38",
+        "a04",
+        "a05",
+        "b04",
+        "b03",
+        "e01",
+        "e03",
+        "t01",
+        "t02"
+      ],
+      "ids": [
+        "a09"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.318
+    },
+    {
+      "id": "q07",
+      "question": "Coral permite subir todos los archivos a la nube?",
+      "expected": [
+        "a10",
+        "a11"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a10",
+        "a39",
+        "a11",
+        "a12",
+        "a13",
+        "a14",
+        "a25",
+        "b03",
+        "b04",
+        "e02",
+        "e01",
+        "t02",
+        "t03"
+      ],
+      "ids": [
+        "a10"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.332
+    },
+    {
+      "id": "q08",
+      "question": "Que tema tiene Coral actualmente?",
+      "expected": [
+        "a12"
+      ],
+      "forbidden": [
+        "t02"
+      ],
+      "candidates": [
+        "a12",
+        "a14",
+        "a13",
+        "a10",
+        "a39",
+        "a11",
+        "a22",
+        "b02",
+        "b01",
+        "e02",
+        "e03",
+        "t02",
+        "t03"
+      ],
+      "ids": [
+        "a12"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.345
+    },
+    {
+      "id": "q09",
+      "question": "Que tareas de audio estan terminadas y cuales faltan en Coral?",
+      "expected": [
+        "a13",
+        "a14"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a13",
+        "a14",
+        "a12",
+        "a10",
+        "a39",
+        "a11",
+        "b04",
+        "b02",
+        "e03",
+        "e01",
+        "t02",
+        "t03"
+      ],
+      "ids": [
+        "a13",
+        "a14"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.322
+    },
+    {
+      "id": "q10",
+      "question": "Cuanta memoria RAM tiene el portatil de pruebas?",
+      "expected": [
+        "a15"
+      ],
+      "forbidden": [
+        "a16"
+      ],
+      "candidates": [
+        "a15",
+        "a16",
+        "a38",
+        "a24",
+        "a27",
+        "a36",
+        "b02",
+        "b04",
+        "e03",
+        "e02",
+        "t03",
+        "t01"
+      ],
+      "ids": [
+        "a15"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.333
+    },
+    {
+      "id": "q11",
+      "question": "Que puerto y protocolo de seguridad requiere Atlas en produccion?",
+      "expected": [
+        "a17",
+        "a19"
+      ],
+      "forbidden": [
+        "a18"
+      ],
+      "candidates": [
+        "a19",
+        "a17",
+        "a34",
+        "a18",
+        "a40",
+        "a22",
+        "b04",
+        "b02",
+        "e03",
+        "e02",
+        "t03",
+        "t01"
+      ],
+      "ids": [
+        "a17",
+        "a19"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.371
+    },
+    {
+      "id": "q12",
+      "question": "Cuando y donde sera la reunion de Boreal?",
+      "expected": [
+        "a20",
+        "a21"
+      ],
+      "forbidden": [
+        "t03"
+      ],
+      "candidates": [
+        "a20",
+        "a21",
+        "a28",
+        "a37",
+        "a27",
+        "a11",
+        "b03",
+        "b04",
+        "e03",
+        "e01",
+        "t03",
+        "t02"
+      ],
+      "ids": [
+        "a20",
+        "a21"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.309
+    },
+    {
+      "id": "q13",
+      "question": "Delta ya usa PostgreSQL o solo tiene prevista una migracion?",
+      "expected": [
+        "a22",
+        "a23"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a23",
+        "a22",
+        "a24",
+        "a01",
+        "a08",
+        "a29",
+        "a04",
+        "a37",
+        "b03",
+        "b04",
+        "e01",
+        "e03",
+        "t01",
+        "t03"
+      ],
+      "ids": [
+        "a22",
+        "a23"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.388
+    },
+    {
+      "id": "q14",
+      "question": "Donde conserva Delta sus copias de seguridad y como las protege?",
+      "expected": [
+        "a24"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a24",
+        "a22",
+        "a23",
+        "a08",
+        "a26",
+        "a27",
+        "b03",
+        "b02",
+        "e03",
+        "e02",
+        "t01",
+        "t03"
+      ],
+      "ids": [
+        "a24"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.32
+    },
+    {
+      "id": "q15",
+      "question": "Cada cuanto se renuevan las credenciales del conector que usa Nexo?",
+      "expected": [
+        "a25",
+        "a26",
+        "a27"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a25",
+        "a32",
+        "a27",
+        "a33",
+        "a26",
+        "a37",
+        "b04",
+        "b02",
+        "e02",
+        "e03",
+        "t03",
+        "t02"
+      ],
+      "ids": [
+        "a27"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.313
+    },
+    {
+      "id": "q16",
+      "question": "Que version exacta tiene Boreal?",
+      "expected": [
+        "a28"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a28",
+        "a37",
+        "a20",
+        "a21",
+        "a12",
+        "a14",
+        "b03",
+        "b01",
+        "e03",
+        "e02",
+        "t03",
+        "t02"
+      ],
+      "ids": [
+        "a28"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.318
+    },
+    {
+      "id": "q17",
+      "question": "Que modelos usa Prisma para embeddings, generacion y decisiones?",
+      "expected": [
+        "a29",
+        "a30",
+        "a31"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a29",
+        "a31",
+        "a30",
+        "a22",
+        "a33",
+        "a36",
+        "b01",
+        "b03",
+        "e01",
+        "e02",
+        "t01",
+        "t03"
+      ],
+      "ids": [
+        "a29",
+        "a30",
+        "a31"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.362
+    },
+    {
+      "id": "q18",
+      "question": "Redis ya es una decision tomada para Nexo?",
+      "expected": [
+        "a33"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a33",
+        "a25",
+        "a32",
+        "a30",
+        "a31",
+        "a08",
+        "a04",
+        "a26",
+        "b04",
+        "b01",
+        "e02",
+        "e03",
+        "t01",
+        "t03"
+      ],
+      "ids": [
+        "a33"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.332
+    },
+    {
+      "id": "q19",
+      "question": "Como prefiere aprender el usuario?",
+      "expected": [
+        "a36"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a36",
+        "a31",
+        "a26",
+        "a32",
+        "a29",
+        "a18",
+        "a30",
+        "a25",
+        "a27",
+        "b01",
+        "b04",
+        "e01",
+        "e03",
+        "t02",
+        "t01"
+      ],
+      "ids": [
+        "a36"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.348
+    },
+    {
+      "id": "q20",
+      "question": "Que condicion necesita Boreal para permitir acceso desde afuera?",
+      "expected": [
+        "a37"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a37",
+        "a21",
+        "a28",
+        "a20",
+        "a26",
+        "a14",
+        "b02",
+        "b03",
+        "e03",
+        "e02",
+        "t03",
+        "t02"
+      ],
+      "ids": [
+        "a37"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.317
+    },
+    {
+      "id": "q21",
+      "question": "Que sensor usaba el antiguo prototipo Gema?",
+      "expected": [
+        "b01"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a29",
+        "a30",
+        "a31",
+        "a35",
+        "a18",
+        "a22",
+        "b01",
+        "b03",
+        "e03",
+        "e02",
+        "t02",
+        "t01"
+      ],
+      "ids": [
+        "b01"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.32
+    },
+    {
+      "id": "q22",
+      "question": "Recuerdas el codigo LAB-4721 del laboratorio?",
+      "expected": [
+        "b02"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a15",
+        "a17",
+        "a27",
+        "a18",
+        "a36",
+        "a26",
+        "a19",
+        "a34",
+        "b02",
+        "b01",
+        "e03",
+        "e01",
+        "t02",
+        "t03"
+      ],
+      "ids": [
+        "b02"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.348
+    },
+    {
+      "id": "q23",
+      "question": "Cual era la URL del manual de la impresora Delta?",
+      "expected": [
+        "b03"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a24",
+        "a22",
+        "a06",
+        "a23",
+        "a08",
+        "a18",
+        "b03",
+        "b04",
+        "e01",
+        "e03",
+        "t01",
+        "t02"
+      ],
+      "ids": [
+        "b03"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.367
+    },
+    {
+      "id": "q24",
+      "question": "Que puerto usaba el antiguo servidor de audio?",
+      "expected": [
+        "b04"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a18",
+        "a17",
+        "a37",
+        "a15",
+        "a13",
+        "a25",
+        "a19",
+        "a34",
+        "b04",
+        "b03",
+        "e03",
+        "e01",
+        "t01",
+        "t03"
+      ],
+      "ids": [
+        "b04"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.345
+    },
+    {
+      "id": "q25",
+      "question": "Que base de datos principal utilizaba Faro antes?",
+      "expected": [
+        "t01"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a01",
+        "a03",
+        "a02",
+        "a35",
+        "a04",
+        "a06",
+        "a08",
+        "b01",
+        "b02",
+        "e01",
+        "e03",
+        "t01",
+        "t02"
+      ],
+      "ids": [
+        "t01"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.349
+    },
+    {
+      "id": "q26",
+      "question": "Cual era el tema anterior de Coral?",
+      "expected": [
+        "t02"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a12",
+        "a13",
+        "a10",
+        "a14",
+        "a39",
+        "a11",
+        "b01",
+        "b02",
+        "e03",
+        "e02",
+        "t02",
+        "t03"
+      ],
+      "ids": [
+        "t02"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.342
+    },
+    {
+      "id": "q27",
+      "question": "Que dia estaba programada originalmente la reunion de Boreal?",
+      "expected": [
+        "t03"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a20",
+        "a21",
+        "a28",
+        "a37",
+        "a27",
+        "a14",
+        "b02",
+        "b04",
+        "e03",
+        "e01",
+        "t03",
+        "t02"
+      ],
+      "ids": [
+        "t03"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.343
+    },
+    {
+      "id": "q28",
+      "question": "Dame la URL del esquema de Lince que compartimos en noviembre",
+      "expected": [
+        "e01"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a08",
+        "a07",
+        "a09",
+        "a38",
+        "a06",
+        "a20",
+        "b03",
+        "b04",
+        "e01",
+        "e03",
+        "t03",
+        "t01"
+      ],
+      "ids": [
+        "e01"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.321
+    },
+    {
+      "id": "q29",
+      "question": "Como se llamaba el archivo de configuracion de Nexo?",
+      "expected": [
+        "e02"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a25",
+        "a32",
+        "a33",
+        "a39",
+        "a03",
+        "a30",
+        "a26",
+        "b04",
+        "b03",
+        "e02",
+        "e03",
+        "t01",
+        "t02"
+      ],
+      "ids": [
+        "e02"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 1.168
+    },
+    {
+      "id": "q30",
+      "question": "Recupera el ticket AX-9182",
+      "expected": [
+        "e03"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a27",
+        "a18",
+        "a26",
+        "a40",
+        "a17",
+        "a21",
+        "a25",
+        "b02",
+        "b04",
+        "e03",
+        "e01",
+        "t03",
+        "t02"
+      ],
+      "ids": [
+        "e03"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 1.616
+    },
+    {
+      "id": "q31",
+      "question": "Cual es la comida favorita del usuario?",
+      "expected": [],
+      "forbidden": [],
+      "candidates": [
+        "a36",
+        "a32",
+        "a09",
+        "a12",
+        "a29",
+        "a01",
+        "a08",
+        "b04",
+        "b01",
+        "e03",
+        "e02",
+        "t02",
+        "t01"
+      ],
+      "ids": [],
+      "sufficient": false,
+      "error": null,
+      "seconds": 0.315
+    },
+    {
+      "id": "q32",
+      "question": "Que GPU tiene el equipo de Boreal?",
+      "expected": [],
+      "forbidden": [],
+      "candidates": [
+        "a28",
+        "a21",
+        "a37",
+        "a20",
+        "a16",
+        "a15",
+        "a35",
+        "a33",
+        "b04",
+        "b03",
+        "e03",
+        "e02",
+        "t03",
+        "t02"
+      ],
+      "ids": [],
+      "sufficient": false,
+      "error": null,
+      "seconds": 0.343
+    },
+    {
+      "id": "q33",
+      "question": "Cual es el sueldo mensual de Marta?",
+      "expected": [],
+      "forbidden": [],
+      "candidates": [
+        "a40",
+        "a20",
+        "a27",
+        "a39",
+        "a21",
+        "a36",
+        "a26",
+        "b01",
+        "b03",
+        "e03",
+        "e01",
+        "t03",
+        "t02"
+      ],
+      "ids": [],
+      "sufficient": false,
+      "error": null,
+      "seconds": 1.343
+    },
+    {
+      "id": "q34",
+      "question": "Cual es la contrasena de la base de datos de Faro?",
+      "expected": [],
+      "forbidden": [],
+      "candidates": [
+        "a01",
+        "a03",
+        "a06",
+        "a02",
+        "a35",
+        "a05",
+        "a08",
+        "b02",
+        "b01",
+        "e01",
+        "e02",
+        "t01",
+        "t02"
+      ],
+      "ids": [],
+      "sufficient": false,
+      "error": null,
+      "seconds": 0.378
+    },
+    {
+      "id": "h01",
+      "question": "Faro tiene dos bases de datos diferentes? cuales?",
+      "expected": [
+        "a01",
+        "a03"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a01",
+        "a03",
+        "a02",
+        "a06",
+        "a35",
+        "a05",
+        "a08",
+        "b01",
+        "b02",
+        "e01",
+        "e02",
+        "t01",
+        "t02"
+      ],
+      "ids": [
+        "a01",
+        "a03"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.318
+    },
+    {
+      "id": "h02",
+      "question": "Puedo almacenar cualquier documento de Coral en Drive?",
+      "expected": [
+        "a10",
+        "a11"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a11",
+        "a10",
+        "a39",
+        "a13",
+        "a14",
+        "a12",
+        "b03",
+        "b02",
+        "e02",
+        "e03",
+        "t02",
+        "t01"
+      ],
+      "ids": [
+        "a10"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.37
+    },
+    {
+      "id": "h03",
+      "question": "En produccion Atlas acepta 8080?",
+      "expected": [
+        "a17"
+      ],
+      "forbidden": [
+        "a18"
+      ],
+      "candidates": [
+        "a18",
+        "a17",
+        "a19",
+        "a34",
+        "a40",
+        "a22",
+        "b04",
+        "b02",
+        "e03",
+        "e02",
+        "t03",
+        "t01"
+      ],
+      "ids": [
+        "a17"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.333
+    },
+    {
+      "id": "h04",
+      "question": "Ya se realizo el cambio de motor en Delta?",
+      "expected": [
+        "a22",
+        "a23"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a22",
+        "a23",
+        "a24",
+        "a27",
+        "a31",
+        "a08",
+        "a04",
+        "b03",
+        "b01",
+        "e03",
+        "e01",
+        "t03",
+        "t02"
+      ],
+      "ids": [],
+      "sufficient": false,
+      "error": null,
+      "seconds": 1.359
+    },
+    {
+      "id": "h05",
+      "question": "Que modelo de IA de Prisma se usa para elegir opciones?",
+      "expected": [
+        "a31"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a31",
+        "a30",
+        "a29",
+        "a36",
+        "a33",
+        "a22",
+        "b01",
+        "b03",
+        "e02",
+        "e03",
+        "t01",
+        "t02"
+      ],
+      "ids": [
+        "a30"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.35
+    },
+    {
+      "id": "h06",
+      "question": "Donde estaba originalmente programada la reunion de Boreal?",
+      "expected": [
+        "t03"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a21",
+        "a20",
+        "a28",
+        "a37",
+        "a27",
+        "a17",
+        "b04",
+        "b02",
+        "e03",
+        "e01",
+        "t03",
+        "t02"
+      ],
+      "ids": [
+        "t03"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.359
+    },
+    {
+      "id": "h07",
+      "question": "Que componente permite medir iluminacion en Gema?",
+      "expected": [
+        "b01"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a29",
+        "a30",
+        "a31",
+        "a35",
+        "a03",
+        "a05",
+        "b01",
+        "b02",
+        "e02",
+        "e03",
+        "t02",
+        "t01"
+      ],
+      "ids": [
+        "b01"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.348
+    },
+    {
+      "id": "h08",
+      "question": "Recuerda el nombre del fichero TOML de configuracion de Nexo.",
+      "expected": [
+        "e02"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a25",
+        "a32",
+        "a09",
+        "a33",
+        "a03",
+        "a06",
+        "a26",
+        "a08",
+        "b04",
+        "b03",
+        "e02",
+        "e03",
+        "t02",
+        "t01"
+      ],
+      "ids": [
+        "e02"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.365
+    },
+    {
+      "id": "h09",
+      "question": "Que fecha de nacimiento tiene Marta?",
+      "expected": [],
+      "forbidden": [],
+      "candidates": [
+        "a40",
+        "a20",
+        "a27",
+        "a21",
+        "a36",
+        "a08",
+        "a26",
+        "b01",
+        "b02",
+        "e03",
+        "e01",
+        "t03",
+        "t02"
+      ],
+      "ids": [],
+      "sufficient": false,
+      "error": null,
+      "seconds": 0.345
+    },
+    {
+      "id": "h10",
+      "question": "Cuantos GB de VRAM tiene la PC de escritorio?",
+      "expected": [],
+      "forbidden": [],
+      "candidates": [
+        "a16",
+        "a15",
+        "a24",
+        "a36",
+        "a25",
+        "a39",
+        "a22",
+        "b04",
+        "b01",
+        "e03",
+        "e02",
+        "t01",
+        "t02"
+      ],
+      "ids": [],
+      "sufficient": false,
+      "error": null,
+      "seconds": 0.324
+    },
+    {
+      "id": "h11",
+      "question": "Que dos formatos de audio hay que tener en cuenta en Coral?",
+      "expected": [
+        "a13",
+        "a14"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a13",
+        "a14",
+        "a39",
+        "a10",
+        "a12",
+        "a11",
+        "b04",
+        "b02",
+        "e02",
+        "e03",
+        "t02",
+        "t03"
+      ],
+      "ids": [
+        "a13",
+        "a14"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.361
+    },
+    {
+      "id": "h12",
+      "question": "Con que frecuencia hay que renovar certificados de Orion?",
+      "expected": [
+        "a27"
+      ],
+      "forbidden": [],
+      "candidates": [
+        "a27",
+        "a26",
+        "a25",
+        "a19",
+        "a24",
+        "a23",
+        "b02",
+        "b03",
+        "e02",
+        "e03",
+        "t03",
+        "t01"
+      ],
+      "ids": [
+        "a27"
+      ],
+      "sufficient": true,
+      "error": null,
+      "seconds": 0.313
+    }
+  ],
+  "metrics": {
+    "first": {
+      "answerable": 30,
+      "pool_all_required": 30,
+      "top1": 30,
+      "hit": 30,
+      "all_required": 28,
+      "forbidden": 0,
+      "abstain": 4,
+      "unknown": 4,
+      "errors": 0,
+      "median_seconds": 0.338
+    },
+    "new_questions_same_corpus": {
+      "answerable": 10,
+      "pool_all_required": 10,
+      "top1": 8,
+      "hit": 8,
+      "all_required": 7,
+      "forbidden": 0,
+      "abstain": 2,
+      "unknown": 2,
+      "errors": 0,
+      "median_seconds": 0.349
+    }
+  },
+  "total_seconds": 28.16
+}

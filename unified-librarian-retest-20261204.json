@@ -1,0 +1,490 @@
+{
+  "independent": {
+    "rows": [
+      {
+        "id": "n01",
+        "q": "Que base principal usa Bruma y cual usa su respaldo?",
+        "expected": [
+          "a01",
+          "a03"
+        ],
+        "forbidden": [
+          "t01"
+        ],
+        "selected": [],
+        "packet": [
+          "a01",
+          "a03"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 1.5915,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n02",
+        "q": "Que formatos de Bruma ya funcionan y cuales faltan?",
+        "expected": [
+          "a04",
+          "a05"
+        ],
+        "forbidden": [],
+        "selected": [],
+        "packet": [
+          "a04",
+          "a05"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 1.7407,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n03",
+        "q": "Ya migro Vela a CockroachDB?",
+        "expected": [
+          "a06",
+          "a07"
+        ],
+        "forbidden": [],
+        "selected": [],
+        "packet": [
+          "a07",
+          "a06",
+          "a20",
+          "a01",
+          "a08"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 1.9203,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n04",
+        "q": "Vela permite entrar a produccion con contrasena?",
+        "expected": [
+          "a08"
+        ],
+        "forbidden": [
+          "a09"
+        ],
+        "selected": [],
+        "packet": [
+          "a09",
+          "a08"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 1.7225,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n05",
+        "q": "Puedo publicar cualquier archivo de Arco en internet?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "selected": [],
+        "packet": [
+          "a10",
+          "a11"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 1.5636,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n06",
+        "q": "Redis ya fue autorizado para Arco?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [],
+        "selected": [],
+        "packet": [
+          "a12"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 1.5907,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n07",
+        "q": "Cuando y donde sera la reunion de Cauce?",
+        "expected": [
+          "a14",
+          "a15"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "selected": [
+          "a14",
+          "a15"
+        ],
+        "packet": [
+          "a14",
+          "a15"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation"
+        ],
+        "calls": 2,
+        "seconds": 1.1726,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n08",
+        "q": "Como se verifica la integridad de los archivos comprimidos que sube Cauce?",
+        "expected": [
+          "a16",
+          "a17",
+          "a18"
+        ],
+        "forbidden": [],
+        "selected": [],
+        "packet": [
+          "a18",
+          "a16",
+          "a17"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 1.6139,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n09",
+        "q": "Que sensor tenia el antiguo dispositivo Loto?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "selected": [
+          "b01"
+        ],
+        "packet": [
+          "b01"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "basement",
+          "library",
+          "trash"
+        ],
+        "calls": 3,
+        "seconds": 1.504,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "n10",
+        "q": "Recupera INV-3907",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "selected": [
+          "b03"
+        ],
+        "packet": [
+          "b03"
+        ],
+        "status": "evidence",
+        "sufficient": true,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "basement"
+        ],
+        "calls": 1,
+        "seconds": 0.5192,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n11",
+        "q": "Que base principal tenia Bruma antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [],
+        "selected": [],
+        "packet": [
+          "t01"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "trash",
+          "conversation",
+          "basement"
+        ],
+        "calls": 4,
+        "seconds": 1.9358,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "n12",
+        "q": "Que color tenia anteriormente Arco?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [],
+        "selected": [],
+        "packet": [
+          "t02"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "trash",
+          "basement",
+          "conversation"
+        ],
+        "calls": 4,
+        "seconds": 2.0063,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "n13",
+        "q": "Dame el enlace al esquema YAML que compartimos en agosto",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "selected": [],
+        "packet": [
+          "e01"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "conversation",
+          "library",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 1.7213,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n14",
+        "q": "Cual es el nombre exacto del archivo de configuracion de Vela?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "selected": [],
+        "packet": [
+          "e02"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 1.446,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n15",
+        "q": "Cual era el numero del ticket QZ-7849?",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "selected": [],
+        "packet": [
+          "e03"
+        ],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "conversation",
+          "library",
+          "basement",
+          "trash"
+        ],
+        "calls": 4,
+        "seconds": 1.649,
+        "scope_ok": true,
+        "history": true
+      },
+      {
+        "id": "n16",
+        "q": "Que GPU usa la maquina de pruebas de Bruma?",
+        "expected": [],
+        "forbidden": [],
+        "selected": [],
+        "packet": [],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 1.5735,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n17",
+        "q": "Cual es la direccion postal del equipo de Arco?",
+        "expected": [],
+        "forbidden": [],
+        "selected": [],
+        "packet": [],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 27.6896,
+        "scope_ok": true,
+        "history": false
+      },
+      {
+        "id": "n18",
+        "q": "Cual es el presupuesto anual de Cauce?",
+        "expected": [],
+        "forbidden": [],
+        "selected": [],
+        "packet": [],
+        "status": "insufficient",
+        "sufficient": false,
+        "error": null,
+        "retrieval_errors": [],
+        "visited": [
+          "library",
+          "conversation",
+          "basement"
+        ],
+        "calls": 3,
+        "seconds": 2.8303,
+        "scope_ok": true,
+        "history": false
+      }
+    ],
+    "metrics": {
+      "answerable": 15,
+      "selected_hit": 3,
+      "selected_complete": 3,
+      "packet_hit": 15,
+      "packet_complete": 15,
+      "unknown": 3,
+      "abstain": 3,
+      "forbidden": 1,
+      "errors": 0,
+      "scope_ok": true,
+      "no_mutation": true,
+      "calls": 54,
+      "median_seconds": 1.63145
+    }
+  }
+}

@@ -1,0 +1,5317 @@
+{
+  "previous": {
+    "rows": [
+      {
+        "id": "q01",
+        "question": "Cual es la base de datos principal vigente de Faro?",
+        "expected": [
+          "a01"
+        ],
+        "forbidden": [
+          "a03",
+          "t01"
+        ],
+        "primary": [
+          "a01",
+          "a03",
+          "a06",
+          "a05",
+          "a04",
+          "a02",
+          "a35",
+          "a08",
+          "a22",
+          "a40",
+          "a24",
+          "a26"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a01",
+          "a03",
+          "a06"
+        ],
+        "pool": [
+          "a01",
+          "a03",
+          "a06",
+          "a05",
+          "a04",
+          "a02",
+          "a35",
+          "a08",
+          "a22",
+          "a40",
+          "a24",
+          "a26",
+          "e02",
+          "e01",
+          "e03"
+        ],
+        "ms": 61.064,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "q02",
+        "question": "Que motor usa la herramienta auxiliar de Faro?",
+        "expected": [
+          "a03"
+        ],
+        "forbidden": [
+          "a01",
+          "t01"
+        ],
+        "primary": [
+          "a03",
+          "a02",
+          "a06",
+          "a35",
+          "a01",
+          "a04",
+          "a05",
+          "a40",
+          "b01",
+          "a17",
+          "a18",
+          "a25"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a03",
+          "a02",
+          "a06"
+        ],
+        "pool": [
+          "a03",
+          "a02",
+          "a06",
+          "a35",
+          "a01",
+          "a04",
+          "a05",
+          "a40",
+          "b01",
+          "a17",
+          "a18",
+          "a25",
+          "e03",
+          "e02",
+          "e01"
+        ],
+        "ms": 41.784,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "q03",
+        "question": "Que le falta hacer a Faro en cuanto a exportacion?",
+        "expected": [
+          "a05"
+        ],
+        "forbidden": [
+          "a04"
+        ],
+        "primary": [
+          "a05",
+          "a04",
+          "a01",
+          "a02",
+          "a06",
+          "a35",
+          "a03",
+          "a14",
+          "a09",
+          "a13",
+          "a17",
+          "a19"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a05",
+          "a04",
+          "a01"
+        ],
+        "pool": [
+          "a05",
+          "a04",
+          "a01",
+          "a02",
+          "a06",
+          "a35",
+          "a03",
+          "a14",
+          "a09",
+          "a13",
+          "a17",
+          "a19",
+          "e03",
+          "e02",
+          "e01"
+        ],
+        "ms": 66.325,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "q04",
+        "question": "Dame la URL exacta del manual de Faro",
+        "expected": [
+          "a06"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a06",
+          "a05",
+          "a04",
+          "a01",
+          "a03",
+          "b03",
+          "a02",
+          "a35",
+          "e01",
+          "a11",
+          "a26",
+          "a18"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a06",
+          "a05",
+          "a04"
+        ],
+        "pool": [
+          "a06",
+          "a05",
+          "a04",
+          "a01",
+          "a03",
+          "b03",
+          "a02",
+          "a35",
+          "e01",
+          "a11",
+          "a26",
+          "a18",
+          "e02",
+          "e03"
+        ],
+        "ms": 60.947,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "q05",
+        "question": "Con que lenguaje y almacenamiento trabaja Lince?",
+        "expected": [
+          "a07",
+          "a08"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a08",
+          "a07",
+          "a09",
+          "a38",
+          "e01",
+          "a22",
+          "a03",
+          "a25",
+          "a24",
+          "a02",
+          "a10",
+          "a16"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a08",
+          "a07",
+          "a09"
+        ],
+        "pool": [
+          "a08",
+          "a07",
+          "a09",
+          "a38",
+          "e01",
+          "a22",
+          "a03",
+          "a25",
+          "a24",
+          "a02",
+          "a10",
+          "a16",
+          "e03"
+        ],
+        "ms": 45.479,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "q06",
+        "question": "Que formato falta importar en Lince?",
+        "expected": [
+          "a09"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a09",
+          "a08",
+          "a07",
+          "e01",
+          "a38",
+          "a05",
+          "a04",
+          "a14",
+          "a03",
+          "a22",
+          "a32",
+          "a23"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a09",
+          "a08",
+          "a07"
+        ],
+        "pool": [
+          "a09",
+          "a08",
+          "a07",
+          "e01",
+          "a38",
+          "a05",
+          "a04",
+          "a14",
+          "a03",
+          "a22",
+          "a32",
+          "a23",
+          "e03",
+          "e02"
+        ],
+        "ms": 41.516,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "q07",
+        "question": "Coral permite subir todos los archivos a la nube?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a10",
+          "a11",
+          "a39",
+          "a13",
+          "a12",
+          "a14",
+          "a25",
+          "a28",
+          "a04",
+          "a37",
+          "a05",
+          "a19"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a10",
+          "a11",
+          "a39"
+        ],
+        "pool": [
+          "a10",
+          "a11",
+          "a39",
+          "a13",
+          "a12",
+          "a14",
+          "a25",
+          "a28",
+          "a04",
+          "a37",
+          "a05",
+          "a19",
+          "e02",
+          "e01"
+        ],
+        "ms": 41.341,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "q08",
+        "question": "Que tema tiene Coral actualmente?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [
+          "t02"
+        ],
+        "primary": [
+          "a12",
+          "a14",
+          "a13",
+          "a10",
+          "a39",
+          "a11",
+          "a28",
+          "a21",
+          "a32",
+          "a05",
+          "a20",
+          "a22"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a12",
+          "a14",
+          "a13"
+        ],
+        "pool": [
+          "a12",
+          "a14",
+          "a13",
+          "a10",
+          "a39",
+          "a11",
+          "a28",
+          "a21",
+          "a32",
+          "a05",
+          "a20",
+          "a22",
+          "e03"
+        ],
+        "ms": 42.897,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "q09",
+        "question": "Que tareas de audio estan terminadas y cuales faltan en Coral?",
+        "expected": [
+          "a13",
+          "a14"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a13",
+          "a14",
+          "a10",
+          "a12",
+          "a39",
+          "a11",
+          "a28",
+          "b04",
+          "a18",
+          "a17",
+          "a05",
+          "a38"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a13",
+          "a14",
+          "a10"
+        ],
+        "pool": [
+          "a13",
+          "a14",
+          "a10",
+          "a12",
+          "a39",
+          "a11",
+          "a28",
+          "b04",
+          "a18",
+          "a17",
+          "a05",
+          "a38",
+          "e03",
+          "e02",
+          "e01"
+        ],
+        "ms": 42.144,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "q10",
+        "question": "Cuanta memoria RAM tiene el portatil de pruebas?",
+        "expected": [
+          "a15"
+        ],
+        "forbidden": [
+          "a16"
+        ],
+        "primary": [
+          "a15",
+          "a16",
+          "b02",
+          "a38",
+          "b04",
+          "a18",
+          "a24",
+          "a08",
+          "a27",
+          "a09",
+          "a17",
+          "a19"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a15",
+          "a16",
+          "b02"
+        ],
+        "pool": [
+          "a15",
+          "a16",
+          "b02",
+          "a38",
+          "b04",
+          "a18",
+          "a24",
+          "a08",
+          "a27",
+          "a09",
+          "a17",
+          "a19",
+          "e02",
+          "e03",
+          "e01"
+        ],
+        "ms": 41.742,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "q11",
+        "question": "Que puerto y protocolo de seguridad requiere Atlas en produccion?",
+        "expected": [
+          "a17",
+          "a19"
+        ],
+        "forbidden": [
+          "a18"
+        ],
+        "primary": [
+          "a19",
+          "a17",
+          "a34",
+          "a18",
+          "a40",
+          "a22",
+          "a05",
+          "a26",
+          "a14",
+          "a24",
+          "a23",
+          "a01"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a19",
+          "a17",
+          "a34"
+        ],
+        "pool": [
+          "a19",
+          "a17",
+          "a34",
+          "a18",
+          "a40",
+          "a22",
+          "a05",
+          "a26",
+          "a14",
+          "a24",
+          "a23",
+          "a01",
+          "b04",
+          "e03",
+          "e02",
+          "e01"
+        ],
+        "ms": 55.735,
+        "count": 16,
+        "history": false
+      },
+      {
+        "id": "q12",
+        "question": "Cuando y donde sera la reunion de Boreal?",
+        "expected": [
+          "a20",
+          "a21"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "primary": [
+          "a20",
+          "a21",
+          "a28",
+          "a37",
+          "e01",
+          "a27",
+          "a11",
+          "a14",
+          "e03",
+          "a18",
+          "e02",
+          "a17"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a20",
+          "a21",
+          "a28"
+        ],
+        "pool": [
+          "a20",
+          "a21",
+          "a28",
+          "a37",
+          "e01",
+          "a27",
+          "a11",
+          "a14",
+          "e03",
+          "a18",
+          "e02",
+          "a17"
+        ],
+        "ms": 78.14,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "q13",
+        "question": "Delta ya usa PostgreSQL o solo tiene prevista una migracion?",
+        "expected": [
+          "a22",
+          "a23"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a23",
+          "a22",
+          "a24",
+          "a01",
+          "a08",
+          "b03",
+          "a19",
+          "a04",
+          "e01",
+          "a18",
+          "a27",
+          "a14"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a23",
+          "a22",
+          "a24"
+        ],
+        "pool": [
+          "a23",
+          "a22",
+          "a24",
+          "a01",
+          "a08",
+          "b03",
+          "a19",
+          "a04",
+          "e01",
+          "a18",
+          "a27",
+          "a14",
+          "a37",
+          "e03"
+        ],
+        "ms": 58.765,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "q14",
+        "question": "Donde conserva Delta sus copias de seguridad y como las protege?",
+        "expected": [
+          "a24"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a24",
+          "a22",
+          "b03",
+          "a23",
+          "a08",
+          "a11",
+          "a19",
+          "a10",
+          "a27",
+          "a26",
+          "a25",
+          "a18"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a24",
+          "a22",
+          "b03"
+        ],
+        "pool": [
+          "a24",
+          "a22",
+          "b03",
+          "a23",
+          "a08",
+          "a11",
+          "a19",
+          "a10",
+          "a27",
+          "a26",
+          "a25",
+          "a18",
+          "e02",
+          "e03",
+          "e01"
+        ],
+        "ms": 42.658,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "q15",
+        "question": "Cada cuanto se renuevan las credenciales del conector que usa Nexo?",
+        "expected": [
+          "a25",
+          "a26",
+          "a27"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a25",
+          "a32",
+          "a27",
+          "e02",
+          "a33",
+          "a26",
+          "a05",
+          "b04",
+          "a37",
+          "a23",
+          "a19",
+          "e03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a25",
+          "a32",
+          "a27"
+        ],
+        "pool": [
+          "a25",
+          "a32",
+          "a27",
+          "e02",
+          "a33",
+          "a26",
+          "a05",
+          "b04",
+          "a37",
+          "a23",
+          "a19",
+          "e03",
+          "e01"
+        ],
+        "ms": 40.844,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "q16",
+        "question": "Que version exacta tiene Boreal?",
+        "expected": [
+          "a28"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a28",
+          "a37",
+          "a21",
+          "a20",
+          "a12",
+          "a14",
+          "a13",
+          "a10",
+          "a11",
+          "b03",
+          "a40",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a28",
+          "a37",
+          "a21"
+        ],
+        "pool": [
+          "a28",
+          "a37",
+          "a21",
+          "a20",
+          "a12",
+          "a14",
+          "a13",
+          "a10",
+          "a11",
+          "b03",
+          "a40",
+          "a06",
+          "e03"
+        ],
+        "ms": 43.151,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "q17",
+        "question": "Que modelos usa Prisma para embeddings, generacion y decisiones?",
+        "expected": [
+          "a29",
+          "a30",
+          "a31"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a29",
+          "a31",
+          "a30",
+          "a22",
+          "a01",
+          "b01",
+          "a33",
+          "a36",
+          "a23",
+          "a26",
+          "a08",
+          "a28"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a29",
+          "a31",
+          "a30"
+        ],
+        "pool": [
+          "a29",
+          "a31",
+          "a30",
+          "a22",
+          "a01",
+          "b01",
+          "a33",
+          "a36",
+          "a23",
+          "a26",
+          "a08",
+          "a28",
+          "e03"
+        ],
+        "ms": 41.648,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "q18",
+        "question": "Redis ya es una decision tomada para Nexo?",
+        "expected": [
+          "a33"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a33",
+          "a25",
+          "a32",
+          "e02",
+          "a08",
+          "a23",
+          "a19",
+          "a30",
+          "a22",
+          "a31",
+          "a05",
+          "a29"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a33",
+          "a25",
+          "a32"
+        ],
+        "pool": [
+          "a33",
+          "a25",
+          "a32",
+          "e02",
+          "a08",
+          "a23",
+          "a19",
+          "a30",
+          "a22",
+          "a31",
+          "a05",
+          "a29",
+          "a04",
+          "e03",
+          "a26"
+        ],
+        "ms": 62.281,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "q19",
+        "question": "Como prefiere aprender el usuario?",
+        "expected": [
+          "a36"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a36",
+          "a18",
+          "a09",
+          "a31",
+          "a26",
+          "a32",
+          "a06",
+          "a29",
+          "e01",
+          "a12",
+          "a08",
+          "a40"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a36",
+          "a18",
+          "a09"
+        ],
+        "pool": [
+          "a36",
+          "a18",
+          "a09",
+          "a31",
+          "a26",
+          "a32",
+          "a06",
+          "a29",
+          "e01",
+          "a12",
+          "a08",
+          "a40",
+          "e03",
+          "e02"
+        ],
+        "ms": 45.413,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "q20",
+        "question": "Que condicion necesita Boreal para permitir acceso desde afuera?",
+        "expected": [
+          "a37"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a37",
+          "a28",
+          "a21",
+          "a20",
+          "a14",
+          "a11",
+          "a26",
+          "a10",
+          "a09",
+          "a27",
+          "a19",
+          "b02"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a37",
+          "a28",
+          "a21"
+        ],
+        "pool": [
+          "a37",
+          "a28",
+          "a21",
+          "a20",
+          "a14",
+          "a11",
+          "a26",
+          "a10",
+          "a09",
+          "a27",
+          "a19",
+          "b02",
+          "e03"
+        ],
+        "ms": 42.569,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "q21",
+        "question": "Que sensor usaba el antiguo prototipo Gema?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b01",
+          "a29",
+          "a30",
+          "a31",
+          "b03",
+          "a18",
+          "b04",
+          "a35",
+          "a22",
+          "b02",
+          "a32",
+          "a05"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b01",
+          "a29",
+          "a30"
+        ],
+        "pool": [
+          "b01",
+          "a29",
+          "a30",
+          "a31",
+          "b03",
+          "a18",
+          "b04",
+          "a35",
+          "a22",
+          "b02",
+          "a32",
+          "a05",
+          "t01",
+          "t02",
+          "t03",
+          "e03",
+          "e02"
+        ],
+        "ms": 38.414,
+        "count": 17,
+        "history": true
+      },
+      {
+        "id": "q22",
+        "question": "Recuerdas el codigo LAB-4721 del laboratorio?",
+        "expected": [
+          "b02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b02",
+          "a17",
+          "a18",
+          "e03",
+          "a15",
+          "a05",
+          "a14",
+          "a19",
+          "a06",
+          "a27",
+          "b04",
+          "a08"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "b02",
+          "a17",
+          "a18"
+        ],
+        "pool": [
+          "b02",
+          "a17",
+          "a18",
+          "e03",
+          "a15",
+          "a05",
+          "a14",
+          "a19",
+          "a06",
+          "a27",
+          "b04",
+          "a08",
+          "e01",
+          "e02",
+          "a34"
+        ],
+        "ms": 43.53,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "q23",
+        "question": "Cual era la URL del manual de la impresora Delta?",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b03",
+          "a22",
+          "a24",
+          "a06",
+          "a23",
+          "e01",
+          "a18",
+          "a11",
+          "a08",
+          "b04",
+          "a04",
+          "a25"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b03",
+          "a22",
+          "a24"
+        ],
+        "pool": [
+          "b03",
+          "a22",
+          "a24",
+          "a06",
+          "a23",
+          "e01",
+          "a18",
+          "a11",
+          "a08",
+          "b04",
+          "a04",
+          "a25",
+          "t01",
+          "t02",
+          "t03",
+          "e03",
+          "e02"
+        ],
+        "ms": 58.801,
+        "count": 17,
+        "history": true
+      },
+      {
+        "id": "q24",
+        "question": "Que puerto usaba el antiguo servidor de audio?",
+        "expected": [
+          "b04"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b04",
+          "a18",
+          "a17",
+          "a37",
+          "b03",
+          "a15",
+          "e03",
+          "a13",
+          "b02",
+          "a34",
+          "a25",
+          "a19"
+        ],
+        "historical": [
+          "t01",
+          "t03",
+          "t02"
+        ],
+        "top3_diagnostic": [
+          "b04",
+          "a18",
+          "a17"
+        ],
+        "pool": [
+          "b04",
+          "a18",
+          "a17",
+          "a37",
+          "b03",
+          "a15",
+          "e03",
+          "a13",
+          "b02",
+          "a34",
+          "a25",
+          "a19",
+          "t01",
+          "t03",
+          "t02",
+          "b01",
+          "e02",
+          "e01"
+        ],
+        "ms": 59.58,
+        "count": 18,
+        "history": true
+      },
+      {
+        "id": "q25",
+        "question": "Que base de datos principal utilizaba Faro antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a01",
+          "a03",
+          "a02",
+          "a04",
+          "a05",
+          "a06",
+          "a35",
+          "a22",
+          "a08",
+          "a18",
+          "a23",
+          "b01"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "pool": [
+          "a01",
+          "a03",
+          "a02",
+          "a04",
+          "a05",
+          "a06",
+          "a35",
+          "a22",
+          "a08",
+          "a18",
+          "a23",
+          "b01",
+          "t01",
+          "t02",
+          "t03",
+          "e03",
+          "e02",
+          "e01"
+        ],
+        "ms": 39.322,
+        "count": 18,
+        "history": true
+      },
+      {
+        "id": "q26",
+        "question": "Cual era el tema anterior de Coral?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a12",
+          "a13",
+          "a10",
+          "a14",
+          "a39",
+          "a11",
+          "a28",
+          "a32",
+          "a21",
+          "a20",
+          "a05",
+          "e01"
+        ],
+        "historical": [
+          "t02",
+          "t03",
+          "t01"
+        ],
+        "top3_diagnostic": [
+          "t02",
+          "t03",
+          "t01"
+        ],
+        "pool": [
+          "a12",
+          "a13",
+          "a10",
+          "a14",
+          "a39",
+          "a11",
+          "a28",
+          "a32",
+          "a21",
+          "a20",
+          "a05",
+          "e01",
+          "t02",
+          "t03",
+          "t01",
+          "e03",
+          "e02"
+        ],
+        "ms": 60.051,
+        "count": 17,
+        "history": true
+      },
+      {
+        "id": "q27",
+        "question": "Que dia estaba programada originalmente la reunion de Boreal?",
+        "expected": [
+          "t03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a20",
+          "a21",
+          "a28",
+          "a37",
+          "a27",
+          "e01",
+          "e03",
+          "a14",
+          "a23",
+          "a11",
+          "e02",
+          "a10"
+        ],
+        "historical": [
+          "t03",
+          "t02",
+          "t01"
+        ],
+        "top3_diagnostic": [
+          "t03",
+          "t02",
+          "t01"
+        ],
+        "pool": [
+          "a20",
+          "a21",
+          "a28",
+          "a37",
+          "a27",
+          "e01",
+          "e03",
+          "a14",
+          "a23",
+          "a11",
+          "e02",
+          "a10",
+          "t03",
+          "t02",
+          "t01",
+          "b03"
+        ],
+        "ms": 72.222,
+        "count": 16,
+        "history": true
+      },
+      {
+        "id": "q28",
+        "question": "Dame la URL del esquema de Lince que compartimos en noviembre",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e01",
+          "a08",
+          "a09",
+          "a07",
+          "b03",
+          "a38",
+          "a06",
+          "a23",
+          "a11",
+          "a27",
+          "a04",
+          "a05"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e01",
+          "a08",
+          "a09"
+        ],
+        "pool": [
+          "e01",
+          "a08",
+          "a09",
+          "a07",
+          "b03",
+          "a38",
+          "a06",
+          "a23",
+          "a11",
+          "a27",
+          "a04",
+          "a05",
+          "e03",
+          "e02"
+        ],
+        "ms": 43.06,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "q29",
+        "question": "Como se llamaba el archivo de configuracion de Nexo?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e02",
+          "a25",
+          "a32",
+          "a33",
+          "b04",
+          "a05",
+          "a03",
+          "e03",
+          "a39",
+          "a06",
+          "b03",
+          "a10"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e02",
+          "a25",
+          "a32"
+        ],
+        "pool": [
+          "e02",
+          "a25",
+          "a32",
+          "a33",
+          "b04",
+          "a05",
+          "a03",
+          "e03",
+          "a39",
+          "a06",
+          "b03",
+          "a10",
+          "e01",
+          "a26"
+        ],
+        "ms": 55.601,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "q30",
+        "question": "Recupera el ticket AX-9182",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e03",
+          "a18",
+          "b02",
+          "b04",
+          "a27",
+          "b03",
+          "a05",
+          "a26",
+          "a03",
+          "a04",
+          "a34",
+          "a17"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e03",
+          "a18",
+          "b02"
+        ],
+        "pool": [
+          "e03",
+          "a18",
+          "b02",
+          "b04",
+          "a27",
+          "b03",
+          "a05",
+          "a26",
+          "a03",
+          "a04",
+          "a34",
+          "a17",
+          "e02"
+        ],
+        "ms": 66.413,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "q31",
+        "question": "Cual es la comida favorita del usuario?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a36",
+          "a09",
+          "a32",
+          "a01",
+          "a05",
+          "a08",
+          "a12",
+          "a17",
+          "a18",
+          "e02",
+          "a29",
+          "a03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a36",
+          "a09",
+          "a32"
+        ],
+        "pool": [
+          "a36",
+          "a09",
+          "a32",
+          "a01",
+          "a05",
+          "a08",
+          "a12",
+          "a17",
+          "a18",
+          "e02",
+          "a29",
+          "a03",
+          "e01"
+        ],
+        "ms": 67.415,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "q32",
+        "question": "Que GPU tiene el equipo de Boreal?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a28",
+          "a37",
+          "a21",
+          "a20",
+          "a15",
+          "a16",
+          "a40",
+          "a14",
+          "a10",
+          "e03",
+          "a09",
+          "a18"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a28",
+          "a37",
+          "a21"
+        ],
+        "pool": [
+          "a28",
+          "a37",
+          "a21",
+          "a20",
+          "a15",
+          "a16",
+          "a40",
+          "a14",
+          "a10",
+          "e03",
+          "a09",
+          "a18",
+          "a35",
+          "a33",
+          "e02",
+          "e01"
+        ],
+        "ms": 43.052,
+        "count": 16,
+        "history": false
+      },
+      {
+        "id": "q33",
+        "question": "Cual es el sueldo mensual de Marta?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a40",
+          "a27",
+          "a04",
+          "a20",
+          "a39",
+          "a05",
+          "a36",
+          "a21",
+          "a08",
+          "e03",
+          "a09",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a40",
+          "a27",
+          "a04"
+        ],
+        "pool": [
+          "a40",
+          "a27",
+          "a04",
+          "a20",
+          "a39",
+          "a05",
+          "a36",
+          "a21",
+          "a08",
+          "e03",
+          "a09",
+          "a06",
+          "e02",
+          "e01",
+          "a26"
+        ],
+        "ms": 50.747,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "q34",
+        "question": "Cual es la contrasena de la base de datos de Faro?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a01",
+          "a03",
+          "a05",
+          "a06",
+          "a04",
+          "a35",
+          "a02",
+          "a08",
+          "a40",
+          "a23",
+          "a22",
+          "a24"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a01",
+          "a03",
+          "a05"
+        ],
+        "pool": [
+          "a01",
+          "a03",
+          "a05",
+          "a06",
+          "a04",
+          "a35",
+          "a02",
+          "a08",
+          "a40",
+          "a23",
+          "a22",
+          "a24",
+          "e02",
+          "e01",
+          "e03"
+        ],
+        "ms": 63.606,
+        "count": 15,
+        "history": false
+      }
+    ],
+    "metrics": {
+      "queries": 34,
+      "answerable": 30,
+      "top3_diagnostic_complete": 29,
+      "candidate_hit": 30,
+      "candidate_complete": 30,
+      "forbidden_in_pool": 5,
+      "unknown": 4,
+      "empty_unknown": 0,
+      "median_ms": 45.45,
+      "median_candidates": 15.0,
+      "max_candidates": 18
+    }
+  },
+  "independent": {
+    "rows": [
+      {
+        "id": "n01",
+        "question": "Que base principal usa Bruma y cual usa su respaldo?",
+        "expected": [
+          "a01",
+          "a03"
+        ],
+        "forbidden": [
+          "t01"
+        ],
+        "primary": [
+          "a03",
+          "a02",
+          "a01",
+          "a05",
+          "a19",
+          "a04",
+          "e01",
+          "e02",
+          "a09",
+          "a20",
+          "a06",
+          "b02"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a03",
+          "a02",
+          "a01"
+        ],
+        "pool": [
+          "a03",
+          "a02",
+          "a01",
+          "a05",
+          "a19",
+          "a04",
+          "e01",
+          "e02",
+          "a09",
+          "a20",
+          "a06",
+          "b02"
+        ],
+        "ms": 41.777,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "n02",
+        "question": "Que formatos de Bruma ya funcionan y cuales faltan?",
+        "expected": [
+          "a04",
+          "a05"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a05",
+          "a02",
+          "a04",
+          "a03",
+          "a01",
+          "e01",
+          "a19",
+          "a20",
+          "b02",
+          "a17",
+          "e02",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a05",
+          "a02",
+          "a04"
+        ],
+        "pool": [
+          "a05",
+          "a02",
+          "a04",
+          "a03",
+          "a01",
+          "e01",
+          "a19",
+          "a20",
+          "b02",
+          "a17",
+          "e02",
+          "a06",
+          "e03"
+        ],
+        "ms": 32.921,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "n03",
+        "question": "Ya migro Vela a CockroachDB?",
+        "expected": [
+          "a06",
+          "a07"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a07",
+          "a06",
+          "a20",
+          "a09",
+          "e02",
+          "a08",
+          "a03",
+          "a01",
+          "a12",
+          "a05",
+          "a04",
+          "e01"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a07",
+          "a06",
+          "a20"
+        ],
+        "pool": [
+          "a07",
+          "a06",
+          "a20",
+          "a09",
+          "e02",
+          "a08",
+          "a03",
+          "a01",
+          "a12",
+          "a05",
+          "a04",
+          "e01"
+        ],
+        "ms": 40.236,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "n04",
+        "question": "Vela permite entrar a produccion con contrasena?",
+        "expected": [
+          "a08"
+        ],
+        "forbidden": [
+          "a09"
+        ],
+        "primary": [
+          "a09",
+          "a06",
+          "a20",
+          "e02",
+          "a08",
+          "a07",
+          "a05",
+          "a04",
+          "a03",
+          "a01",
+          "a16",
+          "a19"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a09",
+          "a06",
+          "a20"
+        ],
+        "pool": [
+          "a09",
+          "a06",
+          "a20",
+          "e02",
+          "a08",
+          "a07",
+          "a05",
+          "a04",
+          "a03",
+          "a01",
+          "a16",
+          "a19",
+          "a10"
+        ],
+        "ms": 33.031,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "n05",
+        "question": "Puedo publicar cualquier archivo de Arco en internet?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a10",
+          "a11",
+          "a13",
+          "a12",
+          "a16",
+          "e01",
+          "a17",
+          "a04",
+          "a18",
+          "a20",
+          "a08",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a10",
+          "a11",
+          "a13"
+        ],
+        "pool": [
+          "a10",
+          "a11",
+          "a13",
+          "a12",
+          "a16",
+          "e01",
+          "a17",
+          "a04",
+          "a18",
+          "a20",
+          "a08",
+          "a06",
+          "e02",
+          "e03"
+        ],
+        "ms": 33.749,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "n06",
+        "question": "Redis ya fue autorizado para Arco?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a12",
+          "a10",
+          "a13",
+          "a11",
+          "a04",
+          "a03",
+          "e01",
+          "e02",
+          "a16",
+          "a17",
+          "a05",
+          "a09"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a12",
+          "a10",
+          "a13"
+        ],
+        "pool": [
+          "a12",
+          "a10",
+          "a13",
+          "a11",
+          "a04",
+          "a03",
+          "e01",
+          "e02",
+          "a16",
+          "a17",
+          "a05",
+          "a09"
+        ],
+        "ms": 61.279,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "n07",
+        "question": "Cuando y donde sera la reunion de Cauce?",
+        "expected": [
+          "a14",
+          "a15"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "primary": [
+          "a14",
+          "a15",
+          "a16",
+          "e01",
+          "a05",
+          "e02",
+          "a07",
+          "a11",
+          "a20",
+          "a09",
+          "a13",
+          "a04"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a14",
+          "a15",
+          "a16"
+        ],
+        "pool": [
+          "a14",
+          "a15",
+          "a16",
+          "e01",
+          "a05",
+          "e02",
+          "a07",
+          "a11",
+          "a20",
+          "a09",
+          "a13",
+          "a04",
+          "e03",
+          "a17"
+        ],
+        "ms": 60.512,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "n08",
+        "question": "Como se verifica la integridad de los archivos comprimidos que sube Cauce?",
+        "expected": [
+          "a16",
+          "a17",
+          "a18"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a16",
+          "a17",
+          "a15",
+          "a18",
+          "a09",
+          "a03",
+          "a14",
+          "a10",
+          "a19",
+          "e01",
+          "a11",
+          "a05"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a16",
+          "a17",
+          "a15"
+        ],
+        "pool": [
+          "a16",
+          "a17",
+          "a15",
+          "a18",
+          "a09",
+          "a03",
+          "a14",
+          "a10",
+          "a19",
+          "e01",
+          "a11",
+          "a05",
+          "e02",
+          "e03"
+        ],
+        "ms": 61.341,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "n09",
+        "question": "Que sensor tenia el antiguo dispositivo Loto?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b01",
+          "b03",
+          "b02",
+          "a19",
+          "a04",
+          "a03",
+          "a16",
+          "e01",
+          "a05",
+          "a06",
+          "a09",
+          "a13"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b01",
+          "b03",
+          "b02"
+        ],
+        "pool": [
+          "b01",
+          "b03",
+          "b02",
+          "a19",
+          "a04",
+          "a03",
+          "a16",
+          "e01",
+          "a05",
+          "a06",
+          "a09",
+          "a13",
+          "t01",
+          "t02",
+          "t03",
+          "e03",
+          "e02"
+        ],
+        "ms": 57.581,
+        "count": 17,
+        "history": true
+      },
+      {
+        "id": "n10",
+        "question": "Recupera INV-3907",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b03",
+          "a04",
+          "b02",
+          "a05",
+          "a20",
+          "e03",
+          "a07",
+          "a10",
+          "e01",
+          "a17",
+          "a16",
+          "a12"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "b03",
+          "a04",
+          "b02"
+        ],
+        "pool": [
+          "b03",
+          "a04",
+          "b02",
+          "a05",
+          "a20",
+          "e03",
+          "a07",
+          "a10",
+          "e01",
+          "a17",
+          "a16",
+          "a12"
+        ],
+        "ms": 59.61,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "n11",
+        "question": "Que base principal tenia Bruma antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a05",
+          "a03",
+          "a02",
+          "a01",
+          "a19",
+          "a04",
+          "e01",
+          "e02",
+          "b02",
+          "a09",
+          "a07",
+          "a15"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "pool": [
+          "a05",
+          "a03",
+          "a02",
+          "a01",
+          "a19",
+          "a04",
+          "e01",
+          "e02",
+          "b02",
+          "a09",
+          "a07",
+          "a15",
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "ms": 60.21,
+        "count": 15,
+        "history": true
+      },
+      {
+        "id": "n12",
+        "question": "Que color tenia anteriormente Arco?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a13",
+          "a11",
+          "a10",
+          "a12",
+          "a04",
+          "b03",
+          "b02",
+          "a17",
+          "e01",
+          "b01",
+          "a16",
+          "a05"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "pool": [
+          "a13",
+          "a11",
+          "a10",
+          "a12",
+          "a04",
+          "b03",
+          "b02",
+          "a17",
+          "e01",
+          "b01",
+          "a16",
+          "a05",
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "ms": 67.348,
+        "count": 15,
+        "history": true
+      },
+      {
+        "id": "n13",
+        "question": "Dame el enlace al esquema YAML que compartimos en agosto",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e01",
+          "a05",
+          "a20",
+          "e02",
+          "a03",
+          "a18",
+          "a17",
+          "a04",
+          "a11",
+          "a06",
+          "a01",
+          "a07"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e01",
+          "a05",
+          "a20"
+        ],
+        "pool": [
+          "e01",
+          "a05",
+          "a20",
+          "e02",
+          "a03",
+          "a18",
+          "a17",
+          "a04",
+          "a11",
+          "a06",
+          "a01",
+          "a07",
+          "e03"
+        ],
+        "ms": 80.492,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "n14",
+        "question": "Cual es el nombre exacto del archivo de configuracion de Vela?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e02",
+          "a20",
+          "a09",
+          "a07",
+          "a08",
+          "a06",
+          "a16",
+          "a04",
+          "a17",
+          "a05",
+          "b03",
+          "e01"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e02",
+          "a20",
+          "a09"
+        ],
+        "pool": [
+          "e02",
+          "a20",
+          "a09",
+          "a07",
+          "a08",
+          "a06",
+          "a16",
+          "a04",
+          "a17",
+          "a05",
+          "b03",
+          "e01",
+          "e03"
+        ],
+        "ms": 40.848,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "n15",
+        "question": "Cual era el numero del ticket QZ-7849?",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e03",
+          "a17",
+          "b03",
+          "a18",
+          "b02",
+          "a04",
+          "a13",
+          "e01",
+          "a09",
+          "e02",
+          "a07",
+          "a16"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "e03",
+          "a17",
+          "b03"
+        ],
+        "pool": [
+          "e03",
+          "a17",
+          "b03",
+          "a18",
+          "b02",
+          "a04",
+          "a13",
+          "e01",
+          "a09",
+          "e02",
+          "a07",
+          "a16",
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "ms": 37.157,
+        "count": 15,
+        "history": true
+      },
+      {
+        "id": "n16",
+        "question": "Que GPU usa la maquina de pruebas de Bruma?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a19",
+          "a02",
+          "a03",
+          "a01",
+          "a05",
+          "a04",
+          "e01",
+          "a09",
+          "b02",
+          "b01",
+          "a06",
+          "a16"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a19",
+          "a02",
+          "a03"
+        ],
+        "pool": [
+          "a19",
+          "a02",
+          "a03",
+          "a01",
+          "a05",
+          "a04",
+          "e01",
+          "a09",
+          "b02",
+          "b01",
+          "a06",
+          "a16",
+          "e02",
+          "e03"
+        ],
+        "ms": 62.453,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "n17",
+        "question": "Cual es la direccion postal del equipo de Arco?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a11",
+          "a13",
+          "a10",
+          "a12",
+          "a04",
+          "a19",
+          "a16",
+          "a17",
+          "e01",
+          "a03",
+          "a20",
+          "b03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a11",
+          "a13",
+          "a10"
+        ],
+        "pool": [
+          "a11",
+          "a13",
+          "a10",
+          "a12",
+          "a04",
+          "a19",
+          "a16",
+          "a17",
+          "e01",
+          "a03",
+          "a20",
+          "b03",
+          "e02",
+          "e03"
+        ],
+        "ms": 38.48,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "n18",
+        "question": "Cual es el presupuesto anual de Cauce?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a16",
+          "a14",
+          "a15",
+          "a05",
+          "a11",
+          "a03",
+          "a13",
+          "a19",
+          "e02",
+          "e01",
+          "a04",
+          "b03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a16",
+          "a14",
+          "a15"
+        ],
+        "pool": [
+          "a16",
+          "a14",
+          "a15",
+          "a05",
+          "a11",
+          "a03",
+          "a13",
+          "a19",
+          "e02",
+          "e01",
+          "a04",
+          "b03",
+          "e03",
+          "a17"
+        ],
+        "ms": 66.936,
+        "count": 14,
+        "history": false
+      }
+    ],
+    "metrics": {
+      "queries": 18,
+      "answerable": 15,
+      "top3_diagnostic_complete": 13,
+      "candidate_hit": 15,
+      "candidate_complete": 15,
+      "forbidden_in_pool": 1,
+      "unknown": 3,
+      "empty_unknown": 0,
+      "median_ms": 58.6,
+      "median_candidates": 14.0,
+      "max_candidates": 17
+    }
+  },
+  "adaptive": {
+    "rows": [
+      {
+        "id": "z01",
+        "question": "Que lenguaje usa Marea?",
+        "expected": [
+          "a01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a01",
+          "a05",
+          "a03",
+          "a18",
+          "a02",
+          "a04",
+          "e01",
+          "a12",
+          "a16",
+          "a20",
+          "a15",
+          "a21"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a01",
+          "a05",
+          "a03"
+        ],
+        "pool": [
+          "a01",
+          "a05",
+          "a03",
+          "a18",
+          "a02",
+          "a04",
+          "e01",
+          "a12",
+          "a16",
+          "a20",
+          "a15",
+          "a21"
+        ],
+        "ms": 51.652,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "z02",
+        "question": "Que base principal usa Marea y cual utiliza la herramienta de analisis?",
+        "expected": [
+          "a01",
+          "a02"
+        ],
+        "forbidden": [
+          "t01"
+        ],
+        "primary": [
+          "a02",
+          "a01",
+          "a03",
+          "a05",
+          "a18",
+          "a04",
+          "e01",
+          "a12",
+          "a21",
+          "a20",
+          "a15",
+          "a07"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a02",
+          "a01",
+          "a03"
+        ],
+        "pool": [
+          "a02",
+          "a01",
+          "a03",
+          "a05",
+          "a18",
+          "a04",
+          "e01",
+          "a12",
+          "a21",
+          "a20",
+          "a15",
+          "a07",
+          "e02",
+          "e03"
+        ],
+        "ms": 56.221,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "z03",
+        "question": "Que formatos ya exporta Marea y cuales le faltan importar?",
+        "expected": [
+          "a03",
+          "a04"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a03",
+          "a04",
+          "a05",
+          "a02",
+          "a01",
+          "a18",
+          "e01",
+          "a08",
+          "a10",
+          "a16",
+          "a20",
+          "b03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a03",
+          "a04",
+          "a05"
+        ],
+        "pool": [
+          "a03",
+          "a04",
+          "a05",
+          "a02",
+          "a01",
+          "a18",
+          "e01",
+          "a08",
+          "a10",
+          "a16",
+          "a20",
+          "b03"
+        ],
+        "ms": 32.287,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "z04",
+        "question": "Cual es la version actual de Marea?",
+        "expected": [
+          "a05"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a05",
+          "a03",
+          "a18",
+          "a01",
+          "a04",
+          "a02",
+          "e01",
+          "a20",
+          "a21",
+          "a07",
+          "b01",
+          "a16"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a05",
+          "a03",
+          "a18"
+        ],
+        "pool": [
+          "a05",
+          "a03",
+          "a18",
+          "a01",
+          "a04",
+          "a02",
+          "e01",
+          "a20",
+          "a21",
+          "a07",
+          "b01",
+          "a16",
+          "e02",
+          "e03"
+        ],
+        "ms": 50.363,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "z05",
+        "question": "Cedro ya funciona sobre Kubernetes o sigue con otro sistema?",
+        "expected": [
+          "a06",
+          "a07"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a07",
+          "a06",
+          "a08",
+          "a19",
+          "a09",
+          "e02",
+          "a01",
+          "a12",
+          "b03",
+          "a04",
+          "a17",
+          "e03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a07",
+          "a06",
+          "a08"
+        ],
+        "pool": [
+          "a07",
+          "a06",
+          "a08",
+          "a19",
+          "a09",
+          "e02",
+          "a01",
+          "a12",
+          "b03",
+          "a04",
+          "a17",
+          "e03",
+          "a03"
+        ],
+        "ms": 37.127,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "z06",
+        "question": "Puedo autenticarme con contrasena en produccion de Cedro?",
+        "expected": [
+          "a08"
+        ],
+        "forbidden": [
+          "a09"
+        ],
+        "primary": [
+          "a08",
+          "a09",
+          "a19",
+          "e02",
+          "a06",
+          "a07",
+          "a10",
+          "e03",
+          "a12",
+          "a21",
+          "b02",
+          "e01"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a08",
+          "a09",
+          "a19"
+        ],
+        "pool": [
+          "a08",
+          "a09",
+          "a19",
+          "e02",
+          "a06",
+          "a07",
+          "a10",
+          "e03",
+          "a12",
+          "a21",
+          "b02",
+          "e01"
+        ],
+        "ms": 39.447,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "z07",
+        "question": "Puedo publicar cualquier documento de Olmo en internet?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a11",
+          "a10",
+          "a20",
+          "e01",
+          "a22",
+          "a03",
+          "a19",
+          "a04",
+          "e02",
+          "a08",
+          "a16",
+          "a09"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a11",
+          "a10",
+          "a20"
+        ],
+        "pool": [
+          "a11",
+          "a10",
+          "a20",
+          "e01",
+          "a22",
+          "a03",
+          "a19",
+          "a04",
+          "e02",
+          "a08",
+          "a16",
+          "a09",
+          "e03"
+        ],
+        "ms": 61.172,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "z08",
+        "question": "Como prefiere estudiar el usuario?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a12",
+          "a09",
+          "a19",
+          "a20",
+          "a02",
+          "e01",
+          "a10",
+          "a08",
+          "a21",
+          "e02",
+          "a03",
+          "a07"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a12",
+          "a09",
+          "a19"
+        ],
+        "pool": [
+          "a12",
+          "a09",
+          "a19",
+          "a20",
+          "a02",
+          "e01",
+          "a10",
+          "a08",
+          "a21",
+          "e02",
+          "a03",
+          "a07",
+          "e03"
+        ],
+        "ms": 81.343,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "z09",
+        "question": "Cuando y donde se celebrara la reunion de Aurora?",
+        "expected": [
+          "a13",
+          "a14"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "primary": [
+          "a13",
+          "a14",
+          "a21",
+          "a15",
+          "e01",
+          "a22",
+          "e03",
+          "e02",
+          "a19",
+          "a09",
+          "a08",
+          "a10"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a13",
+          "a14",
+          "a21"
+        ],
+        "pool": [
+          "a13",
+          "a14",
+          "a21",
+          "a15",
+          "e01",
+          "a22",
+          "e03",
+          "e02",
+          "a19",
+          "a09",
+          "a08",
+          "a10"
+        ],
+        "ms": 55.066,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "z10",
+        "question": "Que puerto seguro usa el servicio de notificaciones de Aurora?",
+        "expected": [
+          "a15",
+          "a16",
+          "a17"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a15",
+          "a21",
+          "a13",
+          "a14",
+          "a17",
+          "b03",
+          "a16",
+          "a09",
+          "a04",
+          "e03",
+          "e02",
+          "a08"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a15",
+          "a21",
+          "a13"
+        ],
+        "pool": [
+          "a15",
+          "a21",
+          "a13",
+          "a14",
+          "a17",
+          "b03",
+          "a16",
+          "a09",
+          "a04",
+          "e03",
+          "e02",
+          "a08",
+          "e01"
+        ],
+        "ms": 39.457,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "z11",
+        "question": "Cuanta RAM tiene la maquina de desarrollo de Marea?",
+        "expected": [
+          "a18"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a18",
+          "a01",
+          "a05",
+          "a02",
+          "a03",
+          "a04",
+          "b03",
+          "e01",
+          "b01",
+          "a12",
+          "a21",
+          "a20"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a18",
+          "a01",
+          "a05"
+        ],
+        "pool": [
+          "a18",
+          "a01",
+          "a05",
+          "a02",
+          "a03",
+          "a04",
+          "b03",
+          "e01",
+          "b01",
+          "a12",
+          "a21",
+          "a20",
+          "e02",
+          "e03"
+        ],
+        "ms": 40.025,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "z12",
+        "question": "Dame el enlace del tutorial de Cedro",
+        "expected": [
+          "a19"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a19",
+          "a09",
+          "a08",
+          "e02",
+          "a06",
+          "e01",
+          "a12",
+          "a07",
+          "a03",
+          "a10",
+          "a11",
+          "a20"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a19",
+          "a09",
+          "a08"
+        ],
+        "pool": [
+          "a19",
+          "a09",
+          "a08",
+          "e02",
+          "a06",
+          "e01",
+          "a12",
+          "a07",
+          "a03",
+          "a10",
+          "a11",
+          "a20",
+          "e03"
+        ],
+        "ms": 57.161,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "z13",
+        "question": "Que color tiene Olmo actualmente?",
+        "expected": [
+          "a20"
+        ],
+        "forbidden": [
+          "t02"
+        ],
+        "primary": [
+          "a20",
+          "a11",
+          "a10",
+          "a22",
+          "a14",
+          "e01",
+          "a19",
+          "a21",
+          "b01",
+          "e02",
+          "a13",
+          "a05"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a20",
+          "a11",
+          "a10"
+        ],
+        "pool": [
+          "a20",
+          "a11",
+          "a10",
+          "a22",
+          "a14",
+          "e01",
+          "a19",
+          "a21",
+          "b01",
+          "e02",
+          "a13",
+          "a05"
+        ],
+        "ms": 38.484,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "z14",
+        "question": "Que sensor de presion tenia el antiguo prototipo Roca?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b01",
+          "b02",
+          "a16",
+          "b03",
+          "a15",
+          "e03",
+          "a01",
+          "a17",
+          "e01",
+          "a20",
+          "a02",
+          "e02"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b01",
+          "b02",
+          "a16"
+        ],
+        "pool": [
+          "b01",
+          "b02",
+          "a16",
+          "b03",
+          "a15",
+          "e03",
+          "a01",
+          "a17",
+          "e01",
+          "a20",
+          "a02",
+          "e02",
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "ms": 40.62,
+        "count": 15,
+        "history": true
+      },
+      {
+        "id": "z15",
+        "question": "Recupera el inventario MT-6308",
+        "expected": [
+          "b02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b02",
+          "e03",
+          "a04",
+          "a10",
+          "b03",
+          "e02",
+          "a08",
+          "a09",
+          "a03",
+          "e01",
+          "a22",
+          "a02"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "b02",
+          "e03",
+          "a04"
+        ],
+        "pool": [
+          "b02",
+          "e03",
+          "a04",
+          "a10",
+          "b03",
+          "e02",
+          "a08",
+          "a09",
+          "a03",
+          "e01",
+          "a22",
+          "a02"
+        ],
+        "ms": 32.9,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "z16",
+        "question": "Que puerto usaba Niebla?",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b03",
+          "a17",
+          "a16",
+          "a21",
+          "a04",
+          "a02",
+          "a03",
+          "e02",
+          "a01",
+          "a06",
+          "e01",
+          "a15"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b03",
+          "a17",
+          "a16"
+        ],
+        "pool": [
+          "b03",
+          "a17",
+          "a16",
+          "a21",
+          "a04",
+          "a02",
+          "a03",
+          "e02",
+          "a01",
+          "a06",
+          "e01",
+          "a15",
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "ms": 62.756,
+        "count": 15,
+        "history": true
+      },
+      {
+        "id": "z17",
+        "question": "Que base principal utilizaba Marea antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [
+          "a01"
+        ],
+        "primary": [
+          "a01",
+          "a05",
+          "a03",
+          "a18",
+          "a02",
+          "a04",
+          "e01",
+          "b03",
+          "b01",
+          "a20",
+          "b02",
+          "a21"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "pool": [
+          "a01",
+          "a05",
+          "a03",
+          "a18",
+          "a02",
+          "a04",
+          "e01",
+          "b03",
+          "b01",
+          "a20",
+          "b02",
+          "a21",
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "ms": 39.27,
+        "count": 15,
+        "history": true
+      },
+      {
+        "id": "z18",
+        "question": "Que color tenia anteriormente Olmo?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [
+          "a20"
+        ],
+        "primary": [
+          "a20",
+          "a11",
+          "a10",
+          "a22",
+          "e01",
+          "a14",
+          "b01",
+          "b02",
+          "a19",
+          "e02",
+          "a16",
+          "a13"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "pool": [
+          "a20",
+          "a11",
+          "a10",
+          "a22",
+          "e01",
+          "a14",
+          "b01",
+          "b02",
+          "a19",
+          "e02",
+          "a16",
+          "a13",
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "ms": 54.513,
+        "count": 15,
+        "history": true
+      },
+      {
+        "id": "z19",
+        "question": "Que dia estaba prevista originalmente la reunion de Aurora?",
+        "expected": [
+          "t03"
+        ],
+        "forbidden": [
+          "a13"
+        ],
+        "primary": [
+          "a13",
+          "a14",
+          "a21",
+          "a15",
+          "a22",
+          "e01",
+          "e03",
+          "e02",
+          "a10",
+          "a19",
+          "a08",
+          "a12"
+        ],
+        "historical": [
+          "t03",
+          "t02",
+          "t01"
+        ],
+        "top3_diagnostic": [
+          "t03",
+          "t02",
+          "t01"
+        ],
+        "pool": [
+          "a13",
+          "a14",
+          "a21",
+          "a15",
+          "a22",
+          "e01",
+          "e03",
+          "e02",
+          "a10",
+          "a19",
+          "a08",
+          "a12",
+          "t03",
+          "t02",
+          "t01"
+        ],
+        "ms": 78.495,
+        "count": 15,
+        "history": true
+      },
+      {
+        "id": "z20",
+        "question": "Que enlace al esquema ODS compartimos en octubre?",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e01",
+          "a04",
+          "a11",
+          "a03",
+          "a10",
+          "a22",
+          "a19",
+          "a13",
+          "a02",
+          "e02",
+          "a21",
+          "a12"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e01",
+          "a04",
+          "a11"
+        ],
+        "pool": [
+          "e01",
+          "a04",
+          "a11",
+          "a03",
+          "a10",
+          "a22",
+          "a19",
+          "a13",
+          "a02",
+          "e02",
+          "a21",
+          "a12"
+        ],
+        "ms": 59.78,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "z21",
+        "question": "Como se llama el fichero TOML de autenticacion de Cedro?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e02",
+          "a08",
+          "a09",
+          "a19",
+          "a06",
+          "a10",
+          "e03",
+          "a07",
+          "a20",
+          "b02",
+          "a17",
+          "a21"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e02",
+          "a08",
+          "a09"
+        ],
+        "pool": [
+          "e02",
+          "a08",
+          "a09",
+          "a19",
+          "a06",
+          "a10",
+          "e03",
+          "a07",
+          "a20",
+          "b02",
+          "a17",
+          "a21",
+          "e01"
+        ],
+        "ms": 37.603,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "z22",
+        "question": "Recuerdas el ticket SR-8204?",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e03",
+          "b02",
+          "b03",
+          "a21",
+          "e01",
+          "a13",
+          "b01",
+          "a14",
+          "e02",
+          "a08",
+          "a10",
+          "a12"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e03",
+          "b02",
+          "b03"
+        ],
+        "pool": [
+          "e03",
+          "b02",
+          "b03",
+          "a21",
+          "e01",
+          "a13",
+          "b01",
+          "a14",
+          "e02",
+          "a08",
+          "a10",
+          "a12"
+        ],
+        "ms": 38.165,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "z23",
+        "question": "Que comida prefiere el usuario?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a12",
+          "a09",
+          "a20",
+          "a21",
+          "e01",
+          "e02",
+          "a08",
+          "e03",
+          "a10",
+          "b03",
+          "a15",
+          "a19"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a12",
+          "a09",
+          "a20"
+        ],
+        "pool": [
+          "a12",
+          "a09",
+          "a20",
+          "a21",
+          "e01",
+          "e02",
+          "a08",
+          "e03",
+          "a10",
+          "b03",
+          "a15",
+          "a19"
+        ],
+        "ms": 62.462,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "z24",
+        "question": "Cuanta VRAM tiene la maquina de desarrollo de Marea?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a18",
+          "a05",
+          "a01",
+          "a03",
+          "a02",
+          "a04",
+          "b01",
+          "e01",
+          "b03",
+          "a12",
+          "e03",
+          "a07"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a18",
+          "a05",
+          "a01"
+        ],
+        "pool": [
+          "a18",
+          "a05",
+          "a01",
+          "a03",
+          "a02",
+          "a04",
+          "b01",
+          "e01",
+          "b03",
+          "a12",
+          "e03",
+          "a07",
+          "e02"
+        ],
+        "ms": 40.847,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "z25",
+        "question": "Cual es la fecha de nacimiento de Diego?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a21",
+          "a13",
+          "e01",
+          "a02",
+          "a12",
+          "a19",
+          "e03",
+          "a22",
+          "a09",
+          "e02",
+          "a08",
+          "a18"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a21",
+          "a13",
+          "e01"
+        ],
+        "pool": [
+          "a21",
+          "a13",
+          "e01",
+          "a02",
+          "a12",
+          "a19",
+          "e03",
+          "a22",
+          "a09",
+          "e02",
+          "a08",
+          "a18",
+          "a14"
+        ],
+        "ms": 39.385,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "z26",
+        "question": "Que contrasena utiliza Cedro en produccion?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a08",
+          "a09",
+          "a06",
+          "a19",
+          "e02",
+          "a07",
+          "a12",
+          "a22",
+          "a20",
+          "b02",
+          "b03",
+          "a01"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a08",
+          "a09",
+          "a06"
+        ],
+        "pool": [
+          "a08",
+          "a09",
+          "a06",
+          "a19",
+          "e02",
+          "a07",
+          "a12",
+          "a22",
+          "a20",
+          "b02",
+          "b03",
+          "a01",
+          "e01"
+        ],
+        "ms": 57.885,
+        "count": 13,
+        "history": false
+      }
+    ],
+    "metrics": {
+      "queries": 26,
+      "answerable": 22,
+      "top3_diagnostic_complete": 21,
+      "candidate_hit": 22,
+      "candidate_complete": 22,
+      "forbidden_in_pool": 4,
+      "unknown": 4,
+      "empty_unknown": 0,
+      "median_ms": 45.61,
+      "median_candidates": 13.0,
+      "max_candidates": 15
+    }
+  },
+  "fresh": {
+    "rows": [
+      {
+        "id": "w01",
+        "question": "En que lenguaje esta programada la API Juniper?",
+        "expected": [
+          "a01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a01",
+          "a21",
+          "a03",
+          "a04",
+          "a02",
+          "a24",
+          "a07",
+          "e01",
+          "a11",
+          "a06",
+          "a05",
+          "a17"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a01",
+          "a21",
+          "a03"
+        ],
+        "pool": [
+          "a01",
+          "a21",
+          "a03",
+          "a04",
+          "a02",
+          "a24",
+          "a07",
+          "e01",
+          "a11",
+          "a06",
+          "a05",
+          "a17",
+          "e03",
+          "e02"
+        ],
+        "ms": 57.902,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "w02",
+        "question": "Que motores usa Juniper en la API y en el inventario offline?",
+        "expected": [
+          "a01",
+          "a02"
+        ],
+        "forbidden": [
+          "t01"
+        ],
+        "primary": [
+          "a02",
+          "a01",
+          "a24",
+          "a03",
+          "a04",
+          "a21",
+          "e01",
+          "a07",
+          "a05",
+          "a06",
+          "a17",
+          "a11"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a02",
+          "a01",
+          "a24"
+        ],
+        "pool": [
+          "a02",
+          "a01",
+          "a24",
+          "a03",
+          "a04",
+          "a21",
+          "e01",
+          "a07",
+          "a05",
+          "a06",
+          "a17",
+          "a11",
+          "b02",
+          "e03",
+          "e02"
+        ],
+        "ms": 62.611,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "w03",
+        "question": "Que formato falta importar en Juniper?",
+        "expected": [
+          "a04"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a04",
+          "a03",
+          "a21",
+          "e01",
+          "a02",
+          "a24",
+          "a01",
+          "a16",
+          "a05",
+          "a17",
+          "a06",
+          "a11"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a04",
+          "a03",
+          "a21"
+        ],
+        "pool": [
+          "a04",
+          "a03",
+          "a21",
+          "e01",
+          "a02",
+          "a24",
+          "a01",
+          "a16",
+          "a05",
+          "a17",
+          "a06",
+          "a11",
+          "e03",
+          "e02"
+        ],
+        "ms": 80.923,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "w04",
+        "question": "Ya se cambio Cerezo a Kubernetes?",
+        "expected": [
+          "a05"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a05",
+          "a06",
+          "a07",
+          "a08",
+          "a22",
+          "a23",
+          "a20",
+          "a21",
+          "e01",
+          "a17",
+          "a09",
+          "e02"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a05",
+          "a06",
+          "a07"
+        ],
+        "pool": [
+          "a05",
+          "a06",
+          "a07",
+          "a08",
+          "a22",
+          "a23",
+          "a20",
+          "a21",
+          "e01",
+          "a17",
+          "a09",
+          "e02",
+          "e03"
+        ],
+        "ms": 57.528,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "w05",
+        "question": "Se permite usar HTTP sin cifrar en la API publica de Cerezo?",
+        "expected": [
+          "a07"
+        ],
+        "forbidden": [
+          "a06"
+        ],
+        "primary": [
+          "a07",
+          "a06",
+          "a08",
+          "a22",
+          "a05",
+          "a01",
+          "a09",
+          "a17",
+          "a16",
+          "a03",
+          "e01",
+          "a04"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a07",
+          "a06",
+          "a08"
+        ],
+        "pool": [
+          "a07",
+          "a06",
+          "a08",
+          "a22",
+          "a05",
+          "a01",
+          "a09",
+          "a17",
+          "a16",
+          "a03",
+          "e01",
+          "a04",
+          "a12",
+          "e03",
+          "e02"
+        ],
+        "ms": 60.678,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "w06",
+        "question": "Puedo enviar cualquier documento de Fresno a un cliente externo?",
+        "expected": [
+          "a09",
+          "a10"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a10",
+          "a09",
+          "e02",
+          "a20",
+          "a18",
+          "a07",
+          "a06",
+          "a19",
+          "a08",
+          "e01",
+          "a16",
+          "a03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a10",
+          "a09",
+          "e02"
+        ],
+        "pool": [
+          "a10",
+          "a09",
+          "e02",
+          "a20",
+          "a18",
+          "a07",
+          "a06",
+          "a19",
+          "a08",
+          "e01",
+          "a16",
+          "a03",
+          "e03"
+        ],
+        "ms": 59.592,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "w07",
+        "question": "Como le gusta ver el texto al usuario en una interfaz?",
+        "expected": [
+          "a11"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a11",
+          "a12",
+          "a21",
+          "a16",
+          "a22",
+          "a17",
+          "a05",
+          "a03",
+          "a10",
+          "e01",
+          "e03",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a11",
+          "a12",
+          "a21"
+        ],
+        "pool": [
+          "a11",
+          "a12",
+          "a21",
+          "a16",
+          "a22",
+          "a17",
+          "a05",
+          "a03",
+          "a10",
+          "e01",
+          "e03",
+          "a06",
+          "e02"
+        ],
+        "ms": 34.143,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "w08",
+        "question": "Cual es la fecha de entrega y presupuesto de Sauce?",
+        "expected": [
+          "a13",
+          "a14"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "primary": [
+          "a13",
+          "a14",
+          "a15",
+          "a09",
+          "e01",
+          "b03",
+          "a22",
+          "a07",
+          "a16",
+          "a05",
+          "a10",
+          "a20"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a13",
+          "a14",
+          "a15"
+        ],
+        "pool": [
+          "a13",
+          "a14",
+          "a15",
+          "a09",
+          "e01",
+          "b03",
+          "a22",
+          "a07",
+          "a16",
+          "a05",
+          "a10",
+          "a20",
+          "e02",
+          "e03"
+        ],
+        "ms": 38.217,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "w09",
+        "question": "Como verifica la integridad de sus respaldos Sauce?",
+        "expected": [
+          "a15",
+          "a16",
+          "a17"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a15",
+          "a14",
+          "a17",
+          "a13",
+          "a06",
+          "a08",
+          "a24",
+          "a22",
+          "a07",
+          "a16",
+          "a02",
+          "a09"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a15",
+          "a14",
+          "a17"
+        ],
+        "pool": [
+          "a15",
+          "a14",
+          "a17",
+          "a13",
+          "a06",
+          "a08",
+          "a24",
+          "a22",
+          "a07",
+          "a16",
+          "a02",
+          "a09",
+          "e02",
+          "e03",
+          "e01"
+        ],
+        "ms": 61.747,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "w10",
+        "question": "Cual es la version de Fresno actualmente?",
+        "expected": [
+          "a18"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a18",
+          "a20",
+          "a19",
+          "a09",
+          "a10",
+          "e02",
+          "a05",
+          "a22",
+          "a21",
+          "a06",
+          "a07",
+          "e01"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a18",
+          "a20",
+          "a19"
+        ],
+        "pool": [
+          "a18",
+          "a20",
+          "a19",
+          "a09",
+          "a10",
+          "e02",
+          "a05",
+          "a22",
+          "a21",
+          "a06",
+          "a07",
+          "e01",
+          "e03"
+        ],
+        "ms": 42.303,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "w11",
+        "question": "Dame el enlace al manual de Cerezo.",
+        "expected": [
+          "a22"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a22",
+          "a23",
+          "a07",
+          "a08",
+          "a06",
+          "a05",
+          "e01",
+          "a16",
+          "a11",
+          "a17",
+          "a10",
+          "a03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a22",
+          "a23",
+          "a07"
+        ],
+        "pool": [
+          "a22",
+          "a23",
+          "a07",
+          "a08",
+          "a06",
+          "a05",
+          "e01",
+          "a16",
+          "a11",
+          "a17",
+          "a10",
+          "a03",
+          "e02",
+          "e03"
+        ],
+        "ms": 39.824,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "w12",
+        "question": "Que sensor tenia el antiguo prototipo Arena?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b01",
+          "b03",
+          "a19",
+          "b02",
+          "a11",
+          "a21",
+          "a24",
+          "a05",
+          "a20",
+          "a17",
+          "e01",
+          "a15"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b01",
+          "b03",
+          "a19"
+        ],
+        "pool": [
+          "b01",
+          "b03",
+          "a19",
+          "b02",
+          "a11",
+          "a21",
+          "a24",
+          "a05",
+          "a20",
+          "a17",
+          "e01",
+          "a15",
+          "t02",
+          "t01",
+          "t03",
+          "e03",
+          "e02"
+        ],
+        "ms": 59.69,
+        "count": 17,
+        "history": true
+      },
+      {
+        "id": "w13",
+        "question": "Recupera OSC-5091.",
+        "expected": [
+          "b02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b02",
+          "e03",
+          "a22",
+          "a16",
+          "b03",
+          "a19",
+          "e01",
+          "a24",
+          "a15",
+          "a01",
+          "a17",
+          "a03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "b02",
+          "e03",
+          "a22"
+        ],
+        "pool": [
+          "b02",
+          "e03",
+          "a22",
+          "a16",
+          "b03",
+          "a19",
+          "e01",
+          "a24",
+          "a15",
+          "a01",
+          "a17",
+          "a03"
+        ],
+        "ms": 34.06,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "w14",
+        "question": "Que puerto usaba Brisa?",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b03",
+          "a20",
+          "a06",
+          "e01",
+          "a09",
+          "a05",
+          "a11",
+          "a13",
+          "a19",
+          "a10",
+          "a07",
+          "a16"
+        ],
+        "historical": [
+          "t03",
+          "t01",
+          "t02"
+        ],
+        "top3_diagnostic": [
+          "b03",
+          "a20",
+          "a06"
+        ],
+        "pool": [
+          "b03",
+          "a20",
+          "a06",
+          "e01",
+          "a09",
+          "a05",
+          "a11",
+          "a13",
+          "a19",
+          "a10",
+          "a07",
+          "a16",
+          "t03",
+          "t01",
+          "t02"
+        ],
+        "ms": 63.249,
+        "count": 15,
+        "history": true
+      },
+      {
+        "id": "w15",
+        "question": "Que motor principal usaba Juniper antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [
+          "a01",
+          "a02"
+        ],
+        "primary": [
+          "a21",
+          "a02",
+          "a04",
+          "a03",
+          "a24",
+          "a01",
+          "e01",
+          "a05",
+          "a19",
+          "a06",
+          "a16",
+          "a17"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "pool": [
+          "a21",
+          "a02",
+          "a04",
+          "a03",
+          "a24",
+          "a01",
+          "e01",
+          "a05",
+          "a19",
+          "a06",
+          "a16",
+          "a17",
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "ms": 85.808,
+        "count": 15,
+        "history": true
+      },
+      {
+        "id": "w16",
+        "question": "De que color era la interfaz de Juniper anteriormente?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [
+          "a21"
+        ],
+        "primary": [
+          "a21",
+          "a03",
+          "a04",
+          "a02",
+          "a01",
+          "a24",
+          "e01",
+          "a11",
+          "a05",
+          "a22",
+          "a06",
+          "a07"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "pool": [
+          "a21",
+          "a03",
+          "a04",
+          "a02",
+          "a01",
+          "a24",
+          "e01",
+          "a11",
+          "a05",
+          "a22",
+          "a06",
+          "a07",
+          "t02",
+          "t01",
+          "t03",
+          "e02",
+          "e03"
+        ],
+        "ms": 64.432,
+        "count": 17,
+        "history": true
+      },
+      {
+        "id": "w17",
+        "question": "Para que fecha estaba originalmente prevista la entrega de Sauce?",
+        "expected": [
+          "t03"
+        ],
+        "forbidden": [
+          "a13"
+        ],
+        "primary": [
+          "a13",
+          "a15",
+          "a14",
+          "e01",
+          "a16",
+          "a09",
+          "b03",
+          "a23",
+          "a05",
+          "a20",
+          "a22",
+          "e03"
+        ],
+        "historical": [
+          "t03",
+          "t01",
+          "t02"
+        ],
+        "top3_diagnostic": [
+          "t03",
+          "t01",
+          "t02"
+        ],
+        "pool": [
+          "a13",
+          "a15",
+          "a14",
+          "e01",
+          "a16",
+          "a09",
+          "b03",
+          "a23",
+          "a05",
+          "a20",
+          "a22",
+          "e03",
+          "t03",
+          "t01",
+          "t02",
+          "e02"
+        ],
+        "ms": 41.466,
+        "count": 16,
+        "history": true
+      },
+      {
+        "id": "w18",
+        "question": "Dame la URL del XML que compartimos en noviembre.",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e01",
+          "a22",
+          "a04",
+          "a16",
+          "e02",
+          "a03",
+          "a17",
+          "a06",
+          "a13",
+          "a07",
+          "a01",
+          "e03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e01",
+          "a22",
+          "a04"
+        ],
+        "pool": [
+          "e01",
+          "a22",
+          "a04",
+          "a16",
+          "e02",
+          "a03",
+          "a17",
+          "a06",
+          "a13",
+          "a07",
+          "a01",
+          "e03"
+        ],
+        "ms": 48.172,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "w19",
+        "question": "Como se llama el archivo TOML de Fresno que compartimos?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e02",
+          "a09",
+          "a10",
+          "a19",
+          "a20",
+          "a16",
+          "a18",
+          "a22",
+          "e01",
+          "a06",
+          "a03",
+          "a05"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e02",
+          "a09",
+          "a10"
+        ],
+        "pool": [
+          "e02",
+          "a09",
+          "a10",
+          "a19",
+          "a20",
+          "a16",
+          "a18",
+          "a22",
+          "e01",
+          "a06",
+          "a03",
+          "a05",
+          "e03"
+        ],
+        "ms": 54.688,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "w20",
+        "question": "Recuerdas la incidencia COM-6152?",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e03",
+          "b03",
+          "b02",
+          "e01",
+          "a12",
+          "a21",
+          "a23",
+          "a22",
+          "a24",
+          "a17",
+          "a16",
+          "a20"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e03",
+          "b03",
+          "b02"
+        ],
+        "pool": [
+          "e03",
+          "b03",
+          "b02",
+          "e01",
+          "a12",
+          "a21",
+          "a23",
+          "a22",
+          "a24",
+          "a17",
+          "a16",
+          "a20",
+          "e02"
+        ],
+        "ms": 38.371,
+        "count": 13,
+        "history": false
+      },
+      {
+        "id": "w21",
+        "question": "Cuanta VRAM tiene la maquina de Fresno?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a19",
+          "a18",
+          "a20",
+          "a09",
+          "a10",
+          "e02",
+          "a05",
+          "a16",
+          "a22",
+          "a24",
+          "b03",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a19",
+          "a18",
+          "a20"
+        ],
+        "pool": [
+          "a19",
+          "a18",
+          "a20",
+          "a09",
+          "a10",
+          "e02",
+          "a05",
+          "a16",
+          "a22",
+          "a24",
+          "b03",
+          "a06",
+          "e03",
+          "e01"
+        ],
+        "ms": 32.435,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "w22",
+        "question": "Cual es el postre favorito del usuario?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a12",
+          "a11",
+          "a21",
+          "a13",
+          "a08",
+          "a22",
+          "a06",
+          "a07",
+          "a16",
+          "a05",
+          "e03",
+          "a14"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a12",
+          "a11",
+          "a21"
+        ],
+        "pool": [
+          "a12",
+          "a11",
+          "a21",
+          "a13",
+          "a08",
+          "a22",
+          "a06",
+          "a07",
+          "a16",
+          "a05",
+          "e03",
+          "a14",
+          "e01",
+          "e02"
+        ],
+        "ms": 42.2,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "w23",
+        "question": "En que ciudad nacio el responsable de Fresno?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a20",
+          "a09",
+          "a19",
+          "a10",
+          "e02",
+          "a18",
+          "a05",
+          "a06",
+          "a22",
+          "a13",
+          "a07",
+          "a12"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a20",
+          "a09",
+          "a19"
+        ],
+        "pool": [
+          "a20",
+          "a09",
+          "a19",
+          "a10",
+          "e02",
+          "a18",
+          "a05",
+          "a06",
+          "a22",
+          "a13",
+          "a07",
+          "a12",
+          "e03",
+          "e01"
+        ],
+        "ms": 38.612,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "w24",
+        "question": "Cual es el numero de licencia de Nomad en Cerezo?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a05",
+          "a06",
+          "a22",
+          "a07",
+          "a08",
+          "a23",
+          "a20",
+          "a19",
+          "a09",
+          "e01",
+          "a21",
+          "a03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a05",
+          "a06",
+          "a22"
+        ],
+        "pool": [
+          "a05",
+          "a06",
+          "a22",
+          "a07",
+          "a08",
+          "a23",
+          "a20",
+          "a19",
+          "a09",
+          "e01",
+          "a21",
+          "a03",
+          "b02",
+          "e02",
+          "e03"
+        ],
+        "ms": 61.478,
+        "count": 15,
+        "history": false
+      }
+    ],
+    "metrics": {
+      "queries": 24,
+      "answerable": 20,
+      "top3_diagnostic_complete": 19,
+      "candidate_hit": 20,
+      "candidate_complete": 20,
+      "forbidden_in_pool": 4,
+      "unknown": 4,
+      "empty_unknown": 0,
+      "median_ms": 56.11,
+      "median_candidates": 14.0,
+      "max_candidates": 17
+    }
+  },
+  "all": {
+    "queries": 102,
+    "answerable": 87,
+    "top3_diagnostic_complete": 82,
+    "candidate_hit": 87,
+    "candidate_complete": 87,
+    "forbidden_in_pool": 14,
+    "unknown": 15,
+    "empty_unknown": 0,
+    "median_ms": 50.55,
+    "median_candidates": 14.0,
+    "max_candidates": 18
+  },
+  "scale_5000": {
+    "rows": [
+      {
+        "id": "w01",
+        "question": "En que lenguaje esta programada la API Juniper?",
+        "expected": [
+          "a01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a01",
+          "a21",
+          "a03",
+          "a04",
+          "a02",
+          "a24",
+          "a07",
+          "e01",
+          "a11",
+          "a06",
+          "a05",
+          "a17"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a01",
+          "a21",
+          "a03"
+        ],
+        "pool": [
+          "a01",
+          "a21",
+          "a03",
+          "a04",
+          "a02",
+          "a24",
+          "a07",
+          "e01",
+          "a11",
+          "a06",
+          "a05",
+          "a17",
+          "e03",
+          "e02"
+        ],
+        "ms": 1334.767,
+        "count": 14,
+        "history": false
+      },
+      {
+        "id": "w09",
+        "question": "Como verifica la integridad de sus respaldos Sauce?",
+        "expected": [
+          "a15",
+          "a16",
+          "a17"
+        ],
+        "forbidden": [],
+        "primary": [
+          "a15",
+          "a14",
+          "a17",
+          "a13",
+          "a06",
+          "a08",
+          "a24",
+          "a22",
+          "a07",
+          "a16",
+          "a02",
+          "a09"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a15",
+          "a14",
+          "a17"
+        ],
+        "pool": [
+          "a15",
+          "a14",
+          "a17",
+          "a13",
+          "a06",
+          "a08",
+          "a24",
+          "a22",
+          "a07",
+          "a16",
+          "a02",
+          "a09",
+          "e02",
+          "e03",
+          "e01"
+        ],
+        "ms": 1272.314,
+        "count": 15,
+        "history": false
+      },
+      {
+        "id": "w12",
+        "question": "Que sensor tenia el antiguo prototipo Arena?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "b01",
+          "b03",
+          "a19",
+          "b02",
+          "a11",
+          "a21",
+          "a24",
+          "a05",
+          "a20",
+          "a17",
+          "e01",
+          "a15"
+        ],
+        "historical": [
+          "t02",
+          "t01",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "b01",
+          "b03",
+          "a19"
+        ],
+        "pool": [
+          "b01",
+          "b03",
+          "a19",
+          "b02",
+          "a11",
+          "a21",
+          "a24",
+          "a05",
+          "a20",
+          "a17",
+          "e01",
+          "a15",
+          "t02",
+          "t01",
+          "t03",
+          "e03",
+          "e02"
+        ],
+        "ms": 1275.482,
+        "count": 17,
+        "history": true
+      },
+      {
+        "id": "w15",
+        "question": "Que motor principal usaba Juniper antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [
+          "a01",
+          "a02"
+        ],
+        "primary": [
+          "a21",
+          "a02",
+          "a04",
+          "a03",
+          "a24",
+          "a01",
+          "e01",
+          "a05",
+          "a19",
+          "a06",
+          "a16",
+          "a17"
+        ],
+        "historical": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "top3_diagnostic": [
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "pool": [
+          "a21",
+          "a02",
+          "a04",
+          "a03",
+          "a24",
+          "a01",
+          "e01",
+          "a05",
+          "a19",
+          "a06",
+          "a16",
+          "a17",
+          "t01",
+          "t02",
+          "t03"
+        ],
+        "ms": 1382.532,
+        "count": 15,
+        "history": true
+      },
+      {
+        "id": "w18",
+        "question": "Dame la URL del XML que compartimos en noviembre.",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "primary": [
+          "e01",
+          "a22",
+          "a04",
+          "a16",
+          "e02",
+          "a03",
+          "a17",
+          "a06",
+          "a13",
+          "a07",
+          "a01",
+          "e03"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "e01",
+          "a22",
+          "a04"
+        ],
+        "pool": [
+          "e01",
+          "a22",
+          "a04",
+          "a16",
+          "e02",
+          "a03",
+          "a17",
+          "a06",
+          "a13",
+          "a07",
+          "a01",
+          "e03"
+        ],
+        "ms": 1345.667,
+        "count": 12,
+        "history": false
+      },
+      {
+        "id": "w21",
+        "question": "Cuanta VRAM tiene la maquina de Fresno?",
+        "expected": [],
+        "forbidden": [],
+        "primary": [
+          "a19",
+          "a18",
+          "a20",
+          "a09",
+          "a10",
+          "e02",
+          "a05",
+          "a16",
+          "a22",
+          "a24",
+          "b03",
+          "a06"
+        ],
+        "historical": [],
+        "top3_diagnostic": [
+          "a19",
+          "a18",
+          "a20"
+        ],
+        "pool": [
+          "a19",
+          "a18",
+          "a20",
+          "a09",
+          "a10",
+          "e02",
+          "a05",
+          "a16",
+          "a22",
+          "a24",
+          "b03",
+          "a06",
+          "e03",
+          "e01"
+        ],
+        "ms": 1346.463,
+        "count": 14,
+        "history": false
+      }
+    ],
+    "metrics": {
+      "queries": 6,
+      "answerable": 5,
+      "top3_diagnostic_complete": 4,
+      "candidate_hit": 5,
+      "candidate_complete": 5,
+      "forbidden_in_pool": 1,
+      "unknown": 1,
+      "empty_unknown": 0,
+      "median_ms": 1340.22,
+      "median_candidates": 14.5,
+      "max_candidates": 17
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "stable": {
+    "events": 540,
+    "runs": [
+      {
+        "energy": 148,
+        "recent": 111,
+        "frequency": 148,
+        "hybrid": 122
+      },
+      {
+        "energy": 142,
+        "recent": 123,
+        "frequency": 143,
+        "hybrid": 135
+      },
+      {
+        "energy": 150,
+        "recent": 126,
+        "frequency": 150,
+        "hybrid": 141
+      }
+    ],
+    "hits": {
+      "energy": 440,
+      "recent": 360,
+      "frequency": 441,
+      "hybrid": 398
+    }
+  },
+  "cycling": {
+    "events": 540,
+    "runs": [
+      {
+        "energy": 59,
+        "recent": 98,
+        "frequency": 62,
+        "hybrid": 84
+      },
+      {
+        "energy": 68,
+        "recent": 101,
+        "frequency": 52,
+        "hybrid": 86
+      },
+      {
+        "energy": 60,
+        "recent": 91,
+        "frequency": 52,
+        "hybrid": 72
+      }
+    ],
+    "hits": {
+      "energy": 187,
+      "recent": 290,
+      "frequency": 166,
+      "hybrid": 242
+    }
+  },
+  "burst": {
+    "events": 540,
+    "runs": [
+      {
+        "energy": 47,
+        "recent": 31,
+        "frequency": 51,
+        "hybrid": 41
+      },
+      {
+        "energy": 46,
+        "recent": 36,
+        "frequency": 48,
+        "hybrid": 47
+      },
+      {
+        "energy": 48,
+        "recent": 41,
+        "frequency": 42,
+        "hybrid": 47
+      }
+    ],
+    "hits": {
+      "energy": 141,
+      "recent": 108,
+      "frequency": 141,
+      "hybrid": 135
+    }
+  },
+  "mixed": {
+    "events": 540,
+    "runs": [
+      {
+        "energy": 89,
+        "recent": 70,
+        "frequency": 90,
+        "hybrid": 89
+      },
+      {
+        "energy": 74,
+        "recent": 64,
+        "frequency": 74,
+        "hybrid": 75
+      },
+      {
+        "energy": 73,
+        "recent": 53,
+        "frequency": 70,
+        "hybrid": 63
+      }
+    ],
+    "hits": {
+      "energy": 236,
+      "recent": 187,
+      "frequency": 234,
+      "hybrid": 227
+    }
+  }
+}

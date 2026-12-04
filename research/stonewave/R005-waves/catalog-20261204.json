@@ -1,0 +1,5111 @@
+{
+  "independent": {
+    "rows": [
+      {
+        "key": "n01",
+        "q": "Que base principal usa Bruma y cual usa su respaldo?",
+        "expected": [
+          "a01",
+          "a03"
+        ],
+        "forbidden": [
+          "t01"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a03",
+            "a02",
+            "a01",
+            "a05",
+            "a19",
+            "a04"
+          ],
+          "B": [
+            "b02",
+            "b01"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.5116544532775879,
+          "B": 0.055065494030714035,
+          "E": 0.11643131822347641
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a01",
+              "a03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a01",
+                  "a03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 7.425
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 7.425
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a03",
+            "a02",
+            "a01"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.0943,
+        "catalog_and_rank_seconds": 0.0122
+      },
+      {
+        "key": "n02",
+        "q": "Que formatos de Bruma ya funcionan y cuales faltan?",
+        "expected": [
+          "a04",
+          "a05"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a05",
+            "a02",
+            "a04",
+            "a03",
+            "a01",
+            "a19"
+          ],
+          "B": [
+            "b02",
+            "b01"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.4522220063209534,
+          "B": 0.0692906305193901,
+          "E": 0.18150846660137177
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a04",
+              "a05"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a04",
+                  "a05"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.321
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.321
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a05",
+            "a02",
+            "a01"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 1.8388,
+        "catalog_and_rank_seconds": 0.0056
+      },
+      {
+        "key": "n03",
+        "q": "Ya migro Vela a CockroachDB?",
+        "expected": [
+          "a06",
+          "a07"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a07",
+            "a06",
+            "a20",
+            "a09",
+            "a08",
+            "a01"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.7870066332817077,
+          "B": -0.00497958529740572,
+          "E": 0.16255703568458557
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a07"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a07"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.267
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.267
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a07",
+            "a06",
+            "a20"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.0969,
+        "catalog_and_rank_seconds": 0.0062
+      },
+      {
+        "key": "n04",
+        "q": "Vela permite entrar a produccion con contrasena?",
+        "expected": [
+          "a08"
+        ],
+        "forbidden": [
+          "a09"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a09",
+            "a06",
+            "a20",
+            "a08",
+            "a07",
+            "a05",
+            "a10"
+          ],
+          "B": [
+            "b03",
+            "b01"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.5386330652236938,
+          "B": 0.002836320549249649,
+          "E": 0.2589319050312042
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a08"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a08"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.32
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.32
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a09",
+            "a06",
+            "a20"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.0874,
+        "catalog_and_rank_seconds": 0.0061
+      },
+      {
+        "key": "n05",
+        "q": "Puedo publicar cualquier archivo de Arco en internet?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a10",
+            "a11",
+            "a13",
+            "a12",
+            "a16",
+            "a17"
+          ],
+          "B": [
+            "b03",
+            "b01"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.6774338054656982,
+          "B": -0.03949946165084839,
+          "E": 0.09209509193897247
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a10",
+              "a11"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a10",
+                  "a11"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.263
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.263
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a10",
+            "a11",
+            "a13"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1178,
+        "catalog_and_rank_seconds": 0.0048
+      },
+      {
+        "key": "n06",
+        "q": "Redis ya fue autorizado para Arco?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a12",
+            "a10",
+            "a13",
+            "a11",
+            "a14",
+            "a04"
+          ],
+          "B": [
+            "b01",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.6884175109863281,
+          "B": -0.024693477898836136,
+          "E": 0.05850398913025856
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a12"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a12"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.261
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.261
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a12",
+            "a13",
+            "a10"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.0628,
+        "catalog_and_rank_seconds": 0.0045
+      },
+      {
+        "key": "n07",
+        "q": "Cuando y donde sera la reunion de Cauce?",
+        "expected": [
+          "a14",
+          "a15"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a14",
+            "a15",
+            "a16",
+            "a11",
+            "a07",
+            "a05"
+          ],
+          "B": [
+            "b02",
+            "b03"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.7913269567489624,
+          "B": -0.026546256616711617,
+          "E": 0.07506002485752106
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a14",
+              "a15"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a14",
+                  "a15"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.298
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.298
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a14",
+            "a15",
+            "a16"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.0508,
+        "catalog_and_rank_seconds": 0.0047
+      },
+      {
+        "key": "n08",
+        "q": "Como se verifica la integridad de los archivos comprimidos que sube Cauce?",
+        "expected": [
+          "a16",
+          "a17",
+          "a18"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a16",
+            "a15",
+            "a17",
+            "a14",
+            "a18",
+            "a10"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.528052704334259,
+          "B": 0.034656401723623276,
+          "E": 0.06282134354114532
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a17",
+              "a18"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a17",
+                  "a18"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.29
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.29
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a16",
+            "a17",
+            "a18"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.0734,
+        "catalog_and_rank_seconds": 0.0051
+      },
+      {
+        "key": "n09",
+        "q": "Que sensor tenia el antiguo dispositivo Loto?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a19",
+            "a15",
+            "a13",
+            "a16",
+            "a12",
+            "a18"
+          ],
+          "B": [
+            "b01",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ],
+          "T": [
+            "t02",
+            "t01"
+          ]
+        },
+        "signal": {
+          "A": 0.17010689705610277,
+          "B": 0.749456524848938,
+          "E": 0.08154822885990143,
+          "T": 0.24039893120527267
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "b01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "B",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "B"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.258
+              },
+              {
+                "levels": [
+                  "B",
+                  "T"
+                ],
+                "candidate_count": 4,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.253
+              }
+            ],
+            "calls": 2,
+            "candidates": 4,
+            "transmitted": 6,
+            "seconds": 0.511
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [],
+          "B": [
+            "b01",
+            "b03"
+          ],
+          "E": [],
+          "T": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.0833,
+        "catalog_and_rank_seconds": 0.0034
+      },
+      {
+        "key": "n10",
+        "q": "Recupera INV-3907",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a10",
+            "a07",
+            "a12",
+            "a13",
+            "a04",
+            "a20"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.13388959869742395,
+          "B": 1.0402873635292054,
+          "E": 0.1375572681427002
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "b03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "B"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.262
+              }
+            ],
+            "calls": 1,
+            "candidates": 2,
+            "transmitted": 2,
+            "seconds": 0.262
+          }
+        },
+        "literal_evidence": [
+          "b03"
+        ],
+        "original_rank": {
+          "A": [],
+          "B": [
+            "b03"
+          ],
+          "E": []
+        },
+        "stones": 3,
+        "embedding_seconds": 0.0509,
+        "catalog_and_rank_seconds": 0.0027
+      },
+      {
+        "key": "n11",
+        "q": "Que base principal tenia Bruma antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a05",
+            "a02",
+            "a03",
+            "a01",
+            "a19",
+            "a04"
+          ],
+          "B": [
+            "b02",
+            "b03"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ],
+          "T": [
+            "t01",
+            "t02"
+          ]
+        },
+        "signal": {
+          "A": 0.3560553061962128,
+          "B": 0.11276309192180634,
+          "E": 0.08942016214132309,
+          "T": 0.6590410423278809
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "t01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "T",
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "T",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "t01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.295
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.295
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a02",
+            "a05",
+            "a01"
+          ],
+          "B": [],
+          "E": [],
+          "T": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.0992,
+        "catalog_and_rank_seconds": 0.0047
+      },
+      {
+        "key": "n12",
+        "q": "Que color tenia anteriormente Arco?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a13",
+            "a11",
+            "a10",
+            "a12",
+            "a15",
+            "a17"
+          ],
+          "B": [
+            "b03",
+            "b01"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ],
+          "T": [
+            "t02",
+            "t01"
+          ]
+        },
+        "signal": {
+          "A": 0.6522332000732421,
+          "B": 0.12025443464517593,
+          "E": 0.005504375323653221,
+          "T": 0.7587313604354858
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "t02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "T",
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "T",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "t02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.295
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.295
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a13",
+            "a11",
+            "a10"
+          ],
+          "B": [
+            "b03"
+          ],
+          "E": [],
+          "T": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.0676,
+        "catalog_and_rank_seconds": 0.0056
+      },
+      {
+        "key": "n13",
+        "q": "Dame el enlace al esquema YAML que compartimos en agosto",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": true,
+        "pools": {
+          "A": [
+            "a05",
+            "a18",
+            "a20",
+            "a11",
+            "a14",
+            "a17",
+            "a10",
+            "a04"
+          ],
+          "B": [
+            "b01",
+            "b03"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.3262603598833084,
+          "B": 0.0858510434627533,
+          "E": 0.7445941495895385
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "e01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "E"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "e01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.24
+              }
+            ],
+            "calls": 1,
+            "candidates": 2,
+            "transmitted": 2,
+            "seconds": 0.24
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a05",
+            "a10",
+            "a04"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1047,
+        "catalog_and_rank_seconds": 0.0048
+      },
+      {
+        "key": "n14",
+        "q": "Cual es el nombre exacto del archivo de configuracion de Vela?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a20",
+            "a07",
+            "a09",
+            "a08",
+            "a06",
+            "a16"
+          ],
+          "B": [
+            "b03",
+            "b01"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.3248240965604782,
+          "B": 0.12017469853162766,
+          "E": 0.4006580114364624
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "e02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "E",
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "E",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "e02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.281
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.281
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a09",
+            "a07",
+            "a20"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.0769,
+        "catalog_and_rank_seconds": 0.0044
+      },
+      {
+        "key": "n15",
+        "q": "Cual era el numero del ticket QZ-7849?",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a17",
+            "a18",
+            "a13",
+            "a14",
+            "a15",
+            "a07"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ],
+          "T": [
+            "t02",
+            "t03"
+          ]
+        },
+        "signal": {
+          "A": 0.2585596013069153,
+          "B": 0.22797003388404846,
+          "E": 1.2231789708137513,
+          "T": 0.24559521198272705
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "E",
+              "A",
+              "T",
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "E"
+                ],
+                "candidate_count": 2,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.253
+              },
+              {
+                "levels": [
+                  "E",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.272
+              },
+              {
+                "levels": [
+                  "E",
+                  "A",
+                  "T"
+                ],
+                "candidate_count": 10,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.27
+              },
+              {
+                "levels": [
+                  "E",
+                  "A",
+                  "T",
+                  "B"
+                ],
+                "candidate_count": 12,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.33
+              }
+            ],
+            "calls": 4,
+            "candidates": 12,
+            "transmitted": 32,
+            "seconds": 1.125
+          }
+        },
+        "literal_evidence": [
+          "e03"
+        ],
+        "original_rank": {
+          "A": [],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [],
+          "T": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.058,
+        "catalog_and_rank_seconds": 0.0034
+      },
+      {
+        "key": "n16",
+        "q": "Que GPU usa la maquina de pruebas de Bruma?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a19",
+            "a02",
+            "a03",
+            "a01",
+            "a05",
+            "a04",
+            "a09"
+          ],
+          "B": [
+            "b02",
+            "b01"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.6395690011978149,
+          "B": 0.12274698168039322,
+          "E": 0.05013322830200195
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.282
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.276
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.364
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.922
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a19",
+            "a02",
+            "a01"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.0809,
+        "catalog_and_rank_seconds": 0.0043
+      },
+      {
+        "key": "n17",
+        "q": "Cual es la direccion postal del equipo de Arco?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a11",
+            "a13",
+            "a10",
+            "a12",
+            "a15",
+            "a04",
+            "a19"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.47080169796943666,
+          "B": 0.07730443775653839,
+          "E": 0.033985018730163574
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.336
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.289
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.31
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.935
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a13",
+            "a11",
+            "a10"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.083,
+        "catalog_and_rank_seconds": 0.0054
+      },
+      {
+        "key": "n18",
+        "q": "Cual es el presupuesto anual de Cauce?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a16",
+            "a14",
+            "a15",
+            "a11",
+            "a13",
+            "a19"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.43735708475112917,
+          "B": 0.06359230726957321,
+          "E": 0.01844562590122223
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.267
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.271
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.317
+              }
+            ],
+            "calls": 3,
+            "candidates": 10,
+            "transmitted": 24,
+            "seconds": 0.855
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a14",
+            "a15",
+            "a16"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.095,
+        "catalog_and_rank_seconds": 0.0073
+      }
+    ],
+    "parity": [
+      {
+        "query": "n01",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n01",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n02",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n02",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n03",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n03",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n04",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n04",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n05",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n05",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n06",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n06",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n07",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n07",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n08",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n08",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n09",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n09",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n10",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n10",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n11",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n11",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n12",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n12",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n13",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n13",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n14",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n14",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n15",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n15",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n16",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n16",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n17",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n17",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n18",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "n18",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      }
+    ],
+    "metrics": {
+      "answerable": 15,
+      "hit": 14,
+      "complete": 12,
+      "exact": 12,
+      "forbidden": 0,
+      "retired_current": 0,
+      "abstain": 3,
+      "unknown": 3,
+      "errors": 0,
+      "mean_calls": 1.56,
+      "mean_final_candidates": 6.94,
+      "mean_transmitted_candidates": 10.72,
+      "mean_locations": 1.72,
+      "median_seconds": 0.296,
+      "literal_packet_hit": 15,
+      "literal_packet_complete": 13,
+      "parity_waves": 36,
+      "parity_rank": 36,
+      "parity_total": 36,
+      "median_embedding_ms": 83.15
+    }
+  },
+  "previous": {
+    "rows": [
+      {
+        "key": "q01",
+        "q": "Cual es la base de datos principal vigente de Faro?",
+        "expected": [
+          "a01"
+        ],
+        "forbidden": [
+          "a03",
+          "t01"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a01",
+            "a03",
+            "a02",
+            "a06",
+            "a04",
+            "a05",
+            "a08"
+          ],
+          "B": [
+            "b01",
+            "b02"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.7629683780670166,
+          "B": 0.01641247048974037,
+          "E": -0.020288530737161636
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.267
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.267
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a01",
+            "a03",
+            "a02"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.0991,
+        "catalog_and_rank_seconds": 0.0184
+      },
+      {
+        "key": "q02",
+        "q": "Que motor usa la herramienta auxiliar de Faro?",
+        "expected": [
+          "a03"
+        ],
+        "forbidden": [
+          "a01",
+          "t01"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a03",
+            "a02",
+            "a35",
+            "a06",
+            "a01",
+            "a04"
+          ],
+          "B": [
+            "b01",
+            "b04"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.6124691534042358,
+          "B": 0.15837013721466064,
+          "E": 0.12371356785297394
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.282
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.282
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a03",
+            "a02",
+            "a35"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1067,
+        "catalog_and_rank_seconds": 0.0076
+      },
+      {
+        "key": "q03",
+        "q": "Que le falta hacer a Faro en cuanto a exportacion?",
+        "expected": [
+          "a05"
+        ],
+        "forbidden": [
+          "a04"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a05",
+            "a04",
+            "a02",
+            "a01",
+            "a06",
+            "a35",
+            "a13"
+          ],
+          "B": [
+            "b01",
+            "b04"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.6673781442642212,
+          "B": 0.00836010929197073,
+          "E": -0.05693678930401802
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a05"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a05"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.28
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.28
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a05",
+            "a04",
+            "a02"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.0639,
+        "catalog_and_rank_seconds": 0.0069
+      },
+      {
+        "key": "q04",
+        "q": "Dame la URL exacta del manual de Faro",
+        "expected": [
+          "a06"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a06",
+            "a01",
+            "a04",
+            "a05",
+            "a03",
+            "a02"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.8677695560455322,
+          "B": 0.3319917917251587,
+          "E": 0.14308014512062073
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a06"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a06"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.263
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.263
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a06",
+            "a02",
+            "a01"
+          ],
+          "B": [
+            "b03"
+          ],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1029,
+        "catalog_and_rank_seconds": 0.0096
+      },
+      {
+        "key": "q05",
+        "q": "Con que lenguaje y almacenamiento trabaja Lince?",
+        "expected": [
+          "a07",
+          "a08"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a08",
+            "a07",
+            "a38",
+            "a09",
+            "a16",
+            "a22",
+            "a02"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.6612667608261108,
+          "B": 0.008156007155776024,
+          "E": 0.2098989188671112
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a07",
+              "a08"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a07",
+                  "a08"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.31
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.31
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a08",
+            "a07",
+            "a38"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1338,
+        "catalog_and_rank_seconds": 0.0077
+      },
+      {
+        "key": "q06",
+        "q": "Que formato falta importar en Lince?",
+        "expected": [
+          "a09"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a09",
+            "a08",
+            "a07",
+            "a38",
+            "a04",
+            "a05"
+          ],
+          "B": [
+            "b04",
+            "b03"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.6038680243492126,
+          "B": 0.03599326312541962,
+          "E": 0.28563985228538513
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a09"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a09"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.273
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.273
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a09",
+            "a07",
+            "a08"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1133,
+        "catalog_and_rank_seconds": 0.0064
+      },
+      {
+        "key": "q07",
+        "q": "Coral permite subir todos los archivos a la nube?",
+        "expected": [
+          "a10",
+          "a11"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a10",
+            "a39",
+            "a11",
+            "a12",
+            "a13",
+            "a14",
+            "a25"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e02",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.7407385277748108,
+          "B": -0.05559293180704117,
+          "E": -0.03796117752790451
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a10"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a10"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.287
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.287
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a10",
+            "a39",
+            "a11"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.0582,
+        "catalog_and_rank_seconds": 0.0052
+      },
+      {
+        "key": "q08",
+        "q": "Que tema tiene Coral actualmente?",
+        "expected": [
+          "a12"
+        ],
+        "forbidden": [
+          "t02"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a12",
+            "a14",
+            "a13",
+            "a10",
+            "a39",
+            "a11",
+            "a22"
+          ],
+          "B": [
+            "b02",
+            "b01"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.6899529266357421,
+          "B": -0.03416819870471954,
+          "E": -0.00901775062084198
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a12"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a12"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.267
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.267
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a12",
+            "a14",
+            "a13"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.1138,
+        "catalog_and_rank_seconds": 0.0048
+      },
+      {
+        "key": "q09",
+        "q": "Que tareas de audio estan terminadas y cuales faltan en Coral?",
+        "expected": [
+          "a13",
+          "a14"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a13",
+            "a14",
+            "a12",
+            "a10",
+            "a39",
+            "a11"
+          ],
+          "B": [
+            "b04",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.6255125570297241,
+          "B": 0.1464245319366455,
+          "E": -0.04442143440246582
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a13",
+              "a14"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a13",
+                  "a14"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.267
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.267
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a13",
+            "a14",
+            "a12"
+          ],
+          "B": [
+            "b04"
+          ],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1386,
+        "catalog_and_rank_seconds": 0.0082
+      },
+      {
+        "key": "q10",
+        "q": "Cuanta memoria RAM tiene el portatil de pruebas?",
+        "expected": [
+          "a15"
+        ],
+        "forbidden": [
+          "a16"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a15",
+            "a16",
+            "a38",
+            "a24",
+            "a27",
+            "a36"
+          ],
+          "B": [
+            "b02",
+            "b04"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.9312592315673828,
+          "B": 0.21232526004314423,
+          "E": 0.09694889932870865
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a15"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a15"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.262
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.262
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a15",
+            "a16"
+          ],
+          "B": [
+            "b02"
+          ],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1179,
+        "catalog_and_rank_seconds": 0.0081
+      },
+      {
+        "key": "q11",
+        "q": "Que puerto y protocolo de seguridad requiere Atlas en produccion?",
+        "expected": [
+          "a17",
+          "a19"
+        ],
+        "forbidden": [
+          "a18"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a19",
+            "a17",
+            "a34",
+            "a18",
+            "a40",
+            "a22"
+          ],
+          "B": [
+            "b04",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.775246934890747,
+          "B": 0.050041235983371735,
+          "E": -0.016428109258413315
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a17",
+              "a19"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a17",
+                  "a19"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.332
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.332
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a17",
+            "a34",
+            "a19"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1599,
+        "catalog_and_rank_seconds": 0.007
+      },
+      {
+        "key": "q12",
+        "q": "Cuando y donde sera la reunion de Boreal?",
+        "expected": [
+          "a20",
+          "a21"
+        ],
+        "forbidden": [
+          "t03"
+        ],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a20",
+            "a21",
+            "a28",
+            "a37",
+            "a27",
+            "a11"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.8156821298599243,
+          "B": -0.009360389783978462,
+          "E": 0.1498754769563675
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a20",
+              "a21"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a20",
+                  "a21"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.279
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.279
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a20",
+            "a21",
+            "a28"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.0551,
+        "catalog_and_rank_seconds": 0.0058
+      },
+      {
+        "key": "q13",
+        "q": "Delta ya usa PostgreSQL o solo tiene prevista una migracion?",
+        "expected": [
+          "a22",
+          "a23"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a23",
+            "a22",
+            "a24",
+            "a01",
+            "a08",
+            "a29",
+            "a04",
+            "a37"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.8534452486038208,
+          "B": 0.17522060871124268,
+          "E": 0.06856019049882889
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a22",
+              "a23"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "a22",
+                  "a23"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.324
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.324
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a23",
+            "a22",
+            "a24"
+          ],
+          "B": [
+            "b03"
+          ],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1352,
+        "catalog_and_rank_seconds": 0.0081
+      },
+      {
+        "key": "q14",
+        "q": "Donde conserva Delta sus copias de seguridad y como las protege?",
+        "expected": [
+          "a24"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a24",
+            "a22",
+            "a23",
+            "a08",
+            "a26",
+            "a27"
+          ],
+          "B": [
+            "b03",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.7303010392189025,
+          "B": 0.35662466287612915,
+          "E": 0.04243290051817894
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a24"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a24"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.278
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.278
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a24",
+            "a22",
+            "a23"
+          ],
+          "B": [
+            "b03"
+          ],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1049,
+        "catalog_and_rank_seconds": 0.0063
+      },
+      {
+        "key": "q15",
+        "q": "Cada cuanto se renuevan las credenciales del conector que usa Nexo?",
+        "expected": [
+          "a25",
+          "a26",
+          "a27"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a25",
+            "a32",
+            "a27",
+            "a33",
+            "a26",
+            "a37"
+          ],
+          "B": [
+            "b04",
+            "b02"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.5929818320274353,
+          "B": 0.11735125631093979,
+          "E": 0.28148072957992554
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a27"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a27"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.263
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.263
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a25",
+            "a26",
+            "a32"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1026,
+        "catalog_and_rank_seconds": 0.0053
+      },
+      {
+        "key": "q16",
+        "q": "Que version exacta tiene Boreal?",
+        "expected": [
+          "a28"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a28",
+            "a37",
+            "a20",
+            "a21",
+            "a12",
+            "a14"
+          ],
+          "B": [
+            "b03",
+            "b01"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.7488654422760009,
+          "B": 0.06476219743490219,
+          "E": 0.08685047924518585
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a28"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a28"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.274
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.274
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a28",
+            "a20",
+            "a37"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.1079,
+        "catalog_and_rank_seconds": 0.005
+      },
+      {
+        "key": "q17",
+        "q": "Que modelos usa Prisma para embeddings, generacion y decisiones?",
+        "expected": [
+          "a29",
+          "a30",
+          "a31"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a29",
+            "a31",
+            "a30",
+            "a22",
+            "a33",
+            "a36"
+          ],
+          "B": [
+            "b01",
+            "b03"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.7653128671646118,
+          "B": 0.13925300538539886,
+          "E": -0.008214902132749557
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a29",
+              "a30",
+              "a31"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a29",
+                  "a30",
+                  "a31"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.327
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.327
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a29",
+            "a30",
+            "a31"
+          ],
+          "B": [
+            "b01"
+          ],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1016,
+        "catalog_and_rank_seconds": 0.0093
+      },
+      {
+        "key": "q18",
+        "q": "Redis ya es una decision tomada para Nexo?",
+        "expected": [
+          "a33"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a33",
+            "a25",
+            "a32",
+            "a30",
+            "a31",
+            "a08",
+            "a04"
+          ],
+          "B": [
+            "b04",
+            "b01"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.784119324684143,
+          "B": 0.03655210882425308,
+          "E": 0.2616860270500183
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a33"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [
+                  "a33"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.276
+              }
+            ],
+            "calls": 1,
+            "candidates": 7,
+            "transmitted": 7,
+            "seconds": 0.276
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a33",
+            "a32",
+            "a25"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1152,
+        "catalog_and_rank_seconds": 0.0047
+      },
+      {
+        "key": "q19",
+        "q": "Como prefiere aprender el usuario?",
+        "expected": [
+          "a36"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a36",
+            "a31",
+            "a26",
+            "a32",
+            "a29",
+            "a18"
+          ],
+          "B": [
+            "b01",
+            "b04"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.6973183321952819,
+          "B": 0.04795285686850548,
+          "E": 0.03790789470076561
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a36"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a36"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.29
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.29
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a36"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.1057,
+        "catalog_and_rank_seconds": 0.0045
+      },
+      {
+        "key": "q20",
+        "q": "Que condicion necesita Boreal para permitir acceso desde afuera?",
+        "expected": [
+          "a37"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a37",
+            "a21",
+            "a28",
+            "a20",
+            "a26",
+            "a14"
+          ],
+          "B": [
+            "b02",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.6870608496665954,
+          "B": 0.08248992264270782,
+          "E": 0.07540669292211533
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "a37"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [
+                  "a37"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.262
+              }
+            ],
+            "calls": 1,
+            "candidates": 6,
+            "transmitted": 6,
+            "seconds": 0.262
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a37",
+            "a20",
+            "a21"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.0845,
+        "catalog_and_rank_seconds": 0.0045
+      },
+      {
+        "key": "q21",
+        "q": "Que sensor usaba el antiguo prototipo Gema?",
+        "expected": [
+          "b01"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a29",
+            "a30",
+            "a31",
+            "a35",
+            "a18",
+            "a22"
+          ],
+          "B": [
+            "b01",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ],
+          "T": [
+            "t02",
+            "t01"
+          ]
+        },
+        "signal": {
+          "A": 0.3296725469827652,
+          "B": 0.7744688987731934,
+          "E": 0.07795701920986176,
+          "T": 0.2083381962776184
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "b01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "B",
+              "A",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "B"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.229
+              },
+              {
+                "levels": [
+                  "B",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.284
+              },
+              {
+                "levels": [
+                  "B",
+                  "A",
+                  "T"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "b01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.295
+              }
+            ],
+            "calls": 3,
+            "candidates": 10,
+            "transmitted": 20,
+            "seconds": 0.808
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a30",
+            "a29",
+            "a31"
+          ],
+          "B": [
+            "b01"
+          ],
+          "E": [],
+          "T": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.094,
+        "catalog_and_rank_seconds": 0.0071
+      },
+      {
+        "key": "q22",
+        "q": "Recuerdas el codigo LAB-4721 del laboratorio?",
+        "expected": [
+          "b02"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a15",
+            "a17",
+            "a27",
+            "a18",
+            "a36",
+            "a26"
+          ],
+          "B": [
+            "b02",
+            "b01"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.18541896522045137,
+          "B": 1.3544806718826294,
+          "E": 0.18027067184448242
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "b02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "B"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "b02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.237
+              }
+            ],
+            "calls": 1,
+            "candidates": 2,
+            "transmitted": 2,
+            "seconds": 0.237
+          }
+        },
+        "literal_evidence": [
+          "b02"
+        ],
+        "original_rank": {
+          "A": [
+            "a15"
+          ],
+          "B": [
+            "b02"
+          ],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.0993,
+        "catalog_and_rank_seconds": 0.0057
+      },
+      {
+        "key": "q23",
+        "q": "Cual era la URL del manual de la impresora Delta?",
+        "expected": [
+          "b03"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a24",
+            "a22",
+            "a06",
+            "a23",
+            "a08",
+            "a18"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ],
+          "T": [
+            "t01",
+            "t02"
+          ]
+        },
+        "signal": {
+          "A": 0.39039541959762575,
+          "B": 0.8101739883422852,
+          "E": 0.12774112820625305,
+          "T": 0.10873809538781642
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "b03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "B",
+              "A",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "B"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.228
+              },
+              {
+                "levels": [
+                  "B",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.277
+              },
+              {
+                "levels": [
+                  "B",
+                  "A",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.326
+              },
+              {
+                "levels": [
+                  "B",
+                  "A",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "b03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.229
+              }
+            ],
+            "calls": 4,
+            "candidates": 12,
+            "transmitted": 32,
+            "seconds": 1.06
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a22",
+            "a24",
+            "a23"
+          ],
+          "B": [
+            "b03"
+          ],
+          "E": [],
+          "T": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.0493,
+        "catalog_and_rank_seconds": 0.0053
+      },
+      {
+        "key": "q24",
+        "q": "Que puerto usaba el antiguo servidor de audio?",
+        "expected": [
+          "b04"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a18",
+            "a17",
+            "a37",
+            "a15",
+            "a13",
+            "a25"
+          ],
+          "B": [
+            "b04",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ],
+          "T": [
+            "t01",
+            "t03"
+          ]
+        },
+        "signal": {
+          "A": 0.4625301826000214,
+          "B": 0.7359931468963623,
+          "E": 0.197621151804924,
+          "T": 0.1780211505293846
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "b04"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "B",
+              "A",
+              "E",
+              "T"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "B"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "b04"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.266
+              },
+              {
+                "levels": [
+                  "B",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "b04"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.271
+              },
+              {
+                "levels": [
+                  "B",
+                  "A",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [
+                  "b04"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 1.524
+              },
+              {
+                "levels": [
+                  "B",
+                  "A",
+                  "E",
+                  "T"
+                ],
+                "candidate_count": 12,
+                "ids": [
+                  "b04"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.212
+              }
+            ],
+            "calls": 4,
+            "candidates": 12,
+            "transmitted": 32,
+            "seconds": 2.273
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a18",
+            "a17",
+            "a37"
+          ],
+          "B": [
+            "b04"
+          ],
+          "E": [],
+          "T": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1014,
+        "catalog_and_rank_seconds": 0.0082
+      },
+      {
+        "key": "q25",
+        "q": "Que base de datos principal utilizaba Faro antes?",
+        "expected": [
+          "t01"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a01",
+            "a03",
+            "a02",
+            "a35",
+            "a04",
+            "a06",
+            "a08"
+          ],
+          "B": [
+            "b01",
+            "b02"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ],
+          "T": [
+            "t01",
+            "t02"
+          ]
+        },
+        "signal": {
+          "A": 0.7743724155426025,
+          "B": 0.12573429942131042,
+          "E": 0.0038644257001578808,
+          "T": 0.776909167766571
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "t01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "T",
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "T",
+                  "A"
+                ],
+                "candidate_count": 9,
+                "ids": [
+                  "t01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.31
+              }
+            ],
+            "calls": 1,
+            "candidates": 9,
+            "transmitted": 9,
+            "seconds": 0.31
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a01",
+            "a03",
+            "a02"
+          ],
+          "B": [],
+          "E": [],
+          "T": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.064,
+        "catalog_and_rank_seconds": 0.0047
+      },
+      {
+        "key": "q26",
+        "q": "Cual era el tema anterior de Coral?",
+        "expected": [
+          "t02"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a12",
+            "a13",
+            "a10",
+            "a14",
+            "a39",
+            "a11"
+          ],
+          "B": [
+            "b01",
+            "b02"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ],
+          "T": [
+            "t02",
+            "t03"
+          ]
+        },
+        "signal": {
+          "A": 0.6849373149871826,
+          "B": 0.04331841319799423,
+          "E": 0.014511934481561184,
+          "T": 0.7362505149841309
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "t02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "T",
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "T",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "t02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.298
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.298
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a12",
+            "a14",
+            "a13"
+          ],
+          "B": [],
+          "E": [],
+          "T": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.0831,
+        "catalog_and_rank_seconds": 0.0049
+      },
+      {
+        "key": "q27",
+        "q": "Que dia estaba programada originalmente la reunion de Boreal?",
+        "expected": [
+          "t03"
+        ],
+        "forbidden": [],
+        "past": true,
+        "source": false,
+        "pools": {
+          "A": [
+            "a20",
+            "a21",
+            "a28",
+            "a37",
+            "a27",
+            "a14"
+          ],
+          "B": [
+            "b02",
+            "b04",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ],
+          "T": [
+            "t03",
+            "t02"
+          ]
+        },
+        "signal": {
+          "A": 0.7749102878570556,
+          "B": 0.006639881059527397,
+          "E": 0.1802978813648224,
+          "T": 0.8405469608306885
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "t03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "T",
+              "A"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "T",
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "t03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.314
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.314
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a20",
+            "a21",
+            "a28"
+          ],
+          "B": [],
+          "E": [],
+          "T": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1151,
+        "catalog_and_rank_seconds": 0.0055
+      },
+      {
+        "key": "q28",
+        "q": "Dame la URL del esquema de Lince que compartimos en noviembre",
+        "expected": [
+          "e01"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": true,
+        "pools": {
+          "A": [
+            "a08",
+            "a07",
+            "a09",
+            "a38",
+            "a06",
+            "a20"
+          ],
+          "B": [
+            "b03",
+            "b04"
+          ],
+          "E": [
+            "e01",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.4487246143817902,
+          "B": 0.2313942313194275,
+          "E": 0.8662362623214721
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "e01"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "E"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "e01"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.253
+              }
+            ],
+            "calls": 1,
+            "candidates": 2,
+            "transmitted": 2,
+            "seconds": 0.253
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a08",
+            "a07",
+            "a09"
+          ],
+          "B": [
+            "b03"
+          ],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.0807,
+        "catalog_and_rank_seconds": 0.0059
+      },
+      {
+        "key": "q29",
+        "q": "Como se llamaba el archivo de configuracion de Nexo?",
+        "expected": [
+          "e02"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a25",
+            "a32",
+            "a33",
+            "a39",
+            "a03",
+            "a30"
+          ],
+          "B": [
+            "b04",
+            "b03"
+          ],
+          "E": [
+            "e02",
+            "e03"
+          ]
+        },
+        "signal": {
+          "A": 0.6102090048789978,
+          "B": 0.19634585082530975,
+          "E": 0.573352575302124
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "e02"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "A",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A",
+                  "E"
+                ],
+                "candidate_count": 8,
+                "ids": [
+                  "e02"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.279
+              }
+            ],
+            "calls": 1,
+            "candidates": 8,
+            "transmitted": 8,
+            "seconds": 0.279
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a32",
+            "a25",
+            "a33"
+          ],
+          "B": [
+            "b04"
+          ],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.092,
+        "catalog_and_rank_seconds": 0.0056
+      },
+      {
+        "key": "q30",
+        "q": "Recupera el ticket AX-9182",
+        "expected": [
+          "e03"
+        ],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a27",
+            "a18",
+            "a26",
+            "a40",
+            "a17",
+            "a21"
+          ],
+          "B": [
+            "b02",
+            "b04"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.2316685038805008,
+          "B": 0.21016550064086914,
+          "E": 1.2300392866134644
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [
+              "e03"
+            ],
+            "error": null,
+            "sufficient": true,
+            "levels": [
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "E"
+                ],
+                "candidate_count": 2,
+                "ids": [
+                  "e03"
+                ],
+                "sufficient": true,
+                "error": null,
+                "seconds": 0.253
+              }
+            ],
+            "calls": 1,
+            "candidates": 2,
+            "transmitted": 2,
+            "seconds": 0.253
+          }
+        },
+        "literal_evidence": [
+          "e03"
+        ],
+        "original_rank": {
+          "A": [],
+          "B": [
+            "b02",
+            "b04"
+          ],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.0938,
+        "catalog_and_rank_seconds": 0.0038
+      },
+      {
+        "key": "q31",
+        "q": "Cual es la comida favorita del usuario?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a36",
+            "a32",
+            "a09",
+            "a12",
+            "a29",
+            "a01"
+          ],
+          "B": [
+            "b04",
+            "b01"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.4088156092166901,
+          "B": 0.04492468759417534,
+          "E": 0.1185554563999176
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "E",
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.227
+              },
+              {
+                "levels": [
+                  "A",
+                  "E"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.261
+              },
+              {
+                "levels": [
+                  "A",
+                  "E",
+                  "B"
+                ],
+                "candidate_count": 10,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.286
+              }
+            ],
+            "calls": 3,
+            "candidates": 10,
+            "transmitted": 24,
+            "seconds": 0.774
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a36"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.0742,
+        "catalog_and_rank_seconds": 0.0042
+      },
+      {
+        "key": "q32",
+        "q": "Que GPU tiene el equipo de Boreal?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a28",
+            "a21",
+            "a37",
+            "a20",
+            "a16",
+            "a15",
+            "a35",
+            "a33"
+          ],
+          "B": [
+            "b04",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.4833608436584473,
+          "B": 0.02756771631538868,
+          "E": 0.11068776994943619
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "E",
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.283
+              },
+              {
+                "levels": [
+                  "A",
+                  "E"
+                ],
+                "candidate_count": 10,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.311
+              },
+              {
+                "levels": [
+                  "A",
+                  "E",
+                  "B"
+                ],
+                "candidate_count": 12,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.328
+              }
+            ],
+            "calls": 3,
+            "candidates": 12,
+            "transmitted": 30,
+            "seconds": 0.922
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a20",
+            "a28",
+            "a37"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 3,
+        "embedding_seconds": 0.0615,
+        "catalog_and_rank_seconds": 0.0056
+      },
+      {
+        "key": "q33",
+        "q": "Cual es el sueldo mensual de Marta?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a40",
+            "a20",
+            "a27",
+            "a39",
+            "a21",
+            "a36"
+          ],
+          "B": [
+            "b01",
+            "b03"
+          ],
+          "E": [
+            "e03",
+            "e01"
+          ]
+        },
+        "signal": {
+          "A": 0.4139613676071167,
+          "B": -0.0004612412303686142,
+          "E": 0.11301802098751068
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "E",
+              "B"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 6,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.243
+              },
+              {
+                "levels": [
+                  "A",
+                  "E"
+                ],
+                "candidate_count": 8,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.285
+              },
+              {
+                "levels": [
+                  "A",
+                  "E",
+                  "B"
+                ],
+                "candidate_count": 10,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.287
+              }
+            ],
+            "calls": 3,
+            "candidates": 10,
+            "transmitted": 24,
+            "seconds": 0.815
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a40"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 4,
+        "embedding_seconds": 0.0579,
+        "catalog_and_rank_seconds": 0.0062
+      },
+      {
+        "key": "q34",
+        "q": "Cual es la contrasena de la base de datos de Faro?",
+        "expected": [],
+        "forbidden": [],
+        "past": false,
+        "source": false,
+        "pools": {
+          "A": [
+            "a01",
+            "a03",
+            "a06",
+            "a02",
+            "a35",
+            "a05",
+            "a08"
+          ],
+          "B": [
+            "b02",
+            "b01"
+          ],
+          "E": [
+            "e01",
+            "e02"
+          ]
+        },
+        "signal": {
+          "A": 0.6758718061447143,
+          "B": 0.05174387991428375,
+          "E": 0.03250148892402649
+        },
+        "methods": {
+          "catalog_waves": {
+            "ids": [],
+            "error": null,
+            "sufficient": false,
+            "levels": [
+              "A",
+              "B",
+              "E"
+            ],
+            "trace": [
+              {
+                "levels": [
+                  "A"
+                ],
+                "candidate_count": 7,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.249
+              },
+              {
+                "levels": [
+                  "A",
+                  "B"
+                ],
+                "candidate_count": 9,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.285
+              },
+              {
+                "levels": [
+                  "A",
+                  "B",
+                  "E"
+                ],
+                "candidate_count": 11,
+                "ids": [],
+                "sufficient": false,
+                "error": null,
+                "seconds": 0.325
+              }
+            ],
+            "calls": 3,
+            "candidates": 11,
+            "transmitted": 27,
+            "seconds": 0.859
+          }
+        },
+        "literal_evidence": [],
+        "original_rank": {
+          "A": [
+            "a01",
+            "a02",
+            "a03"
+          ],
+          "B": [],
+          "E": []
+        },
+        "stones": 5,
+        "embedding_seconds": 0.1663,
+        "catalog_and_rank_seconds": 0.0048
+      }
+    ],
+    "parity": [
+      {
+        "query": "q01",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q01",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q02",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q02",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q03",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q03",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q04",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q04",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q05",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q05",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q06",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q06",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q07",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q07",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q08",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q08",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q09",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q09",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q10",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q10",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q11",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q11",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q12",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q12",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q13",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q13",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q14",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q14",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q15",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q15",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q16",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q16",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q17",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q17",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q18",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q18",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q19",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q19",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q20",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q20",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q21",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q21",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q22",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q22",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q23",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q23",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q24",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q24",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q25",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q25",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q26",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q26",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q27",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q27",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q28",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q28",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q29",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q29",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q30",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q30",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q31",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q31",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q32",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q32",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q33",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q33",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q34",
+        "level": "A",
+        "waves": true,
+        "rank": true
+      },
+      {
+        "query": "q34",
+        "level": "B",
+        "waves": true,
+        "rank": true
+      }
+    ],
+    "metrics": {
+      "answerable": 30,
+      "hit": 30,
+      "complete": 28,
+      "exact": 28,
+      "forbidden": 0,
+      "retired_current": 0,
+      "abstain": 4,
+      "unknown": 4,
+      "errors": 0,
+      "mean_calls": 1.47,
+      "mean_final_candidates": 7.18,
+      "mean_transmitted_candidates": 10.47,
+      "mean_locations": 1.59,
+      "median_seconds": 0.281,
+      "literal_packet_hit": 30,
+      "literal_packet_complete": 28,
+      "parity_waves": 68,
+      "parity_rank": 68,
+      "parity_total": 68,
+      "median_embedding_ms": 101.5
+    }
+  },
+  "total_seconds": 41.58
+}

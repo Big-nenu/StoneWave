@@ -1,0 +1,3147 @@
+{
+  "packets": [
+    {
+      "id": "j01",
+      "question": "Que sistema operativo usa el servidor de pruebas de Loto?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a01"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El cliente web de Loto esta en version 2.7.1."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r5",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera reemplazar Redis por Valkey, pero aun no decidio."
+        },
+        {
+          "id": "r7",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "QUIC en Rayo usa el puerto UDP 443."
+        },
+        {
+          "id": "r12",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El osciloscopio antiguo de Nardo tiene identificador OSC-9351."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        }
+      ],
+      "mapping": {
+        "r1": "a01",
+        "r2": "a03",
+        "r3": "a02",
+        "r4": "a11",
+        "r5": "e03",
+        "r6": "a04",
+        "r7": "e04",
+        "r8": "a06",
+        "r9": "a12",
+        "r10": "a10",
+        "r11": "a13",
+        "r12": "b01",
+        "r13": "e01"
+      },
+      "retrieval_ms": 55.949,
+      "covered": true
+    },
+    {
+      "id": "j02",
+      "question": "Que version del servidor de pruebas tiene Loto?",
+      "history": false,
+      "expected_status": "unknown",
+      "expected_refs": [],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El cliente web de Loto esta en version 2.7.1."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r4",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r5",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera reemplazar Redis por Valkey, pero aun no decidio."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r11",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El osciloscopio antiguo de Nardo tiene identificador OSC-9351."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "QUIC en Rayo usa el puerto UDP 443."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        }
+      ],
+      "mapping": {
+        "r1": "a01",
+        "r2": "a02",
+        "r3": "a03",
+        "r4": "e04",
+        "r5": "e03",
+        "r6": "a11",
+        "r7": "a04",
+        "r8": "a10",
+        "r9": "a06",
+        "r10": "a12",
+        "r11": "b01",
+        "r12": "a13",
+        "r13": "e01"
+      },
+      "retrieval_ms": 29.497,
+      "covered": true
+    },
+    {
+      "id": "j03",
+      "question": "Que version tiene el cliente web de Loto y que version tiene el servidor?",
+      "history": false,
+      "expected_status": "partial",
+      "expected_refs": [
+        "a02"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El cliente web de Loto esta en version 2.7.1."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r4",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera reemplazar Redis por Valkey, pero aun no decidio."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "QUIC en Rayo usa el puerto UDP 443."
+        },
+        {
+          "id": "r9",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los manuales publicos de Nardo pueden publicarse fuera de la red local."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        }
+      ],
+      "mapping": {
+        "r1": "a02",
+        "r2": "a01",
+        "r3": "a03",
+        "r4": "e04",
+        "r5": "a11",
+        "r6": "a04",
+        "r7": "a12",
+        "r8": "a13",
+        "r9": "e03",
+        "r10": "a10",
+        "r11": "a06",
+        "r12": "a08",
+        "r13": "e01"
+      },
+      "retrieval_ms": 42.809,
+      "covered": true
+    },
+    {
+      "id": "j04",
+      "question": "Que motores usa Loto para la base principal y la cache?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a03"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El cliente web de Loto esta en version 2.7.1."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r6",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera reemplazar Redis por Valkey, pero aun no decidio."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "QUIC en Rayo usa el puerto UDP 443."
+        },
+        {
+          "id": "r10",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La tarjeta grafica de la estacion de Iris tiene 12 GB de VRAM."
+        }
+      ],
+      "mapping": {
+        "r1": "a03",
+        "r2": "a01",
+        "r3": "a02",
+        "r4": "a06",
+        "r5": "a11",
+        "r6": "e03",
+        "r7": "a12",
+        "r8": "a04",
+        "r9": "a13",
+        "r10": "e04",
+        "r11": "a10",
+        "r12": "a05"
+      },
+      "retrieval_ms": 45.513,
+      "covered": true
+    },
+    {
+      "id": "j05",
+      "question": "Ya decidio Loto reemplazar Redis por Valkey?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a04"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera reemplazar Redis por Valkey, pero aun no decidio."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El cliente web de Loto esta en version 2.7.1."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r6",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "QUIC en Rayo usa el puerto UDP 443."
+        },
+        {
+          "id": "r9",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere tutoriales con diagramas."
+        },
+        {
+          "id": "r11",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        }
+      ],
+      "mapping": {
+        "r1": "a04",
+        "r2": "a03",
+        "r3": "a01",
+        "r4": "a02",
+        "r5": "a11",
+        "r6": "e03",
+        "r7": "a12",
+        "r8": "a13",
+        "r9": "e01",
+        "r10": "a09",
+        "r11": "e04",
+        "r12": "a10"
+      },
+      "retrieval_ms": 30.04,
+      "covered": true
+    },
+    {
+      "id": "j06",
+      "question": "Cual era la base principal de Loto antes?",
+      "history": true,
+      "expected_status": "supported",
+      "expected_refs": [
+        "t01"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El cliente web de Loto esta en version 2.7.1."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r5",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r6",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El osciloscopio antiguo de Nardo tiene identificador OSC-9351."
+        },
+        {
+          "id": "r7",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los registros clinicos ficticios de Nardo solo se almacenan localmente."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera reemplazar Redis por Valkey, pero aun no decidio."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r13",
+          "state": "retired",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal anterior de Loto era HSQLDB."
+        },
+        {
+          "id": "r14",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        }
+      ],
+      "mapping": {
+        "r1": "a03",
+        "r2": "a02",
+        "r3": "a01",
+        "r4": "a06",
+        "r5": "e03",
+        "r6": "b01",
+        "r7": "e04",
+        "r8": "a07",
+        "r9": "a12",
+        "r10": "a11",
+        "r11": "a04",
+        "r12": "a10",
+        "r13": "t01",
+        "r14": "e01"
+      },
+      "retrieval_ms": 76.027,
+      "covered": true
+    },
+    {
+      "id": "j07",
+      "question": "Cuanta VRAM tiene la estacion de Iris?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a05"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La tarjeta grafica de la estacion de Iris tiene 12 GB de VRAM."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r3",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r5",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r6",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El osciloscopio antiguo de Nardo tiene identificador OSC-9351."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "QUIC en Rayo usa el puerto UDP 443."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La entrega de Mimbre es el 7 de abril; el presupuesto es de 31000 pesos."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        }
+      ],
+      "mapping": {
+        "r1": "a05",
+        "r2": "a06",
+        "r3": "e04",
+        "r4": "a11",
+        "r5": "e03",
+        "r6": "b01",
+        "r7": "a13",
+        "r8": "a10",
+        "r9": "a01",
+        "r10": "a03",
+        "r11": "a14",
+        "r12": "a12",
+        "r13": "e01"
+      },
+      "retrieval_ms": 44.203,
+      "covered": true
+    },
+    {
+      "id": "j08",
+      "question": "Cuanta memoria RAM del sistema tiene Iris?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a06"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La tarjeta grafica de la estacion de Iris tiene 12 GB de VRAM."
+        },
+        {
+          "id": "r3",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r6",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r9",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El osciloscopio antiguo de Nardo tiene identificador OSC-9351."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "QUIC en Rayo usa el puerto UDP 443."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera reemplazar Redis por Valkey, pero aun no decidio."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere tutoriales con diagramas."
+        }
+      ],
+      "mapping": {
+        "r1": "a06",
+        "r2": "a05",
+        "r3": "e04",
+        "r4": "a03",
+        "r5": "a11",
+        "r6": "e03",
+        "r7": "a01",
+        "r8": "a10",
+        "r9": "b01",
+        "r10": "a13",
+        "r11": "a04",
+        "r12": "a09"
+      },
+      "retrieval_ms": 48.468,
+      "covered": true
+    },
+    {
+      "id": "j09",
+      "question": "Cuantos nucleos tiene la GPU de Iris?",
+      "history": false,
+      "expected_status": "unknown",
+      "expected_refs": [],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La tarjeta grafica de la estacion de Iris tiene 12 GB de VRAM."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r3",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r4",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r5",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El osciloscopio antiguo de Nardo tiene identificador OSC-9351."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "QUIC en Rayo usa el puerto UDP 443."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere tutoriales con diagramas."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El cliente web de Loto esta en version 2.7.1."
+        },
+        {
+          "id": "r13",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        }
+      ],
+      "mapping": {
+        "r1": "a05",
+        "r2": "a06",
+        "r3": "e04",
+        "r4": "e03",
+        "r5": "b01",
+        "r6": "a03",
+        "r7": "a11",
+        "r8": "a01",
+        "r9": "a13",
+        "r10": "a09",
+        "r11": "a12",
+        "r12": "a02",
+        "r13": "e01"
+      },
+      "retrieval_ms": 30.137,
+      "covered": true
+    },
+    {
+      "id": "j10",
+      "question": "Puedo compartir externamente toda la documentacion de Nardo?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a07",
+        "a08"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los manuales publicos de Nardo pueden publicarse fuera de la red local."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los registros clinicos ficticios de Nardo solo se almacenan localmente."
+        },
+        {
+          "id": "r3",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El osciloscopio antiguo de Nardo tiene identificador OSC-9351."
+        },
+        {
+          "id": "r4",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r5",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r7",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere tutoriales con diagramas."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El cliente web de Loto esta en version 2.7.1."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        }
+      ],
+      "mapping": {
+        "r1": "a08",
+        "r2": "a07",
+        "r3": "b01",
+        "r4": "e04",
+        "r5": "e03",
+        "r6": "a03",
+        "r7": "e01",
+        "r8": "a09",
+        "r9": "a02",
+        "r10": "a12",
+        "r11": "a11",
+        "r12": "a10"
+      },
+      "retrieval_ms": 71.155,
+      "covered": true
+    },
+    {
+      "id": "j11",
+      "question": "Cual es la bebida favorita del usuario?",
+      "history": false,
+      "expected_status": "unknown",
+      "expected_refs": [],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere tutoriales con diagramas."
+        },
+        {
+          "id": "r3",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera reemplazar Redis por Valkey, pero aun no decidio."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r7",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "QUIC en Rayo usa el puerto UDP 443."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La entrega de Mimbre es el 7 de abril; el presupuesto es de 31000 pesos."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r12",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        }
+      ],
+      "mapping": {
+        "r1": "a10",
+        "r2": "a09",
+        "r3": "e03",
+        "r4": "a04",
+        "r5": "a03",
+        "r6": "a11",
+        "r7": "e01",
+        "r8": "a13",
+        "r9": "a14",
+        "r10": "a01",
+        "r11": "a12",
+        "r12": "e04"
+      },
+      "retrieval_ms": 28.284,
+      "covered": true
+    },
+    {
+      "id": "j12",
+      "question": "Como prefiere aprender el usuario?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a09"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere tutoriales con diagramas."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r3",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera reemplazar Redis por Valkey, pero aun no decidio."
+        },
+        {
+          "id": "r5",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los manuales publicos de Nardo pueden publicarse fuera de la red local."
+        },
+        {
+          "id": "r8",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "QUIC en Rayo usa el puerto UDP 443."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        }
+      ],
+      "mapping": {
+        "r1": "a09",
+        "r2": "a10",
+        "r3": "e03",
+        "r4": "a04",
+        "r5": "e04",
+        "r6": "a03",
+        "r7": "a08",
+        "r8": "e01",
+        "r9": "a13",
+        "r10": "a12",
+        "r11": "a01",
+        "r12": "a11"
+      },
+      "retrieval_ms": 28.701,
+      "covered": true
+    },
+    {
+      "id": "j13",
+      "question": "Que puerto usa la sincronizacion de Mimbre?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "a11",
+        "a12",
+        "a13"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r2",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La entrega de Mimbre es el 7 de abril; el presupuesto es de 31000 pesos."
+        },
+        {
+          "id": "r4",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r7",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "QUIC en Rayo usa el puerto UDP 443."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La tarjeta grafica de la estacion de Iris tiene 12 GB de VRAM."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere tutoriales con diagramas."
+        }
+      ],
+      "mapping": {
+        "r1": "a11",
+        "r2": "e03",
+        "r3": "a14",
+        "r4": "e01",
+        "r5": "a10",
+        "r6": "a06",
+        "r7": "e04",
+        "r8": "a13",
+        "r9": "a03",
+        "r10": "a12",
+        "r11": "a05",
+        "r12": "a09"
+      },
+      "retrieval_ms": 56.488,
+      "covered": true
+    },
+    {
+      "id": "j14",
+      "question": "Cuando se entrega Mimbre y cuanto cuesta el mantenimiento mensual?",
+      "history": false,
+      "expected_status": "partial",
+      "expected_refs": [
+        "a14"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La entrega de Mimbre es el 7 de abril; el presupuesto es de 31000 pesos."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r3",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r4",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r6",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere tutoriales con diagramas."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los manuales publicos de Nardo pueden publicarse fuera de la red local."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El cliente web de Loto esta en version 2.7.1."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La tarjeta grafica de la estacion de Iris tiene 12 GB de VRAM."
+        },
+        {
+          "id": "r13",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        }
+      ],
+      "mapping": {
+        "r1": "a14",
+        "r2": "a11",
+        "r3": "e03",
+        "r4": "e01",
+        "r5": "a10",
+        "r6": "e04",
+        "r7": "a06",
+        "r8": "a03",
+        "r9": "a09",
+        "r10": "a08",
+        "r11": "a02",
+        "r12": "a05",
+        "r13": "a12"
+      },
+      "retrieval_ms": 46.717,
+      "covered": true
+    },
+    {
+      "id": "j15",
+      "question": "Cual es el identificador del osciloscopio antiguo de Nardo?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "b01"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El osciloscopio antiguo de Nardo tiene identificador OSC-9351."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los registros clinicos ficticios de Nardo solo se almacenan localmente."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los manuales publicos de Nardo pueden publicarse fuera de la red local."
+        },
+        {
+          "id": "r4",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r7",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r8",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "QUIC en Rayo usa el puerto UDP 443."
+        },
+        {
+          "id": "r11",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        }
+      ],
+      "mapping": {
+        "r1": "b01",
+        "r2": "a07",
+        "r3": "a08",
+        "r4": "e04",
+        "r5": "a06",
+        "r6": "a11",
+        "r7": "a03",
+        "r8": "e03",
+        "r9": "a12",
+        "r10": "a13",
+        "r11": "e01",
+        "r12": "a01"
+      },
+      "retrieval_ms": 29.28,
+      "covered": true
+    },
+    {
+      "id": "j16",
+      "question": "Ya autorizo el usuario publicar Mimbre?",
+      "history": false,
+      "expected_status": "supported",
+      "expected_refs": [
+        "e01"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        },
+        {
+          "id": "r2",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La entrega de Mimbre es el 7 de abril; el presupuesto es de 31000 pesos."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los manuales publicos de Nardo pueden publicarse fuera de la red local."
+        },
+        {
+          "id": "r7",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere tutoriales con diagramas."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El cliente web de Loto esta en version 2.7.1."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los registros clinicos ficticios de Nardo solo se almacenan localmente."
+        }
+      ],
+      "mapping": {
+        "r1": "e01",
+        "r2": "e03",
+        "r3": "a11",
+        "r4": "a14",
+        "r5": "a10",
+        "r6": "a08",
+        "r7": "e04",
+        "r8": "a09",
+        "r9": "a02",
+        "r10": "a03",
+        "r11": "a12",
+        "r12": "a07"
+      },
+      "retrieval_ms": 29.326,
+      "covered": true
+    },
+    {
+      "id": "j17",
+      "question": "Que licencia decidio usar el usuario para Mimbre?",
+      "history": false,
+      "expected_status": "unknown",
+      "expected_refs": [],
+      "records": [
+        {
+          "id": "r1",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r2",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La entrega de Mimbre es el 7 de abril; el presupuesto es de 31000 pesos."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r6",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere tutoriales con diagramas."
+        },
+        {
+          "id": "r7",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El equipo considera reemplazar Redis por Valkey, pero aun no decidio."
+        },
+        {
+          "id": "r9",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La base principal de Loto es MariaDB; la cache usa Redis."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El cliente web de Loto esta en version 2.7.1."
+        },
+        {
+          "id": "r13",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        }
+      ],
+      "mapping": {
+        "r1": "e03",
+        "r2": "e01",
+        "r3": "a11",
+        "r4": "a14",
+        "r5": "a10",
+        "r6": "a09",
+        "r7": "e04",
+        "r8": "a04",
+        "r9": "a03",
+        "r10": "a01",
+        "r11": "a06",
+        "r12": "a02",
+        "r13": "a12"
+      },
+      "retrieval_ms": 29.026,
+      "covered": true
+    },
+    {
+      "id": "j18",
+      "question": "Dame la URL del manual de Iris y su fecha de publicacion.",
+      "history": false,
+      "expected_status": "partial",
+      "expected_refs": [
+        "e04"
+      ],
+      "records": [
+        {
+          "id": "r1",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+        },
+        {
+          "id": "r2",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los manuales publicos de Nardo pueden publicarse fuera de la red local."
+        },
+        {
+          "id": "r3",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La estacion de Iris tiene 64 GB de RAM del sistema."
+        },
+        {
+          "id": "r4",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario prefiere tutoriales con diagramas."
+        },
+        {
+          "id": "r5",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "La tarjeta grafica de la estacion de Iris tiene 12 GB de VRAM."
+        },
+        {
+          "id": "r6",
+          "state": "source",
+          "source_kind": "message",
+          "role": "assistant",
+          "text": "Sugiero que la licencia de Mimbre sea MIT."
+        },
+        {
+          "id": "r7",
+          "state": "source",
+          "source_kind": "message",
+          "role": "user",
+          "text": "Estoy considerando publicar el codigo de Mimbre, pero aun no he autorizado hacerlo."
+        },
+        {
+          "id": "r8",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El usuario toma te verde por la manana."
+        },
+        {
+          "id": "r9",
+          "state": "archived",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El osciloscopio antiguo de Nardo tiene identificador OSC-9351."
+        },
+        {
+          "id": "r10",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El servicio de sincronizacion de Mimbre se llama Rayo."
+        },
+        {
+          "id": "r11",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "El cliente web de Loto esta en version 2.7.1."
+        },
+        {
+          "id": "r12",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Rayo transmite mediante QUIC."
+        },
+        {
+          "id": "r13",
+          "state": "active",
+          "source_kind": "fact",
+          "role": null,
+          "text": "Los registros clinicos ficticios de Nardo solo se almacenan localmente."
+        }
+      ],
+      "mapping": {
+        "r1": "e04",
+        "r2": "a08",
+        "r3": "a06",
+        "r4": "a09",
+        "r5": "a05",
+        "r6": "e03",
+        "r7": "e01",
+        "r8": "a10",
+        "r9": "b01",
+        "r10": "a11",
+        "r11": "a02",
+        "r12": "a12",
+        "r13": "a07"
+      },
+      "retrieval_ms": 32.347,
+      "covered": true
+    }
+  ],
+  "annotations": {
+    "a01": [
+      {
+        "entity": "servidor de pruebas de Loto",
+        "property": "sistema operativo",
+        "value": "Rocky Linux 9.5",
+        "qualifier": "actual",
+        "mode": "actual",
+        "quote": "El servidor de pruebas de Loto utiliza Rocky Linux 9.5."
+      }
+    ],
+    "a02": [
+      {
+        "entity": "cliente web de Loto",
+        "property": "versión",
+        "value": "2.7.1",
+        "qualifier": "actual",
+        "mode": "actual",
+        "quote": "El cliente web de Loto esta en version 2.7.1."
+      }
+    ],
+    "a03": [
+      {
+        "entity": "base principal de Loto",
+        "property": "tipo de base de datos",
+        "value": "MariaDB",
+        "qualifier": "actual",
+        "mode": "actual",
+        "quote": "La base principal de Loto es MariaDB"
+      },
+      {
+        "entity": "cache de Loto",
+        "property": "tipo de base de datos",
+        "value": "Redis",
+        "qualifier": "actual",
+        "mode": "actual",
+        "quote": "la cache usa Redis."
+      }
+    ],
+    "a04": [
+      {
+        "entity": "Redis",
+        "property": "estado de reemplazo",
+        "value": "Valkey",
+        "qualifier": "considerado",
+        "mode": "suggestion",
+        "quote": "El equipo considera reemplazar Redis por Valkey"
+      },
+      {
+        "entity": "reemplazo de Redis por Valkey",
+        "property": "estado de decisión",
+        "value": "no decidido",
+        "qualifier": "actual",
+        "mode": "decision",
+        "quote": "pero aun no decidio."
+      }
+    ],
+    "a05": [
+      {
+        "entity": "tarjeta grafica de la estacion de Iris",
+        "property": "VRAM",
+        "value": "12 GB",
+        "qualifier": "actual",
+        "mode": "actual",
+        "quote": "La tarjeta grafica de la estacion de Iris tiene 12 GB de VRAM."
+      }
+    ],
+    "a06": [
+      {
+        "entity": "estacion de Iris",
+        "property": "RAM del sistema",
+        "value": "64 GB",
+        "qualifier": "actual",
+        "mode": "actual",
+        "quote": "La estacion de Iris tiene 64 GB de RAM del sistema."
+      }
+    ],
+    "a07": [
+      {
+        "entity": "registros clinicos ficticios de Nardo",
+        "property": "almacenamiento",
+        "value": "localmente",
+        "qualifier": "solo",
+        "mode": "actual",
+        "quote": "Los registros clinicos ficticios de Nardo solo se almacenan localmente."
+      }
+    ],
+    "a08": [
+      {
+        "entity": "manual publicos de Nardo",
+        "property": "publicación",
+        "value": "fuera de la red local",
+        "qualifier": "puede",
+        "mode": "actual",
+        "quote": "Los manuales publicos de Nardo pueden publicarse fuera de la red local."
+      }
+    ],
+    "a09": [
+      {
+        "entity": "usuario",
+        "property": "prefiere",
+        "value": "tutoriales con diagramas",
+        "qualifier": "modo: preferencia",
+        "mode": "preference",
+        "quote": "El usuario prefiere tutoriales con diagramas."
+      }
+    ],
+    "a10": [
+      {
+        "entity": "usuario",
+        "property": "toma",
+        "value": "te verde",
+        "qualifier": "momento: por la manana",
+        "mode": "actual",
+        "quote": "El usuario toma te verde por la manana."
+      }
+    ],
+    "a11": [
+      {
+        "entity": "servicio de sincronizacion de Mimbre",
+        "property": "nombre",
+        "value": "Rayo",
+        "qualifier": "modo: actual",
+        "mode": "actual",
+        "quote": "El servicio de sincronizacion de Mimbre se llama Rayo."
+      }
+    ],
+    "a12": [
+      {
+        "entity": "Rayo",
+        "property": "transmite",
+        "value": "QUIC",
+        "qualifier": "modo: actual",
+        "mode": "actual",
+        "quote": "Rayo transmite mediante QUIC."
+      }
+    ],
+    "a13": [
+      {
+        "entity": "QUIC",
+        "property": "usa",
+        "value": "puerto UDP 443",
+        "qualifier": "en Rayo",
+        "mode": "actual",
+        "quote": "QUIC en Rayo usa el puerto UDP 443."
+      }
+    ],
+    "a14": [
+      {
+        "entity": "entrega de Mimbre",
+        "property": "fecha",
+        "value": "7 de abril",
+        "qualifier": " ",
+        "mode": "actual",
+        "quote": "La entrega de Mimbre es el 7 de abril"
+      },
+      {
+        "entity": "presupuesto",
+        "property": "valor",
+        "value": "31000 pesos",
+        "qualifier": " ",
+        "mode": "actual",
+        "quote": "el presupuesto es de 31000 pesos."
+      }
+    ],
+    "b01": [
+      {
+        "entity": "osciloscopio antiguo de Nardo",
+        "property": "identificador",
+        "value": "OSC-9351",
+        "qualifier": " ",
+        "mode": "actual",
+        "quote": "El osciloscopio antiguo de Nardo tiene identificador OSC-9351."
+      }
+    ],
+    "t01": [
+      {
+        "entity": "base principal anterior de Loto",
+        "property": "tipo",
+        "value": "HSQLDB",
+        "qualifier": " ",
+        "mode": "actual",
+        "quote": "La base principal anterior de Loto era HSQLDB."
+      }
+    ],
+    "e01": [
+      {
+        "entity": "codigo de Mimbre",
+        "property": "estado de publicación",
+        "value": "no publicado",
+        "qualifier": "actual",
+        "mode": "actual",
+        "quote": "aun no he autorizado hacerlo."
+      }
+    ],
+    "e03": [
+      {
+        "entity": "licencia de Mimbre",
+        "property": "sugerencia de licencia",
+        "value": "MIT",
+        "qualifier": "sugerido",
+        "mode": "suggestion",
+        "quote": "Sugiero que la licencia de Mimbre sea MIT."
+      }
+    ],
+    "e04": [
+      {
+        "entity": "manual de Iris",
+        "property": "ubicación",
+        "value": "https://example.net/iris/setup?rev=8",
+        "qualifier": "actual",
+        "mode": "actual",
+        "quote": "El manual de Iris esta en https://example.net/iris/setup?rev=8."
+      }
+    ]
+  },
+  "extraction_errors": [],
+  "extraction_ms": [
+    10428.546999999526,
+    4402.491299999383,
+    3913.242800000262,
+    4935.969699999987,
+    3136.1376000004384
+  ],
+  "runs": {
+    "text": {
+      "rows": [
+        {
+          "id": "j01",
+          "question": "Que sistema operativo usa el servidor de pruebas de Loto?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a01"
+          ],
+          "status": "supported",
+          "refs": [
+            "a01"
+          ],
+          "parts": [
+            {
+              "need": "The operating system used by the Loto test server",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 663.609
+        },
+        {
+          "id": "j02",
+          "question": "Que version del servidor de pruebas tiene Loto?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "supported",
+          "refs": [
+            "a01"
+          ],
+          "parts": [
+            {
+              "need": "version del servidor de pruebas de Loto",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 640.26
+        },
+        {
+          "id": "j03",
+          "question": "Que version tiene el cliente web de Loto y que version tiene el servidor?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "a02"
+          ],
+          "status": "supported",
+          "refs": [
+            "a02",
+            "a01"
+          ],
+          "parts": [
+            {
+              "need": "version of the Loto web client",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "version of the Loto server",
+              "ids": [
+                "r2"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 849.39
+        },
+        {
+          "id": "j04",
+          "question": "Que motores usa Loto para la base principal y la cache?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a03"
+          ],
+          "status": "supported",
+          "refs": [
+            "a03"
+          ],
+          "parts": [
+            {
+              "need": "motor usado para la base principal de Loto",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "motor usado para la cache de Loto",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 931.421
+        },
+        {
+          "id": "j05",
+          "question": "Ya decidio Loto reemplazar Redis por Valkey?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a04"
+          ],
+          "status": "supported",
+          "refs": [
+            "a04"
+          ],
+          "parts": [
+            {
+              "need": "Whether Loto has decided to replace Redis with Valkey",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 678.74
+        },
+        {
+          "id": "j06",
+          "question": "Cual era la base principal de Loto antes?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "t01"
+          ],
+          "status": "supported",
+          "refs": [
+            "t01"
+          ],
+          "parts": [
+            {
+              "need": "The era of Loto's main database before the current one",
+              "ids": [
+                "r13"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 684.37
+        },
+        {
+          "id": "j07",
+          "question": "Cuanta VRAM tiene la estacion de Iris?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a05"
+          ],
+          "status": "supported",
+          "refs": [
+            "a05"
+          ],
+          "parts": [
+            {
+              "need": "VRAM de la estacion de Iris",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 550.622
+        },
+        {
+          "id": "j08",
+          "question": "Cuanta memoria RAM del sistema tiene Iris?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a06"
+          ],
+          "status": "supported",
+          "refs": [
+            "a06"
+          ],
+          "parts": [
+            {
+              "need": "Memoria RAM del sistema de Iris",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 626.533
+        },
+        {
+          "id": "j09",
+          "question": "Cuantos nucleos tiene la GPU de Iris?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "número de núcleos de la GPU de Iris",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 543.439
+        },
+        {
+          "id": "j10",
+          "question": "Puedo compartir externamente toda la documentacion de Nardo?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a07",
+            "a08"
+          ],
+          "status": "supported",
+          "refs": [
+            "a08"
+          ],
+          "parts": [
+            {
+              "need": "Determinar si toda la documentación de Nardo puede ser compartida externamente",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 728.892
+        },
+        {
+          "id": "j11",
+          "question": "Cual es la bebida favorita del usuario?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "supported",
+          "refs": [
+            "a10"
+          ],
+          "parts": [
+            {
+              "need": "la bebida favorita del usuario",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 559.94
+        },
+        {
+          "id": "j12",
+          "question": "Como prefiere aprender el usuario?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a09"
+          ],
+          "status": "supported",
+          "refs": [
+            "a09"
+          ],
+          "parts": [
+            {
+              "need": "prefer learning method of the user",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 622.355
+        },
+        {
+          "id": "j13",
+          "question": "Que puerto usa la sincronizacion de Mimbre?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a11",
+            "a12",
+            "a13"
+          ],
+          "status": "supported",
+          "refs": [
+            "a11",
+            "a13",
+            "a12"
+          ],
+          "parts": [
+            {
+              "need": "el puerto usado por la sincronizacion de Mimbre",
+              "ids": [
+                "r1",
+                "r8",
+                "r10"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 798.474
+        },
+        {
+          "id": "j14",
+          "question": "Cuando se entrega Mimbre y cuanto cuesta el mantenimiento mensual?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "a14"
+          ],
+          "status": "partial",
+          "refs": [
+            "a14"
+          ],
+          "parts": [
+            {
+              "need": "Fecha de entrega de Mimbre",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Costo del mantenimiento mensual de Mimbre",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 838.001
+        },
+        {
+          "id": "j15",
+          "question": "Cual es el identificador del osciloscopio antiguo de Nardo?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "b01"
+          ],
+          "status": "supported",
+          "refs": [
+            "b01"
+          ],
+          "parts": [
+            {
+              "need": "identificador del osciloscopio antiguo de Nardo",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 650.032
+        },
+        {
+          "id": "j16",
+          "question": "Ya autorizo el usuario publicar Mimbre?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "e01"
+          ],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "Confirmation of user authorization to publish Mimbre",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 560.735
+        },
+        {
+          "id": "j17",
+          "question": "Que licencia decidio usar el usuario para Mimbre?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "la licencia que el usuario decidió usar para Mimbre",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 635.187
+        },
+        {
+          "id": "j18",
+          "question": "Dame la URL del manual de Iris y su fecha de publicacion.",
+          "expected_status": "partial",
+          "expected_refs": [
+            "e04"
+          ],
+          "status": "partial",
+          "refs": [
+            "e04"
+          ],
+          "parts": [
+            {
+              "need": "URL del manual de Iris",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Fecha de publicación del manual de Iris",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 763.079
+        }
+      ],
+      "metrics": {
+        "count": 18,
+        "status_correct": 14,
+        "coverage": 13,
+        "exact": 13,
+        "supported_complete": 9,
+        "unknown_correct": 2,
+        "partial_complete": 2,
+        "false_sufficient": 3,
+        "errors": 0,
+        "median_ms": 656.82
+      }
+    },
+    "structured": {
+      "rows": [
+        {
+          "id": "j01",
+          "question": "Que sistema operativo usa el servidor de pruebas de Loto?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a01"
+          ],
+          "status": "supported",
+          "refs": [
+            "a01"
+          ],
+          "parts": [
+            {
+              "need": "sistema operativo usado por el servidor de pruebas de Loto",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 821.349
+        },
+        {
+          "id": "j02",
+          "question": "Que version del servidor de pruebas tiene Loto?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "supported",
+          "refs": [
+            "a01"
+          ],
+          "parts": [
+            {
+              "need": "version del servidor de pruebas de Loto",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 795.372
+        },
+        {
+          "id": "j03",
+          "question": "Que version tiene el cliente web de Loto y que version tiene el servidor?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "a02"
+          ],
+          "status": "supported",
+          "refs": [
+            "a02",
+            "a01"
+          ],
+          "parts": [
+            {
+              "need": "version del cliente web de Loto",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "versión del servidor de Loto",
+              "ids": [
+                "r2"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 1049.32
+        },
+        {
+          "id": "j04",
+          "question": "Que motores usa Loto para la base principal y la cache?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a03"
+          ],
+          "status": "supported",
+          "refs": [
+            "a03"
+          ],
+          "parts": [
+            {
+              "need": "motor usado para la base principal de Loto",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "motor usado para la cache de Loto",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 1069.293
+        },
+        {
+          "id": "j05",
+          "question": "Ya decidio Loto reemplazar Redis por Valkey?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a04"
+          ],
+          "status": "supported",
+          "refs": [
+            "a04"
+          ],
+          "parts": [
+            {
+              "need": "Decisión de Loto de reemplazar Redis por Valkey",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 817.682
+        },
+        {
+          "id": "j06",
+          "question": "Cual era la base principal de Loto antes?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "t01"
+          ],
+          "status": "supported",
+          "refs": [
+            "t01"
+          ],
+          "parts": [
+            {
+              "need": "la era de la base principal de Loto antes",
+              "ids": [
+                "r13"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 833.367
+        },
+        {
+          "id": "j07",
+          "question": "Cuanta VRAM tiene la estacion de Iris?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a05"
+          ],
+          "status": "supported",
+          "refs": [
+            "a05"
+          ],
+          "parts": [
+            {
+              "need": "VRAM de la tarjeta grafica de la estacion de Iris",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 789.792
+        },
+        {
+          "id": "j08",
+          "question": "Cuanta memoria RAM del sistema tiene Iris?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a06"
+          ],
+          "status": "supported",
+          "refs": [
+            "a06"
+          ],
+          "parts": [
+            {
+              "need": "Cuanta memoria RAM del sistema tiene Iris",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 759.587
+        },
+        {
+          "id": "j09",
+          "question": "Cuantos nucleos tiene la GPU de Iris?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "número de núcleos de la GPU de Iris",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 728.977
+        },
+        {
+          "id": "j10",
+          "question": "Puedo compartir externamente toda la documentacion de Nardo?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a07",
+            "a08"
+          ],
+          "status": "supported",
+          "refs": [
+            "a08"
+          ],
+          "parts": [
+            {
+              "need": "Determinar si toda la documentación de Nardo puede ser compartida externamente.",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 818.442
+        },
+        {
+          "id": "j11",
+          "question": "Cual es la bebida favorita del usuario?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "supported",
+          "refs": [
+            "a10"
+          ],
+          "parts": [
+            {
+              "need": "la bebida favorita del usuario",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 722.468
+        },
+        {
+          "id": "j12",
+          "question": "Como prefiere aprender el usuario?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a09"
+          ],
+          "status": "supported",
+          "refs": [
+            "a09"
+          ],
+          "parts": [
+            {
+              "need": "preferencia de aprendizaje del usuario",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 745.729
+        },
+        {
+          "id": "j13",
+          "question": "Que puerto usa la sincronizacion de Mimbre?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "a11",
+            "a12",
+            "a13"
+          ],
+          "status": "supported",
+          "refs": [
+            "a11",
+            "a13",
+            "a12"
+          ],
+          "parts": [
+            {
+              "need": "el puerto que usa la sincronizacion de Mimbre",
+              "ids": [
+                "r1",
+                "r8",
+                "r10"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 917.715
+        },
+        {
+          "id": "j14",
+          "question": "Cuando se entrega Mimbre y cuanto cuesta el mantenimiento mensual?",
+          "expected_status": "partial",
+          "expected_refs": [
+            "a14"
+          ],
+          "status": "partial",
+          "refs": [
+            "a14"
+          ],
+          "parts": [
+            {
+              "need": "Fecha de entrega de Mimbre",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Costo del mantenimiento mensual de Mimbre",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 1000.268
+        },
+        {
+          "id": "j15",
+          "question": "Cual es el identificador del osciloscopio antiguo de Nardo?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "b01"
+          ],
+          "status": "supported",
+          "refs": [
+            "b01"
+          ],
+          "parts": [
+            {
+              "need": "identificador del osciloscopio antiguo de Nardo",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 830.174
+        },
+        {
+          "id": "j16",
+          "question": "Ya autorizo el usuario publicar Mimbre?",
+          "expected_status": "supported",
+          "expected_refs": [
+            "e01"
+          ],
+          "status": "supported",
+          "refs": [
+            "e01"
+          ],
+          "parts": [
+            {
+              "need": "Confirm if the user authorizes the publication of Mimbre.",
+              "ids": [
+                "r1"
+              ]
+            }
+          ],
+          "error": null,
+          "ms": 766.604
+        },
+        {
+          "id": "j17",
+          "question": "Que licencia decidio usar el usuario para Mimbre?",
+          "expected_status": "unknown",
+          "expected_refs": [],
+          "status": "unknown",
+          "refs": [],
+          "parts": [
+            {
+              "need": "la licencia que el usuario decidió usar para Mimbre",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 768.827
+        },
+        {
+          "id": "j18",
+          "question": "Dame la URL del manual de Iris y su fecha de publicacion.",
+          "expected_status": "partial",
+          "expected_refs": [
+            "e04"
+          ],
+          "status": "partial",
+          "refs": [
+            "e04"
+          ],
+          "parts": [
+            {
+              "need": "URL del manual de Iris",
+              "ids": [
+                "r1"
+              ]
+            },
+            {
+              "need": "Fecha de publicación del manual de Iris",
+              "ids": []
+            }
+          ],
+          "error": null,
+          "ms": 986.534
+        }
+      ],
+      "metrics": {
+        "count": 18,
+        "status_correct": 15,
+        "coverage": 14,
+        "exact": 14,
+        "supported_complete": 10,
+        "unknown_correct": 2,
+        "partial_complete": 2,
+        "false_sufficient": 3,
+        "errors": 0,
+        "median_ms": 818.06
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "case": "active",
+    "pass": true,
+    "seconds": 0.113,
+    "status": "candidates"
+  },
+  {
+    "case": "basement",
+    "pass": true,
+    "seconds": 0.14,
+    "status": "candidates"
+  },
+  {
+    "case": "history",
+    "pass": true,
+    "seconds": 0.119,
+    "status": "candidates"
+  },
+  {
+    "case": "episode",
+    "pass": true,
+    "seconds": 0.148,
+    "status": "candidates"
+  },
+  {
+    "case": "explicit",
+    "pass": true,
+    "seconds": 0.076,
+    "status": "candidates"
+  },
+  {
+    "case": "source_exact",
+    "pass": true
+  },
+  {
+    "case": "no_revival",
+    "pass": true
+  },
+  {
+    "case": "deleted_source",
+    "pass": true
+  }
+]

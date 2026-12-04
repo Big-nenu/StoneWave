@@ -1,0 +1,1402 @@
+{
+  "calibration": {
+    "correct": 5,
+    "wrong": 0,
+    "examples": 54,
+    "anchors": [
+      "abedul",
+      "alondra",
+      "cedro",
+      "jade",
+      "nacar",
+      "prisma"
+    ]
+  },
+  "threshold": 0.7250000000000003,
+  "gap": 0.02,
+  "development": {
+    "anchors": [
+      "duna",
+      "faro",
+      "lirio",
+      "mirlo",
+      "olmo",
+      "vela"
+    ],
+    "anchor_members": {
+      "duna": 9,
+      "faro": 9,
+      "lirio": 9,
+      "mirlo": 9,
+      "olmo": 9,
+      "vela": 9
+    },
+    "groups": {
+      "clusters": 8,
+      "precision": 1.0,
+      "recall": 0.9333333333333333,
+      "f1": 0.9655172413793104,
+      "purity": 1.0,
+      "composition": [
+        {
+          "Vela": 9
+        },
+        {
+          "Mirlo": 10
+        },
+        {
+          "Duna": 10
+        },
+        {
+          "Olmo": 1
+        },
+        {
+          "Olmo": 9
+        },
+        {
+          "Faro": 10
+        },
+        {
+          "Lirio": 10
+        },
+        {
+          "Vela": 1
+        }
+      ]
+    },
+    "correct": 58,
+    "wrong_assigned": 0,
+    "pending": 2,
+    "semantic_or_pending_correct": 4,
+    "semantic_or_pending_total": 6,
+    "anchor_routed": 54,
+    "cross_both": 6,
+    "unknown_activated": 1,
+    "rows": [
+      {
+        "text": "Vela utiliza Gemma para respuestas sin internet.",
+        "expected": "Vela",
+        "pred": [
+          "Vela"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Nemotron ayuda a Mirlo a planear acciones de recuperacion.",
+        "expected": "Mirlo",
+        "pred": [
+          "Mirlo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Vela es un asistente de chat con interfaz movil.",
+        "expected": "Vela",
+        "pred": [
+          "Vela"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Duna es una biblioteca de videojuegos para PC.",
+        "expected": "Duna",
+        "pred": [
+          "Duna"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El registro de permisos de Mirlo vive en SQLite.",
+        "expected": "Mirlo",
+        "pred": [
+          "Mirlo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El catalogo Duna se almacena en SQLite.",
+        "expected": "Duna",
+        "pred": [
+          "Duna"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El robot requiere calibrar el angulo del servomotor.",
+        "expected": "Olmo",
+        "pred": [],
+        "method": "pending",
+        "correct": false
+      },
+      {
+        "text": "Python controla las pruebas del robot Olmo.",
+        "expected": "Olmo",
+        "pred": [
+          "Olmo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El agente pregunta antes de ejecutar una orden peligrosa.",
+        "expected": "Mirlo",
+        "pred": [
+          "Mirlo"
+        ],
+        "method": "semantic",
+        "correct": true
+      },
+      {
+        "text": "El historial de Vela se almacena en SQLite.",
+        "expected": "Vela",
+        "pred": [
+          "Vela"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Python ejecuta la indexacion de Faro.",
+        "expected": "Faro",
+        "pred": [
+          "Faro"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Duna importa juegos desde un archivo CSV.",
+        "expected": "Duna",
+        "pred": [
+          "Duna"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El curso Lirio incluye un examen al terminar.",
+        "expected": "Lirio",
+        "pred": [
+          "Lirio"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "La biblioteca de juegos debe registrar las horas jugadas.",
+        "expected": "Duna",
+        "pred": [
+          "Duna"
+        ],
+        "method": "semantic",
+        "correct": true
+      },
+      {
+        "text": "Duna sincroniza el catalogo con el escritorio.",
+        "expected": "Duna",
+        "pred": [
+          "Duna"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Lirio es un curso para administradores de bases de datos.",
+        "expected": "Lirio",
+        "pred": [
+          "Lirio"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Olmo mueve el servo si detecta luz.",
+        "expected": "Olmo",
+        "pred": [
+          "Olmo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Estamos probando notificaciones para Vela.",
+        "expected": "Vela",
+        "pred": [
+          "Vela"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "PowerShell devuelve errores que Mirlo debe interpretar.",
+        "expected": "Mirlo",
+        "pred": [
+          "Mirlo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Faro recupera el mensaje original usando una referencia.",
+        "expected": "Faro",
+        "pred": [
+          "Faro"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El embedding de Faro tiene 768 dimensiones.",
+        "expected": "Faro",
+        "pred": [
+          "Faro"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Los alumnos necesitan ejercicios para restaurar respaldos.",
+        "expected": "Lirio",
+        "pred": [
+          "Lirio"
+        ],
+        "method": "semantic",
+        "correct": true
+      },
+      {
+        "text": "El agente Mirlo conecta herramientas MCP.",
+        "expected": "Mirlo",
+        "pred": [
+          "Mirlo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Mirlo es un agente de terminal que ejecuta comandos.",
+        "expected": "Mirlo",
+        "pred": [
+          "Mirlo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El robot Olmo lleva una placa ESP32.",
+        "expected": "Olmo",
+        "pred": [
+          "Olmo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El almacen de recuerdos debe distinguir una intencion de un hecho.",
+        "expected": "Faro",
+        "pred": [
+          "Faro"
+        ],
+        "method": "semantic",
+        "correct": true
+      },
+      {
+        "text": "Las contradicciones de Faro se conservan como historial.",
+        "expected": "Faro",
+        "pred": [
+          "Faro"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El CLI Mirlo debe mostrar que archivo pretende modificar.",
+        "expected": "Mirlo",
+        "pred": [
+          "Mirlo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El manual de Lirio esta disponible en PDF.",
+        "expected": "Lirio",
+        "pred": [
+          "Lirio"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El regulador de Olmo debe entregar cinco voltios.",
+        "expected": "Olmo",
+        "pred": [
+          "Olmo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Para el motor Faro estamos midiendo latencia de recuperacion.",
+        "expected": "Faro",
+        "pred": [
+          "Faro"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Vela sincroniza conversaciones con la computadora.",
+        "expected": "Vela",
+        "pred": [
+          "Vela"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Lirio explica como restaurar un archivo BAK.",
+        "expected": "Lirio",
+        "pred": [
+          "Lirio"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Flutter permite construir la aplicacion Vela.",
+        "expected": "Vela",
+        "pred": [
+          "Vela"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Lirio permite a los alumnos practicar consultas SQL.",
+        "expected": "Lirio",
+        "pred": [
+          "Lirio"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Mirlo solicita autorizacion para editar archivos.",
+        "expected": "Mirlo",
+        "pred": [
+          "Mirlo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El chat movil necesita recuperar la conversacion al reabrir.",
+        "expected": "Vela",
+        "pred": [],
+        "method": "pending",
+        "correct": false
+      },
+      {
+        "text": "El instructor de Lirio graba las lecciones con voz sintetica.",
+        "expected": "Lirio",
+        "pred": [
+          "Lirio"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El selector de Vela permite cambiar el modelo.",
+        "expected": "Vela",
+        "pred": [
+          "Vela"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "La mesa de Faro activa temas relevantes a la conversacion.",
+        "expected": "Faro",
+        "pred": [
+          "Faro"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Duna muestra caratulas y plataformas de juegos.",
+        "expected": "Duna",
+        "pred": [
+          "Duna"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Mirlo necesita un modo de ejecucion no interactiva.",
+        "expected": "Mirlo",
+        "pred": [
+          "Mirlo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El sensor de Olmo mide temperatura ambiente.",
+        "expected": "Olmo",
+        "pred": [
+          "Olmo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Olmo utiliza una bateria recargable.",
+        "expected": "Olmo",
+        "pred": [
+          "Olmo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El codigo de Mirlo esta en Python.",
+        "expected": "Mirlo",
+        "pred": [
+          "Mirlo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Olmo utiliza una pantalla para mostrar expresiones.",
+        "expected": "Olmo",
+        "pred": [
+          "Olmo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Los videos de Lirio explican configuracion de firewall.",
+        "expected": "Lirio",
+        "pred": [
+          "Lirio"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El firmware de Olmo acepta peticiones HTTP.",
+        "expected": "Olmo",
+        "pred": [
+          "Olmo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El usuario de Duna puede marcar juegos favoritos.",
+        "expected": "Duna",
+        "pred": [
+          "Duna"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Duna consulta ofertas de Steam.",
+        "expected": "Duna",
+        "pred": [
+          "Duna"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Lirio contiene ejercicios de permisos y autenticacion.",
+        "expected": "Lirio",
+        "pred": [
+          "Lirio"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El teclado de Vela debe comenzar frases con mayuscula.",
+        "expected": "Vela",
+        "pred": [
+          "Vela"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "La pantalla de Vela no muestra correctamente las negritas.",
+        "expected": "Vela",
+        "pred": [
+          "Vela"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Faro conserva recuerdos de largo plazo en SQLite.",
+        "expected": "Faro",
+        "pred": [
+          "Faro"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Faro publica una herramienta de memoria mediante MCP.",
+        "expected": "Faro",
+        "pred": [
+          "Faro"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El material de Lirio incluye capturas de SQL Server.",
+        "expected": "Lirio",
+        "pred": [
+          "Lirio"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "La camara de Olmo envia fotogramas al modelo visual.",
+        "expected": "Olmo",
+        "pred": [
+          "Olmo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "La interfaz de Duna filtra por genero.",
+        "expected": "Duna",
+        "pred": [
+          "Duna"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El dreaming de Faro relaciona recuerdos de distintos dias.",
+        "expected": "Faro",
+        "pred": [
+          "Faro"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El cliente movil Duna utiliza Flutter.",
+        "expected": "Duna",
+        "pred": [
+          "Duna"
+        ],
+        "method": "anchor",
+        "correct": true
+      }
+    ],
+    "extra": [
+      {
+        "text": "Faro ofrece memoria a Mirlo mediante MCP.",
+        "expected": [
+          "Faro",
+          "Mirlo"
+        ],
+        "pred": [
+          "Faro",
+          "Mirlo"
+        ],
+        "method": "anchor"
+      },
+      {
+        "text": "Vela y Faro sincronizan conversaciones entre dispositivos.",
+        "expected": [
+          "Faro",
+          "Vela"
+        ],
+        "pred": [
+          "Faro",
+          "Vela"
+        ],
+        "method": "anchor"
+      },
+      {
+        "text": "Mirlo envia comandos al robot Olmo para mover el servo.",
+        "expected": [
+          "Mirlo",
+          "Olmo"
+        ],
+        "pred": [
+          "Mirlo",
+          "Olmo"
+        ],
+        "method": "anchor"
+      },
+      {
+        "text": "Duna y Vela comparten una interfaz escrita en Flutter.",
+        "expected": [
+          "Duna",
+          "Vela"
+        ],
+        "pred": [
+          "Duna",
+          "Vela"
+        ],
+        "method": "anchor"
+      },
+      {
+        "text": "El curso Lirio incluye un ejemplo del almacenamiento de Faro.",
+        "expected": [
+          "Lirio",
+          "Faro"
+        ],
+        "pred": [
+          "Faro",
+          "Lirio"
+        ],
+        "method": "anchor"
+      },
+      {
+        "text": "Python es el lenguaje compartido por Faro y Mirlo.",
+        "expected": [
+          "Faro",
+          "Mirlo"
+        ],
+        "pred": [
+          "Faro",
+          "Mirlo"
+        ],
+        "method": "anchor"
+      },
+      {
+        "text": "El archivo ya esta listo.",
+        "expected": [],
+        "pred": [],
+        "method": "pending"
+      },
+      {
+        "text": "El modelo funciona mejor que ayer.",
+        "expected": [],
+        "pred": [],
+        "method": "pending"
+      },
+      {
+        "text": "Tenemos que revisar la base de datos.",
+        "expected": [],
+        "pred": [],
+        "method": "pending"
+      },
+      {
+        "text": "Lo probamos el fin de semana.",
+        "expected": [],
+        "pred": [
+          "Vela"
+        ],
+        "method": "semantic"
+      },
+      {
+        "text": "Quiero cambiar el color.",
+        "expected": [],
+        "pred": [],
+        "method": "pending"
+      },
+      {
+        "text": "Ya termino la descarga.",
+        "expected": [],
+        "pred": [],
+        "method": "pending"
+      }
+    ],
+    "novel_stages": [
+      {
+        "seen": 1,
+        "anchors": [
+          "duna",
+          "faro",
+          "lirio",
+          "mirlo",
+          "olmo",
+          "vela"
+        ],
+        "novel_members": 0
+      },
+      {
+        "seen": 2,
+        "anchors": [
+          "duna",
+          "faro",
+          "lirio",
+          "mirlo",
+          "olmo",
+          "vela"
+        ],
+        "novel_members": 0
+      },
+      {
+        "seen": 3,
+        "anchors": [
+          "duna",
+          "faro",
+          "lirio",
+          "mirlo",
+          "olmo",
+          "vela",
+          "niebla"
+        ],
+        "novel_members": 3
+      },
+      {
+        "seen": 4,
+        "anchors": [
+          "duna",
+          "faro",
+          "lirio",
+          "mirlo",
+          "olmo",
+          "vela",
+          "niebla"
+        ],
+        "novel_members": 4
+      },
+      {
+        "seen": 5,
+        "anchors": [
+          "duna",
+          "faro",
+          "lirio",
+          "mirlo",
+          "olmo",
+          "vela",
+          "niebla"
+        ],
+        "novel_members": 5
+      },
+      {
+        "seen": 6,
+        "anchors": [
+          "duna",
+          "faro",
+          "lirio",
+          "mirlo",
+          "olmo",
+          "vela",
+          "niebla"
+        ],
+        "novel_members": 6
+      },
+      {
+        "seen": 7,
+        "anchors": [
+          "duna",
+          "faro",
+          "lirio",
+          "mirlo",
+          "olmo",
+          "vela",
+          "niebla"
+        ],
+        "novel_members": 7
+      },
+      {
+        "seen": 8,
+        "anchors": [
+          "duna",
+          "faro",
+          "lirio",
+          "mirlo",
+          "olmo",
+          "vela",
+          "niebla"
+        ],
+        "novel_members": 8
+      }
+    ]
+  },
+  "fresh": {
+    "anchors": [
+      "bruma",
+      "delta",
+      "quilla",
+      "risco",
+      "salvia",
+      "trigo"
+    ],
+    "anchor_members": {
+      "bruma": 6,
+      "delta": 6,
+      "quilla": 6,
+      "risco": 6,
+      "salvia": 6,
+      "trigo": 6
+    },
+    "groups": {
+      "clusters": 15,
+      "precision": 1.0,
+      "recall": 0.6488095238095238,
+      "f1": 0.7870036101083033,
+      "purity": 1.0,
+      "composition": [
+        {
+          "Risco": 8
+        },
+        {
+          "Quilla": 6
+        },
+        {
+          "Bruma": 6
+        },
+        {
+          "Quilla": 1
+        },
+        {
+          "Salvia": 1
+        },
+        {
+          "Trigo": 7
+        },
+        {
+          "Salvia": 6
+        },
+        {
+          "Salvia": 1
+        },
+        {
+          "Trigo": 1
+        },
+        {
+          "Delta": 1
+        },
+        {
+          "Delta": 6
+        },
+        {
+          "Quilla": 1
+        },
+        {
+          "Bruma": 1
+        },
+        {
+          "Bruma": 1
+        },
+        {
+          "Delta": 1
+        }
+      ]
+    },
+    "correct": 39,
+    "wrong_assigned": 0,
+    "pending": 9,
+    "semantic_or_pending_correct": 3,
+    "semantic_or_pending_total": 12,
+    "anchor_routed": 36,
+    "cross_both": 3,
+    "unknown_activated": 1,
+    "rows": [
+      {
+        "text": "Risco usa Python para interpretar lecturas.",
+        "expected": "Risco",
+        "pred": [
+          "Risco"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El modelo local de Quilla puede generar consultas SQL.",
+        "expected": "Quilla",
+        "pred": [
+          "Quilla"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Quilla debe pedir permiso para ejecutar comandos.",
+        "expected": "Quilla",
+        "pred": [
+          "Quilla"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Bruma utiliza Python para conectar herramientas MCP.",
+        "expected": "Bruma",
+        "pred": [
+          "Bruma"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Hoy la aplicacion ejecuto una prueba de compilacion.",
+        "expected": "Quilla",
+        "pred": [],
+        "method": "pending",
+        "correct": false
+      },
+      {
+        "text": "El presupuesto debe calcular el importe de mano de obra.",
+        "expected": "Salvia",
+        "pred": [],
+        "method": "pending",
+        "correct": false
+      },
+      {
+        "text": "El cliente de Trigo se hizo con Flutter.",
+        "expected": "Trigo",
+        "pred": [
+          "Trigo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Risco recibe comandos mediante HTTP.",
+        "expected": "Risco",
+        "pred": [
+          "Risco"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El cliente de Salvia utiliza Flutter.",
+        "expected": "Salvia",
+        "pred": [
+          "Salvia"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Ya se importaron las partidas de excavacion.",
+        "expected": "Salvia",
+        "pred": [],
+        "method": "pending",
+        "correct": false
+      },
+      {
+        "text": "El historial de Bruma se guarda en SQLite.",
+        "expected": "Bruma",
+        "pred": [
+          "Bruma"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El generador debe asegurar una solucion unica por sudoku.",
+        "expected": "Trigo",
+        "pred": [],
+        "method": "pending",
+        "correct": false
+      },
+      {
+        "text": "Quiero mostrar cuanto tiempo he jugado cada titulo.",
+        "expected": "Delta",
+        "pred": [],
+        "method": "pending",
+        "correct": false
+      },
+      {
+        "text": "El robot detecta obstaculos con un sensor.",
+        "expected": "Risco",
+        "pred": [
+          "Risco"
+        ],
+        "method": "semantic",
+        "correct": true
+      },
+      {
+        "text": "El cliente de Bruma usa Flutter.",
+        "expected": "Bruma",
+        "pred": [
+          "Bruma"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Salvia exporta el precio unitario a PDF.",
+        "expected": "Salvia",
+        "pred": [
+          "Salvia"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El historial de Quilla se guarda en SQLite.",
+        "expected": "Quilla",
+        "pred": [
+          "Quilla"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Bruma consulta un manual antes de responder dudas.",
+        "expected": "Bruma",
+        "pred": [
+          "Bruma"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Salvia importa conceptos desde hojas de calculo.",
+        "expected": "Salvia",
+        "pred": [
+          "Salvia"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El servo de Risco mueve la cabeza.",
+        "expected": "Risco",
+        "pred": [
+          "Risco"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Los alumnos necesitan mas ejercicios de nivel medio.",
+        "expected": "Trigo",
+        "pred": [
+          "Trigo"
+        ],
+        "method": "semantic",
+        "correct": true
+      },
+      {
+        "text": "El cliente de Quilla usa Flutter.",
+        "expected": "Quilla",
+        "pred": [
+          "Quilla"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Salvia usa Python para validar costos de materiales.",
+        "expected": "Salvia",
+        "pred": [
+          "Salvia"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Delta es una biblioteca de videojuegos.",
+        "expected": "Delta",
+        "pred": [
+          "Delta"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Quilla utiliza Python para conectar herramientas MCP.",
+        "expected": "Quilla",
+        "pred": [
+          "Quilla"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Quilla es un asistente para programar y editar repositorios.",
+        "expected": "Quilla",
+        "pred": [
+          "Quilla"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Debemos calibrar la camara del robot.",
+        "expected": "Risco",
+        "pred": [
+          "Risco"
+        ],
+        "method": "semantic",
+        "correct": true
+      },
+      {
+        "text": "Trigo guarda el progreso de los alumnos en SQLite.",
+        "expected": "Trigo",
+        "pred": [
+          "Trigo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El agente de codigo debe revisar los cambios antes del commit.",
+        "expected": "Quilla",
+        "pred": [],
+        "method": "pending",
+        "correct": false
+      },
+      {
+        "text": "Trigo crea ejercicios con diferentes dificultades.",
+        "expected": "Trigo",
+        "pred": [
+          "Trigo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Delta muestra precios de Steam.",
+        "expected": "Delta",
+        "pred": [
+          "Delta"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El material de Trigo se exporta como PDF.",
+        "expected": "Trigo",
+        "pred": [
+          "Trigo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Hoy la aplicacion resolvio dudas de restauracion de respaldos.",
+        "expected": "Bruma",
+        "pred": [],
+        "method": "pending",
+        "correct": false
+      },
+      {
+        "text": "Delta sincroniza favoritos con el escritorio.",
+        "expected": "Delta",
+        "pred": [
+          "Delta"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El catalogo de Salvia se guarda en SQLite.",
+        "expected": "Salvia",
+        "pred": [
+          "Salvia"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El firmware de Risco controla un ESP32.",
+        "expected": "Risco",
+        "pred": [
+          "Risco"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Salvia registra presupuestos para construccion.",
+        "expected": "Salvia",
+        "pred": [
+          "Salvia"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El catalogo de Delta utiliza SQLite.",
+        "expected": "Delta",
+        "pred": [
+          "Delta"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Risco es un robot que inspecciona habitaciones.",
+        "expected": "Risco",
+        "pred": [
+          "Risco"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El cliente de Delta usa Flutter.",
+        "expected": "Delta",
+        "pred": [
+          "Delta"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Trigo utiliza Python para generar sudokus.",
+        "expected": "Trigo",
+        "pred": [
+          "Trigo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Trigo genera hojas de ejercicios para estudiantes.",
+        "expected": "Trigo",
+        "pred": [
+          "Trigo"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Bruma es un asistente de soporte que contesta preguntas sobre bases de datos.",
+        "expected": "Bruma",
+        "pred": [
+          "Bruma"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El asistente de soporte debe explicar errores de autenticacion.",
+        "expected": "Bruma",
+        "pred": [],
+        "method": "pending",
+        "correct": false
+      },
+      {
+        "text": "Risco envia imagenes de su camara al modelo local.",
+        "expected": "Risco",
+        "pred": [
+          "Risco"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "Delta importa listas de juegos en CSV.",
+        "expected": "Delta",
+        "pred": [
+          "Delta"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El modelo local de Bruma puede generar consultas SQL.",
+        "expected": "Bruma",
+        "pred": [
+          "Bruma"
+        ],
+        "method": "anchor",
+        "correct": true
+      },
+      {
+        "text": "El catalogo de juegos necesita filtros por genero.",
+        "expected": "Delta",
+        "pred": [],
+        "method": "pending",
+        "correct": false
+      }
+    ],
+    "extra": [
+      {
+        "text": "Bruma y Quilla utilizan Python y MCP.",
+        "expected": [
+          "Bruma",
+          "Quilla"
+        ],
+        "pred": [
+          "Bruma",
+          "Quilla"
+        ],
+        "method": "anchor"
+      },
+      {
+        "text": "Trigo y Salvia necesitan exportar a PDF.",
+        "expected": [
+          "Salvia",
+          "Trigo"
+        ],
+        "pred": [
+          "Salvia",
+          "Trigo"
+        ],
+        "method": "anchor"
+      },
+      {
+        "text": "Quilla manda comandos HTTP a Risco.",
+        "expected": [
+          "Quilla",
+          "Risco"
+        ],
+        "pred": [
+          "Quilla",
+          "Risco"
+        ],
+        "method": "anchor"
+      },
+      {
+        "text": "El modelo local responde.",
+        "expected": [],
+        "pred": [],
+        "method": "pending"
+      },
+      {
+        "text": "Ya termine la prueba.",
+        "expected": [],
+        "pred": [],
+        "method": "pending"
+      },
+      {
+        "text": "Quiero cambiar SQLite por otra cosa.",
+        "expected": [],
+        "pred": [
+          "Quilla"
+        ],
+        "method": "semantic"
+      },
+      {
+        "text": "La aplicacion se abre.",
+        "expected": [],
+        "pred": [],
+        "method": "pending"
+      },
+      {
+        "text": "La interfaz usa Flutter.",
+        "expected": [],
+        "pred": [],
+        "method": "pending"
+      },
+      {
+        "text": "Hay un error en Python.",
+        "expected": [],
+        "pred": [],
+        "method": "pending"
+      }
+    ]
+  }
+}

@@ -1,0 +1,709 @@
+{
+  "roots": {
+    "perla": 10,
+    "sauce": 10,
+    "tejo": 10
+  },
+  "shared": {
+    "sqlite": [
+      "a01",
+      "c06",
+      "b01"
+    ],
+    "gemma": [
+      "b09",
+      "a03",
+      "c08"
+    ],
+    "para": [
+      "b09",
+      "c04",
+      "b06",
+      "c07",
+      "a03",
+      "a10",
+      "c08",
+      "a02"
+    ],
+    "mcp": [
+      "a09",
+      "b04",
+      "c05"
+    ],
+    "python": [
+      "b06",
+      "c07",
+      "a10"
+    ],
+    "json": [
+      "b10",
+      "a06"
+    ]
+  },
+  "queries": [
+    {
+      "q": "En Perla, que base conserva el chat?",
+      "expected": [
+        "a01"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "a01",
+            "a06",
+            "a05"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "a01",
+            "a06",
+            "a05"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "a01",
+            "a06",
+            "a05"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "a01",
+            "a06",
+            "a05"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Que usa Perla para movil?",
+      "expected": [
+        "a02"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "a02",
+            "a03",
+            "a06"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "a02",
+            "a03",
+            "a06"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "a02",
+            "a03",
+            "a09"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "a02",
+            "a03",
+            "a06"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Perla: limite de caracteres de memoria recuperada",
+      "expected": [
+        "a05"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "a05",
+            "a03",
+            "a04"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "a05",
+            "a03",
+            "a04"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "a05",
+            "a04",
+            "a03"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "a05",
+            "a03",
+            "a04"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Sauce: que base conserva autorizaciones?",
+      "expected": [
+        "b01"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "b05",
+            "b01",
+            "b10"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "b05",
+            "b01",
+            "b10"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "b05",
+            "b01",
+            "b10"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "b05",
+            "b01",
+            "b10"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Limite de texto que devuelve el agente Sauce",
+      "expected": [
+        "b08"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "b08",
+            "b02",
+            "b09"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "b08",
+            "b02",
+            "b09"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "b08",
+            "b02",
+            "b09"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "b08",
+            "b02",
+            "b09"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Que necesita Sauce para borrar un archivo?",
+      "expected": [
+        "b03"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "b03",
+            "b08",
+            "b10"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "b03",
+            "b08",
+            "b10"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "b03",
+            "b08",
+            "b10"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "b03",
+            "b08",
+            "b10"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Cuantos voltios proporciona Tejo?",
+      "expected": [
+        "c03"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "c03",
+            "c09",
+            "c10"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "c03",
+            "c09",
+            "c10"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "c03",
+            "c09",
+            "c10"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "c03",
+            "c09",
+            "c10"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Que placa controla Tejo?",
+      "expected": [
+        "c01"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "c03",
+            "c01",
+            "c09"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "c03",
+            "c01",
+            "c09"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "c01",
+            "c03",
+            "c04"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "c03",
+            "c01",
+            "c09"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Que sensor mide temperatura en Tejo?",
+      "expected": [
+        "c02"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "c05",
+            "c09",
+            "c03"
+          ],
+          "complete": false
+        },
+        "identity_soft": {
+          "refs": [
+            "c05",
+            "c09",
+            "c03"
+          ],
+          "complete": false
+        },
+        "branches": {
+          "refs": [
+            "c05",
+            "c09",
+            "c02"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "c05",
+            "c09",
+            "c03"
+          ],
+          "complete": false
+        }
+      }
+    },
+    {
+      "q": "Que proyectos guardan permisos y mediciones en SQLite?",
+      "expected": [
+        "b01",
+        "c06"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "b01",
+            "c06",
+            "a01"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "b01",
+            "c06",
+            "a01"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "b01",
+            "c06",
+            "a01"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "b01",
+            "c06",
+            "a01"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Que sistemas conectan herramientas externas mediante MCP?",
+      "expected": [
+        "a09",
+        "b04"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "b04",
+            "a09",
+            "c05"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "b04",
+            "a09",
+            "c05"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "b04",
+            "a09",
+            "c05"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "b04",
+            "a09",
+            "c05"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Compara como Perla y Tejo usan Gemma",
+      "expected": [
+        "a03",
+        "c08"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "c08",
+            "a03",
+            "b09"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "c08",
+            "a03",
+            "a07"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "c08",
+            "a03",
+            "a07"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "c08",
+            "a03",
+            "a07"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Perla y Sauce: exportacion de conversaciones y configuracion JSON",
+      "expected": [
+        "a06",
+        "b10"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "a06",
+            "b10",
+            "a01"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "a06",
+            "b10",
+            "a01"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "a06",
+            "b10",
+            "a01"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "a06",
+            "b10",
+            "a01"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Que usa Python para validar argumentos y analizar imagenes?",
+      "expected": [
+        "b06",
+        "c07"
+      ],
+      "arms": {
+        "global": {
+          "refs": [
+            "b06",
+            "c07",
+            "a10"
+          ],
+          "complete": true
+        },
+        "identity_soft": {
+          "refs": [
+            "b06",
+            "c07",
+            "a10"
+          ],
+          "complete": true
+        },
+        "branches": {
+          "refs": [
+            "b06",
+            "c07",
+            "a10"
+          ],
+          "complete": true
+        },
+        "direct_links": {
+          "refs": [
+            "b06",
+            "c07",
+            "a10"
+          ],
+          "complete": true
+        }
+      }
+    },
+    {
+      "q": "Que precio tiene el sensor de Tejo?",
+      "expected": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "c05",
+            "c09",
+            "c03"
+          ],
+          "complete": false
+        },
+        "identity_soft": {
+          "refs": [
+            "c05",
+            "c09",
+            "c03"
+          ],
+          "complete": false
+        },
+        "branches": {
+          "refs": [
+            "c05",
+            "c09",
+            "c03"
+          ],
+          "complete": false
+        },
+        "direct_links": {
+          "refs": [
+            "c05",
+            "c09",
+            "c03"
+          ],
+          "complete": false
+        }
+      }
+    },
+    {
+      "q": "Cuantos usuarios tiene Perla?",
+      "expected": [],
+      "arms": {
+        "global": {
+          "refs": [
+            "a05",
+            "a06",
+            "a03"
+          ],
+          "complete": false
+        },
+        "identity_soft": {
+          "refs": [
+            "a05",
+            "a06",
+            "a03"
+          ],
+          "complete": false
+        },
+        "branches": {
+          "refs": [
+            "a05",
+            "a10",
+            "a06"
+          ],
+          "complete": false
+        },
+        "direct_links": {
+          "refs": [
+            "a05",
+            "a06",
+            "a03"
+          ],
+          "complete": false
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "global": {
+      "1": 8,
+      "2": 5,
+      "total": 13
+    },
+    "identity_soft": {
+      "1": 8,
+      "2": 5,
+      "total": 13
+    },
+    "branches": {
+      "1": 9,
+      "2": 5,
+      "total": 14
+    },
+    "direct_links": {
+      "1": 8,
+      "2": 5,
+      "total": 13
+    }
+  },
+  "note": "New synthetic corpus, fixed bonuses from prior experiment; branch selection uses full query vector in all modes."
+}

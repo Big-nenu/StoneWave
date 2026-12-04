@@ -1,0 +1,369 @@
+{
+  "records": 32,
+  "queries": 12,
+  "index_ms": 5681.741200000033,
+  "index": {
+    "indexed": 32,
+    "remaining": 0,
+    "error": null,
+    "explicit": {
+      "indexed": 32,
+      "remaining": 0,
+      "error": null
+    }
+  },
+  "rows": [
+    {
+      "id": "a",
+      "query": "Cuando debemos finalizar Mistral?",
+      "target": "explicit:1",
+      "arms": {
+        "lexical": {
+          "rank": 1,
+          "refs": [
+            "explicit:1"
+          ],
+          "ms": 89.751,
+          "direct_rank": null
+        },
+        "direct_index": {
+          "rank": 1,
+          "refs": [
+            "explicit:1",
+            "explicit:10",
+            "explicit:3",
+            "explicit:5",
+            "explicit:12",
+            "explicit:6"
+          ],
+          "ms": 76.689,
+          "direct_rank": 1
+        }
+      }
+    },
+    {
+      "id": "b",
+      "query": "Que capacidad tiene el tanque hidraulico de Cerezo?",
+      "target": "explicit:2",
+      "arms": {
+        "lexical": {
+          "rank": 1,
+          "refs": [
+            "explicit:2"
+          ],
+          "ms": 57.87,
+          "direct_rank": null
+        },
+        "direct_index": {
+          "rank": 1,
+          "refs": [
+            "explicit:2",
+            "explicit:6",
+            "explicit:8",
+            "explicit:10",
+            "explicit:5",
+            "explicit:12"
+          ],
+          "ms": 70.455,
+          "direct_rank": 1
+        }
+      }
+    },
+    {
+      "id": "c",
+      "query": "En que lenguaje escribimos la aplicacion cliente de Vela?",
+      "target": "explicit:3",
+      "arms": {
+        "lexical": {
+          "rank": 1,
+          "refs": [
+            "explicit:3",
+            "explicit:7"
+          ],
+          "ms": 77.477,
+          "direct_rank": null
+        },
+        "direct_index": {
+          "rank": 1,
+          "refs": [
+            "explicit:3",
+            "explicit:7",
+            "explicit:9",
+            "explicit:10",
+            "explicit:4",
+            "explicit:8"
+          ],
+          "ms": 84.026,
+          "direct_rank": 1
+        }
+      }
+    },
+    {
+      "id": "d",
+      "query": "Que caracteristicas de accesibilidad visual prefiero?",
+      "target": "explicit:4",
+      "arms": {
+        "lexical": {
+          "rank": 1,
+          "refs": [
+            "explicit:4"
+          ],
+          "ms": 72.142,
+          "direct_rank": null
+        },
+        "direct_index": {
+          "rank": 1,
+          "refs": [
+            "explicit:4",
+            "explicit:8",
+            "explicit:5",
+            "explicit:2",
+            "explicit:3",
+            "explicit:6"
+          ],
+          "ms": 62.602,
+          "direct_rank": 1
+        }
+      }
+    },
+    {
+      "id": "e",
+      "query": "Podemos publicar informacion confidencial de Roble en internet?",
+      "target": "explicit:5",
+      "arms": {
+        "lexical": {
+          "rank": 1,
+          "refs": [
+            "explicit:5"
+          ],
+          "ms": 52.568,
+          "direct_rank": null
+        },
+        "direct_index": {
+          "rank": 1,
+          "refs": [
+            "explicit:5",
+            "explicit:10",
+            "explicit:7",
+            "explicit:2",
+            "explicit:12",
+            "explicit:24"
+          ],
+          "ms": 58.177,
+          "direct_rank": 1
+        }
+      }
+    },
+    {
+      "id": "f",
+      "query": "Cuanto pagamos cada mes por mantenimiento tecnico de Brezo?",
+      "target": "explicit:6",
+      "arms": {
+        "lexical": {
+          "rank": 2,
+          "refs": [
+            "explicit:12",
+            "explicit:6"
+          ],
+          "ms": 79.067,
+          "direct_rank": null
+        },
+        "direct_index": {
+          "rank": 1,
+          "refs": [
+            "explicit:6",
+            "explicit:12",
+            "explicit:2",
+            "explicit:5",
+            "explicit:3",
+            "explicit:8"
+          ],
+          "ms": 59.683,
+          "direct_rank": 1
+        }
+      }
+    },
+    {
+      "id": "g",
+      "query": "Como se comprueba la identidad de quien consume el servicio Sauce?",
+      "target": "explicit:7",
+      "arms": {
+        "lexical": {
+          "rank": 1,
+          "refs": [
+            "explicit:7"
+          ],
+          "ms": 56.648,
+          "direct_rank": null
+        },
+        "direct_index": {
+          "rank": 1,
+          "refs": [
+            "explicit:7",
+            "explicit:3",
+            "explicit:5",
+            "explicit:8",
+            "explicit:12",
+            "explicit:10"
+          ],
+          "ms": 96.594,
+          "direct_rank": 1
+        }
+      }
+    },
+    {
+      "id": "h",
+      "query": "Cual es mi bebida favorita?",
+      "target": "explicit:8",
+      "arms": {
+        "lexical": {
+          "rank": 1,
+          "refs": [
+            "explicit:8"
+          ],
+          "ms": 77.922,
+          "direct_rank": null
+        },
+        "direct_index": {
+          "rank": 1,
+          "refs": [
+            "explicit:8",
+            "explicit:4",
+            "explicit:2",
+            "explicit:12",
+            "explicit:31",
+            "explicit:24"
+          ],
+          "ms": 55.024,
+          "direct_rank": 1
+        }
+      }
+    },
+    {
+      "id": "i",
+      "query": "Que componente mide la presion atmosferica en Nube?",
+      "target": "explicit:9",
+      "arms": {
+        "lexical": {
+          "rank": 1,
+          "refs": [
+            "explicit:9"
+          ],
+          "ms": 56.172,
+          "direct_rank": null
+        },
+        "direct_index": {
+          "rank": 1,
+          "refs": [
+            "explicit:9",
+            "explicit:3",
+            "explicit:15",
+            "explicit:19",
+            "explicit:32",
+            "explicit:21"
+          ],
+          "ms": 74.617,
+          "direct_rank": 1
+        }
+      }
+    },
+    {
+      "id": "j",
+      "query": "Dame la URL del codigo embebido de Pino.",
+      "target": "explicit:10",
+      "arms": {
+        "lexical": {
+          "rank": 1,
+          "refs": [
+            "explicit:10"
+          ],
+          "ms": 57.79,
+          "direct_rank": null
+        },
+        "direct_index": {
+          "rank": 1,
+          "refs": [
+            "explicit:10",
+            "explicit:5",
+            "explicit:3",
+            "explicit:12",
+            "explicit:8",
+            "explicit:9"
+          ],
+          "ms": 80.615,
+          "direct_rank": 1
+        }
+      }
+    },
+    {
+      "id": "k",
+      "query": "Cuanta memoria del sistema tiene Duna?",
+      "target": "explicit:11",
+      "arms": {
+        "lexical": {
+          "rank": 1,
+          "refs": [
+            "explicit:11"
+          ],
+          "ms": 78.93,
+          "direct_rank": null
+        },
+        "direct_index": {
+          "rank": 1,
+          "refs": [
+            "explicit:11",
+            "explicit:12",
+            "explicit:3",
+            "explicit:10",
+            "explicit:5",
+            "explicit:9"
+          ],
+          "ms": 58.94,
+          "direct_rank": 1
+        }
+      }
+    },
+    {
+      "id": "l",
+      "query": "Que dia se hace la copia de seguridad de Lirio?",
+      "target": "explicit:12",
+      "arms": {
+        "lexical": {
+          "rank": 1,
+          "refs": [
+            "explicit:12"
+          ],
+          "ms": 63.206,
+          "direct_rank": null
+        },
+        "direct_index": {
+          "rank": 1,
+          "refs": [
+            "explicit:12",
+            "explicit:10",
+            "explicit:5",
+            "explicit:1",
+            "explicit:6",
+            "explicit:2"
+          ],
+          "ms": 68.643,
+          "direct_rank": 1
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "lexical": {
+      "hits": 12,
+      "top1": 11,
+      "median_ms": 67.674
+    },
+    "direct_index": {
+      "hits": 12,
+      "top1": 12,
+      "median_ms": 69.549,
+      "direct_only_hits": 12
+    }
+  },
+  "lifecycle": "ok"
+}

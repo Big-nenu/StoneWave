@@ -1,0 +1,102 @@
+{
+  "stable": {
+    "events": 540,
+    "runs": [
+      {
+        "energy": 146,
+        "recent": 119,
+        "frequency": 146
+      },
+      {
+        "energy": 140,
+        "recent": 101,
+        "frequency": 140
+      },
+      {
+        "energy": 143,
+        "recent": 123,
+        "frequency": 144
+      }
+    ],
+    "hits": {
+      "energy": 429,
+      "recent": 343,
+      "frequency": 430
+    }
+  },
+  "cycling": {
+    "events": 540,
+    "runs": [
+      {
+        "energy": 57,
+        "recent": 108,
+        "frequency": 57
+      },
+      {
+        "energy": 53,
+        "recent": 95,
+        "frequency": 55
+      },
+      {
+        "energy": 54,
+        "recent": 106,
+        "frequency": 56
+      }
+    ],
+    "hits": {
+      "energy": 164,
+      "recent": 309,
+      "frequency": 168
+    }
+  },
+  "burst": {
+    "events": 540,
+    "runs": [
+      {
+        "energy": 48,
+        "recent": 33,
+        "frequency": 48
+      },
+      {
+        "energy": 48,
+        "recent": 35,
+        "frequency": 52
+      },
+      {
+        "energy": 42,
+        "recent": 35,
+        "frequency": 46
+      }
+    ],
+    "hits": {
+      "energy": 138,
+      "recent": 103,
+      "frequency": 146
+    }
+  },
+  "mixed": {
+    "events": 540,
+    "runs": [
+      {
+        "energy": 89,
+        "recent": 65,
+        "frequency": 87
+      },
+      {
+        "energy": 91,
+        "recent": 69,
+        "frequency": 93
+      },
+      {
+        "energy": 83,
+        "recent": 62,
+        "frequency": 84
+      }
+    ],
+    "hits": {
+      "energy": 263,
+      "recent": 196,
+      "frequency": 264
+    }
+  }
+}

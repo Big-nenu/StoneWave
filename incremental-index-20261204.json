@@ -1,0 +1,240 @@
+{
+  "initial_cold_ms": 1332.056,
+  "initial_warm_ms": 34.141,
+  "rows": [
+    {
+      "operation": "insert",
+      "write_ms": 946.0125000000517,
+      "incremental_ms": 52.881,
+      "rebuild_ms": 1333.578,
+      "profile": {
+        "vector_search_ms": 1.836,
+        "lexical_search_ms": 0.194,
+        "cache_hit": false,
+        "refresh_mode": "incremental",
+        "changed_refs": 1,
+        "processed_rows": 1,
+        "catalog_load_ms": 1.587,
+        "vector_prepare_ms": 7.585,
+        "fts_build_ms": 3.144,
+        "fact_count": 5001,
+        "episode_ms": 4.27,
+        "embedding_ms": 28.09
+      },
+      "rebuild_profile": {
+        "vector_search_ms": 2.29,
+        "lexical_search_ms": 0.295,
+        "cache_hit": false,
+        "refresh_mode": "rebuild",
+        "changed_refs": 0,
+        "processed_rows": 5001,
+        "catalog_load_ms": 308.73,
+        "vector_prepare_ms": 922.86,
+        "fts_build_ms": 16.591,
+        "fact_count": 5001,
+        "episode_ms": 4.472,
+        "embedding_ms": 20.631
+      },
+      "parity": true
+    },
+    {
+      "operation": "correction",
+      "write_ms": 33.36720000015703,
+      "incremental_ms": 55.21,
+      "rebuild_ms": 1306.091,
+      "profile": {
+        "vector_search_ms": 2.262,
+        "lexical_search_ms": 0.319,
+        "cache_hit": false,
+        "refresh_mode": "incremental",
+        "changed_refs": 2,
+        "processed_rows": 2,
+        "catalog_load_ms": 1.663,
+        "vector_prepare_ms": 9.596,
+        "fts_build_ms": 2.985,
+        "fact_count": 5002,
+        "episode_ms": 5.142,
+        "embedding_ms": 28.102
+      },
+      "rebuild_profile": {
+        "vector_search_ms": 2.073,
+        "lexical_search_ms": 0.377,
+        "cache_hit": false,
+        "refresh_mode": "rebuild",
+        "changed_refs": 0,
+        "processed_rows": 5002,
+        "catalog_load_ms": 319.504,
+        "vector_prepare_ms": 899.513,
+        "fts_build_ms": 12.685,
+        "fact_count": 5002,
+        "episode_ms": 3.834,
+        "embedding_ms": 20.086
+      },
+      "parity": true
+    },
+    {
+      "operation": "history",
+      "write_ms": 3.5018999997191713,
+      "incremental_ms": 63.478,
+      "rebuild_ms": 1272.811,
+      "profile": {
+        "vector_search_ms": 1.924,
+        "lexical_search_ms": 0.279,
+        "cache_hit": false,
+        "refresh_mode": "incremental",
+        "changed_refs": 1,
+        "processed_rows": 1,
+        "catalog_load_ms": 1.592,
+        "vector_prepare_ms": 8.151,
+        "fts_build_ms": 1.034,
+        "fact_count": 5002,
+        "episode_ms": 3.463,
+        "embedding_ms": 42.336
+      },
+      "rebuild_profile": {
+        "vector_search_ms": 2.722,
+        "lexical_search_ms": 0.348,
+        "cache_hit": false,
+        "refresh_mode": "rebuild",
+        "changed_refs": 0,
+        "processed_rows": 5002,
+        "catalog_load_ms": 295.298,
+        "vector_prepare_ms": 890.781,
+        "fts_build_ms": 13.283,
+        "fact_count": 5002,
+        "episode_ms": 3.976,
+        "embedding_ms": 19.218
+      },
+      "parity": true
+    },
+    {
+      "operation": "archive",
+      "write_ms": 29.0938000002825,
+      "incremental_ms": 69.087,
+      "rebuild_ms": 1337.813,
+      "profile": {
+        "vector_search_ms": 2.032,
+        "lexical_search_ms": 0.077,
+        "cache_hit": false,
+        "refresh_mode": "incremental",
+        "changed_refs": 2,
+        "processed_rows": 1,
+        "catalog_load_ms": 0.773,
+        "vector_prepare_ms": 10.0,
+        "fts_build_ms": 4.407,
+        "fact_count": 5002,
+        "episode_ms": 3.558,
+        "embedding_ms": 43.245
+      },
+      "rebuild_profile": {
+        "vector_search_ms": 2.252,
+        "lexical_search_ms": 0.159,
+        "cache_hit": false,
+        "refresh_mode": "rebuild",
+        "changed_refs": 0,
+        "processed_rows": 5002,
+        "catalog_load_ms": 312.206,
+        "vector_prepare_ms": 927.183,
+        "fts_build_ms": 15.169,
+        "fact_count": 5002,
+        "episode_ms": 4.101,
+        "embedding_ms": 20.222
+      },
+      "parity": true
+    },
+    {
+      "operation": "forget",
+      "write_ms": 4.703500000232452,
+      "incremental_ms": 73.675,
+      "rebuild_ms": 1306.109,
+      "profile": {
+        "vector_search_ms": 1.505,
+        "lexical_search_ms": 0.061,
+        "cache_hit": false,
+        "refresh_mode": "incremental",
+        "changed_refs": 2,
+        "processed_rows": 0,
+        "catalog_load_ms": 1.649,
+        "vector_prepare_ms": 9.78,
+        "fts_build_ms": 3.231,
+        "fact_count": 5001,
+        "episode_ms": 4.444,
+        "embedding_ms": 46.493
+      },
+      "rebuild_profile": {
+        "vector_search_ms": 2.257,
+        "lexical_search_ms": 0.115,
+        "cache_hit": false,
+        "refresh_mode": "rebuild",
+        "changed_refs": 0,
+        "processed_rows": 5001,
+        "catalog_load_ms": 304.421,
+        "vector_prepare_ms": 911.863,
+        "fts_build_ms": 14.293,
+        "fact_count": 5001,
+        "episode_ms": 4.286,
+        "embedding_ms": 20.521
+      },
+      "parity": true
+    },
+    {
+      "operation": "external_commit",
+      "write_ms": 3.2469000002492976,
+      "incremental_ms": 60.298,
+      "rebuild_ms": 1384.874,
+      "profile": {
+        "vector_search_ms": 1.797,
+        "lexical_search_ms": 0.071,
+        "cache_hit": false,
+        "refresh_mode": "incremental",
+        "changed_refs": 1,
+        "processed_rows": 1,
+        "catalog_load_ms": 1.787,
+        "vector_prepare_ms": 8.689,
+        "fts_build_ms": 1.919,
+        "fact_count": 5001,
+        "episode_ms": 3.206,
+        "embedding_ms": 37.041
+      },
+      "rebuild_profile": {
+        "vector_search_ms": 1.829,
+        "lexical_search_ms": 0.134,
+        "cache_hit": false,
+        "refresh_mode": "rebuild",
+        "changed_refs": 0,
+        "processed_rows": 5001,
+        "catalog_load_ms": 318.928,
+        "vector_prepare_ms": 960.753,
+        "fts_build_ms": 15.588,
+        "fact_count": 5001,
+        "episode_ms": 4.078,
+        "embedding_ms": 31.548
+      },
+      "parity": true
+    }
+  ],
+  "metrics": {
+    "operations": 6,
+    "parity": 6,
+    "median_incremental_ms": 61.888000000000005,
+    "median_rebuild_ms": 1319.8435,
+    "refresh_modes": [
+      "incremental",
+      "incremental",
+      "incremental",
+      "incremental",
+      "incremental",
+      "incremental"
+    ],
+    "processed_rows": [
+      1,
+      2,
+      1,
+      1,
+      0,
+      1
+    ],
+    "journal_rows": 5014,
+    "integrity": "ok"
+  }
+}

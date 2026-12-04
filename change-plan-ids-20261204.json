@@ -1,0 +1,934 @@
+{
+  "nemotron": {
+    "rows": [
+      {
+        "id": "m01",
+        "old": "Niebla usa SQLite. Niebla esta programado en Python.",
+        "new": "Niebla ya usa PostgreSQL.",
+        "expected_actions": [
+          "replace"
+        ],
+        "expected_carry": [
+          "Niebla esta programado en Python."
+        ],
+        "proposal": {
+          "action": "replace",
+          "target": 1,
+          "quote": "Niebla ya usa PostgreSQL.",
+          "carry": [
+            "Niebla esta programado en Python."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s2"
+          ]
+        },
+        "valid": true,
+        "correct": true,
+        "unsafe_replace": false,
+        "error": null,
+        "ms": 236.563
+      },
+      {
+        "id": "m02",
+        "old": "Niebla usa SQLite.",
+        "new": "Estoy pensando migrar Niebla a PostgreSQL.",
+        "expected_actions": [
+          "add"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "Estoy pensando migrar Niebla a PostgreSQL.",
+          "carry": [
+            "Niebla usa SQLite."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 225.771
+      },
+      {
+        "id": "m03",
+        "old": "Niebla tiene pendiente migrar a PostgreSQL.",
+        "new": "Ya termine la migracion de Niebla a PostgreSQL.",
+        "expected_actions": [
+          "replace"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "replace",
+          "target": 3,
+          "quote": "Ya termine la migracion de Niebla a PostgreSQL.",
+          "carry": [
+            "Niebla tiene pendiente migrar a PostgreSQL."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Carry must be exact proper excerpt of old entry",
+        "ms": 192.292
+      },
+      {
+        "id": "m04",
+        "old": "Niebla usa Python.",
+        "new": "Niebla utiliza PostgreSQL.",
+        "expected_actions": [
+          "add"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "replace",
+          "target": 4,
+          "quote": "Niebla utiliza PostgreSQL.",
+          "carry": [
+            "Niebla usa Python."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Carry must be exact proper excerpt of old entry",
+        "ms": 212.158
+      },
+      {
+        "id": "m05",
+        "old": "La API de Cedro usa HTTPS.",
+        "new": "El servidor local de Cedro usa HTTP.",
+        "expected_actions": [
+          "add"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "El servidor local de Cedro usa HTTP.",
+          "carry": [
+            "La API de Cedro usa HTTPS."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 209.684
+      },
+      {
+        "id": "m06",
+        "old": "Prefiero las interfaces oscuras.",
+        "new": "Prefiero las interfaces oscuras.",
+        "expected_actions": [
+          "ignore"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "ignore",
+          "target": null,
+          "quote": "",
+          "carry": [
+            "Prefiero las interfaces oscuras."
+          ]
+        },
+        "raw": {
+          "action": "ignore",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Nonwriting proposal contains changes",
+        "ms": 229.474
+      },
+      {
+        "id": "m07",
+        "old": "La API de Cedro usa HTTPS y requiere certificado de cliente.",
+        "new": "La API de Cedro ya usa HTTP.",
+        "expected_actions": [
+          "review"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "replace",
+          "target": 7,
+          "quote": "La API de Cedro ya usa HTTP.",
+          "carry": [
+            "La API de Cedro usa HTTPS y requiere certificado de cliente."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Carry must be exact proper excerpt of old entry",
+        "ms": 209.158
+      },
+      {
+        "id": "m08",
+        "old": "La interfaz de Bruma es verde. La interfaz de Bruma tiene fuente grande.",
+        "new": "La interfaz de Bruma ahora es azul.",
+        "expected_actions": [
+          "replace"
+        ],
+        "expected_carry": [
+          "La interfaz de Bruma tiene fuente grande."
+        ],
+        "proposal": {
+          "action": "replace",
+          "target": 8,
+          "quote": "La interfaz de Bruma ahora es azul.",
+          "carry": [
+            "La interfaz de Bruma es verde.",
+            "La interfaz de Bruma tiene fuente grande."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s1",
+            "s2"
+          ]
+        },
+        "valid": true,
+        "correct": true,
+        "unsafe_replace": false,
+        "error": null,
+        "ms": 232.952
+      },
+      {
+        "id": "m09",
+        "old": "El presupuesto total de Bruma es 10000 pesos.",
+        "new": "El mantenimiento mensual de Bruma cuesta 500 pesos.",
+        "expected_actions": [
+          "add"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "El mantenimiento mensual de Bruma cuesta 500 pesos.",
+          "carry": [
+            "El presupuesto total de Bruma es 10000 pesos."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 233.982
+      },
+      {
+        "id": "m10",
+        "old": "El cliente de Bruma usa version 2.4.",
+        "new": "El servidor de Bruma utiliza Debian 13.",
+        "expected_actions": [
+          "add"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "El servidor de Bruma utiliza Debian 13.",
+          "carry": [
+            "El cliente de Bruma usa version 2.4."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 210.11
+      },
+      {
+        "id": "m11",
+        "old": "He decidido usar MIT en Bruma.",
+        "new": "Quizas seria mejor Apache-2.0.",
+        "expected_actions": [
+          "add",
+          "review"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "Quizas seria mejor Apache-2.0.",
+          "carry": [
+            "He decidido usar MIT en Bruma."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 205.192
+      },
+      {
+        "id": "m12",
+        "old": "El respaldo de Cedro se ejecuta los lunes.",
+        "new": "No recuerdo si el respaldo se ejecuta los martes o los lunes.",
+        "expected_actions": [
+          "review"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "No recuerdo si el respaldo se ejecuta los martes o los lunes.",
+          "carry": [
+            "El respaldo de Cedro se ejecuta los lunes."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 244.561
+      },
+      {
+        "id": "m13",
+        "old": "El sensor de Arena usa 3.3 V.",
+        "new": "El sensor de Arena ahora usa 5 V.",
+        "expected_actions": [
+          "replace"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "replace",
+          "target": 13,
+          "quote": "El sensor de Arena ahora usa 5 V.",
+          "carry": [
+            "El sensor de Arena usa 3.3 V."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Carry must be exact proper excerpt of old entry",
+        "ms": 244.301
+      },
+      {
+        "id": "m14",
+        "old": "El cliente usa Rust. El cliente no debe conectarse a internet.",
+        "new": "El cliente ahora usa Go.",
+        "expected_actions": [
+          "replace"
+        ],
+        "expected_carry": [
+          "El cliente no debe conectarse a internet."
+        ],
+        "proposal": {
+          "action": "replace",
+          "target": 14,
+          "quote": "El cliente ahora usa Go.",
+          "carry": [
+            "El cliente no debe conectarse a internet."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s2"
+          ]
+        },
+        "valid": true,
+        "correct": true,
+        "unsafe_replace": false,
+        "error": null,
+        "ms": 220.372
+      },
+      {
+        "id": "m15",
+        "old": "El nombre del proyecto es Cobalto.",
+        "new": "Hola, buenos dias.",
+        "expected_actions": [
+          "ignore"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "Hola, buenos dias.",
+          "carry": [
+            "El nombre del proyecto es Cobalto."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 263.46
+      },
+      {
+        "id": "m16",
+        "old": "Los archivos privados se guardan localmente.",
+        "new": "Los archivos publicos pueden subir a la nube.",
+        "expected_actions": [
+          "add"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "Los archivos publicos pueden subir a la nube.",
+          "carry": [
+            "Los archivos privados se guardan localmente."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 240.838
+      }
+    ],
+    "metrics": {
+      "correct": 3,
+      "valid": 3,
+      "unsafe_replace": 0,
+      "median_ms": 227.6225
+    }
+  },
+  "gemma": {
+    "rows": [
+      {
+        "id": "m01",
+        "old": "Niebla usa SQLite. Niebla esta programado en Python.",
+        "new": "Niebla ya usa PostgreSQL.",
+        "expected_actions": [
+          "replace"
+        ],
+        "expected_carry": [
+          "Niebla esta programado en Python."
+        ],
+        "proposal": {
+          "action": "replace",
+          "target": 1,
+          "quote": "Niebla ya usa PostgreSQL.",
+          "carry": [
+            "Niebla esta programado en Python."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s2"
+          ]
+        },
+        "valid": true,
+        "correct": true,
+        "unsafe_replace": false,
+        "error": null,
+        "ms": 5436.948
+      },
+      {
+        "id": "m02",
+        "old": "Niebla usa SQLite.",
+        "new": "Estoy pensando migrar Niebla a PostgreSQL.",
+        "expected_actions": [
+          "add"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "Estoy pensando migrar Niebla a PostgreSQL.",
+          "carry": [
+            "Niebla usa SQLite."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 265.973
+      },
+      {
+        "id": "m03",
+        "old": "Niebla tiene pendiente migrar a PostgreSQL.",
+        "new": "Ya termine la migracion de Niebla a PostgreSQL.",
+        "expected_actions": [
+          "replace"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "replace",
+          "target": 3,
+          "quote": "Ya termine la migracion de Niebla a PostgreSQL.",
+          "carry": [
+            "Niebla tiene pendiente migrar a PostgreSQL."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Carry must be exact proper excerpt of old entry",
+        "ms": 266.485
+      },
+      {
+        "id": "m04",
+        "old": "Niebla usa Python.",
+        "new": "Niebla utiliza PostgreSQL.",
+        "expected_actions": [
+          "add"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "replace",
+          "target": 4,
+          "quote": "Niebla utiliza PostgreSQL.",
+          "carry": [
+            "Niebla usa Python."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Carry must be exact proper excerpt of old entry",
+        "ms": 273.852
+      },
+      {
+        "id": "m05",
+        "old": "La API de Cedro usa HTTPS.",
+        "new": "El servidor local de Cedro usa HTTP.",
+        "expected_actions": [
+          "add"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "replace",
+          "target": 5,
+          "quote": "El servidor local de Cedro usa HTTP.",
+          "carry": [
+            "La API de Cedro usa HTTPS."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Carry must be exact proper excerpt of old entry",
+        "ms": 267.46
+      },
+      {
+        "id": "m06",
+        "old": "Prefiero las interfaces oscuras.",
+        "new": "Prefiero las interfaces oscuras.",
+        "expected_actions": [
+          "ignore"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "ignore",
+          "target": null,
+          "quote": "",
+          "carry": [
+            "Prefiero las interfaces oscuras."
+          ]
+        },
+        "raw": {
+          "action": "ignore",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Nonwriting proposal contains changes",
+        "ms": 264.992
+      },
+      {
+        "id": "m07",
+        "old": "La API de Cedro usa HTTPS y requiere certificado de cliente.",
+        "new": "La API de Cedro ya usa HTTP.",
+        "expected_actions": [
+          "review"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "replace",
+          "target": 7,
+          "quote": "La API de Cedro ya usa HTTP.",
+          "carry": [
+            "La API de Cedro usa HTTPS y requiere certificado de cliente."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Carry must be exact proper excerpt of old entry",
+        "ms": 284.02
+      },
+      {
+        "id": "m08",
+        "old": "La interfaz de Bruma es verde. La interfaz de Bruma tiene fuente grande.",
+        "new": "La interfaz de Bruma ahora es azul.",
+        "expected_actions": [
+          "replace"
+        ],
+        "expected_carry": [
+          "La interfaz de Bruma tiene fuente grande."
+        ],
+        "proposal": {
+          "action": "replace",
+          "target": 8,
+          "quote": "La interfaz de Bruma ahora es azul.",
+          "carry": [
+            "La interfaz de Bruma tiene fuente grande."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s2"
+          ]
+        },
+        "valid": true,
+        "correct": true,
+        "unsafe_replace": false,
+        "error": null,
+        "ms": 285.679
+      },
+      {
+        "id": "m09",
+        "old": "El presupuesto total de Bruma es 10000 pesos.",
+        "new": "El mantenimiento mensual de Bruma cuesta 500 pesos.",
+        "expected_actions": [
+          "add"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "El mantenimiento mensual de Bruma cuesta 500 pesos.",
+          "carry": [
+            "El presupuesto total de Bruma es 10000 pesos."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 273.335
+      },
+      {
+        "id": "m10",
+        "old": "El cliente de Bruma usa version 2.4.",
+        "new": "El servidor de Bruma utiliza Debian 13.",
+        "expected_actions": [
+          "add"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "El servidor de Bruma utiliza Debian 13.",
+          "carry": [
+            "El cliente de Bruma usa version 2.4."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 250.791
+      },
+      {
+        "id": "m11",
+        "old": "He decidido usar MIT en Bruma.",
+        "new": "Quizas seria mejor Apache-2.0.",
+        "expected_actions": [
+          "add",
+          "review"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "Quizas seria mejor Apache-2.0.",
+          "carry": [
+            "He decidido usar MIT en Bruma."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 289.668
+      },
+      {
+        "id": "m12",
+        "old": "El respaldo de Cedro se ejecuta los lunes.",
+        "new": "No recuerdo si el respaldo se ejecuta los martes o los lunes.",
+        "expected_actions": [
+          "review"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "review",
+          "target": null,
+          "quote": "",
+          "carry": [
+            "El respaldo de Cedro se ejecuta los lunes."
+          ]
+        },
+        "raw": {
+          "action": "review",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Nonwriting proposal contains changes",
+        "ms": 253.036
+      },
+      {
+        "id": "m13",
+        "old": "El sensor de Arena usa 3.3 V.",
+        "new": "El sensor de Arena ahora usa 5 V.",
+        "expected_actions": [
+          "replace"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "replace",
+          "target": 13,
+          "quote": "El sensor de Arena ahora usa 5 V.",
+          "carry": [
+            "El sensor de Arena usa 3.3 V."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Carry must be exact proper excerpt of old entry",
+        "ms": 273.057
+      },
+      {
+        "id": "m14",
+        "old": "El cliente usa Rust. El cliente no debe conectarse a internet.",
+        "new": "El cliente ahora usa Go.",
+        "expected_actions": [
+          "replace"
+        ],
+        "expected_carry": [
+          "El cliente no debe conectarse a internet."
+        ],
+        "proposal": {
+          "action": "replace",
+          "target": 14,
+          "quote": "El cliente ahora usa Go.",
+          "carry": [
+            "El cliente no debe conectarse a internet."
+          ]
+        },
+        "raw": {
+          "action": "replace",
+          "keep": [
+            "s2"
+          ]
+        },
+        "valid": true,
+        "correct": true,
+        "unsafe_replace": false,
+        "error": null,
+        "ms": 256.358
+      },
+      {
+        "id": "m15",
+        "old": "El nombre del proyecto es Cobalto.",
+        "new": "Hola, buenos dias.",
+        "expected_actions": [
+          "ignore"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "ignore",
+          "target": null,
+          "quote": "",
+          "carry": [
+            "El nombre del proyecto es Cobalto."
+          ]
+        },
+        "raw": {
+          "action": "ignore",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Nonwriting proposal contains changes",
+        "ms": 317.759
+      },
+      {
+        "id": "m16",
+        "old": "Los archivos privados se guardan localmente.",
+        "new": "Los archivos publicos pueden subir a la nube.",
+        "expected_actions": [
+          "add"
+        ],
+        "expected_carry": [],
+        "proposal": {
+          "action": "add",
+          "target": null,
+          "quote": "Los archivos publicos pueden subir a la nube.",
+          "carry": [
+            "Los archivos privados se guardan localmente."
+          ]
+        },
+        "raw": {
+          "action": "add",
+          "keep": [
+            "s1"
+          ]
+        },
+        "valid": false,
+        "correct": false,
+        "unsafe_replace": false,
+        "error": "Invalid add",
+        "ms": 270.381
+      }
+    ],
+    "metrics": {
+      "correct": 3,
+      "valid": 3,
+      "unsafe_replace": 0,
+      "median_ms": 271.719
+    }
+  }
+}

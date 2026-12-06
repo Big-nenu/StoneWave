@@ -99,15 +99,16 @@ CLASSIFICATION_TOPICS = [
 ]
 
 class StoneWaveEngine:
-    def __init__(self, db_path=None, embedder=None, generator=None, decider=None, *, read_only=False):
+    def __init__(self, db_path=None, embedder=None, generator=None, decider=None, *, read_only=False, existing_only=False):
         """embedder / generator / decider: las piezas que hablan con los modelos (ver llm.py). Por defecto, las de Ollama."""
         self.embedder = embedder or Embedder()
         self.generator = generator or Generator()
         self.decider = decider or Decider()
         self.read_only = read_only
+        self.existing_only = read_only or existing_only
         self.db_path = str(db_path or env_var("DB") or
-                           (DEFAULT_MEM_FOLDER / "memoria.db" if read_only else _default_db_path()))
-        if not read_only:
+                           (DEFAULT_MEM_FOLDER / "memoria.db" if self.existing_only else _default_db_path()))
+        if not self.existing_only:
             self._ensure_db_folder()
             self._init_db()
         # Cache de vectores en memoria. Se invalida sola cuando la BD cambia (PRAGMA data_version).
@@ -116,10 +117,10 @@ class StoneWaveEngine:
         self._dv = None
         self._vconn = self._connect(check_same_thread=False)
         try:
-            if read_only:
+            if self.existing_only:
                 row = self._vconn.execute("SELECT value FROM meta WHERE key='embed_scheme'").fetchone()
                 if row is None or row[0] != self.embedder.scheme:
-                    raise ValueError("El modelo de embeddings no coincide con el de la base de solo lectura.")
+                    raise ValueError("El modelo de embeddings no coincide con el de la biblioteca existente.")
             else:
                 self._ensure_embedding_scheme()
         except Exception:
@@ -127,8 +128,9 @@ class StoneWaveEngine:
             raise
 
     def _connect(self, **options):
-        if self.read_only:
-            return sqlite3.connect(Path(self.db_path).resolve().as_uri() + "?mode=ro", uri=True, **options)
+        if self.existing_only:
+            mode = "ro" if self.read_only else "rw"
+            return sqlite3.connect(Path(self.db_path).resolve().as_uri() + f"?mode={mode}", uri=True, **options)
         return sqlite3.connect(self.db_path, **options)
 
 
@@ -775,9 +777,13 @@ class StoneWaveEngine:
 
     def _delete_fact(self, fid, content, namespace):
         with closing(self._connect()) as conn, conn:
-            row = conn.execute("SELECT energy, embedding FROM facts WHERE id=?", (fid,)).fetchone()
-            if row:  # lo olvidado no se pierde del todo: pasa a la papelera (solo informa, no resucita)
-                self._to_trash(conn, namespace, content, row[0], row[1], "olvidado")
+            conn.execute("BEGIN IMMEDIATE")
+            row = conn.execute("SELECT energy, embedding, content FROM facts WHERE id=? AND namespace=?",
+                               (fid, namespace)).fetchone()
+            if row is None or row[2] != content:
+                return {"status": "error", "message": "El recuerdo cambió antes de retirarlo. Consúltalo de nuevo."}
+            self._invalidate_conclusions(conn, fid, namespace, reason="fuente_retirada")
+            self._to_trash(conn, namespace, content, row[0], row[1], "olvidado")
             conn.execute("DELETE FROM facts WHERE id=?", (fid,))
             conn.execute("DELETE FROM fact_topics WHERE fact_id=?", (fid,))
             conn.execute("DELETE FROM links WHERE fact_a=? OR fact_b=?", (fid, fid))
@@ -1410,8 +1416,8 @@ class StoneWaveEngine:
         self._sync_version()
         return confirmed, dropped
 
-    def _invalidate_conclusions(self, conn, fid, namespace):
-        """Retira deducciones dependientes de evidencia editada y sus descendientes.
+    def _invalidate_conclusions(self, conn, fid, namespace, reason="fuente_modificada"):
+        """Retira deducciones dependientes de evidencia editada o retirada y sus descendientes.
 
         Conserva el historial como no vigente. Los recuerdos de origen que sigan
         activos quedan pendientes para que el sueno vuelva a razonar con evidencia actual.
@@ -1427,7 +1433,7 @@ class StoneWaveEngine:
         for cid in affected:
             conn.execute("UPDATE facts SET reasoned=0 WHERE namespace=? AND id IN "
                          "(SELECT fact_id FROM conclusion_sources WHERE conclusion_id=?)", (namespace, cid))
-            self._retire_conclusion(conn, cid, "fuente_modificada")
+            self._retire_conclusion(conn, cid, reason)
 
     def _retire_conclusion(self, conn, cid, reason, replaced_by=None):
         """Quita una conclusion de las vivas y la pasa al HISTORIAL (tabla conclusion_history) con el motivo: 'caducada', 'contradicha',

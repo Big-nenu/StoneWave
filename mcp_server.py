@@ -17,6 +17,7 @@ from memory_search import search
 DB_PATH = env_var("DB")  # si no hay, el motor usa ~/.stonewave/memoria.db
 NS = env_var("NAMESPACE", "default")
 READ_ONLY = env_var("READ_ONLY", "false").lower() == "true"
+EXISTING_ONLY = env_var("EXISTING_DB", "false").lower() == "true"
 HYBRID_SEARCH = READ_ONLY or env_var("HYBRID_SEARCH", "true").lower() == "true"
 AUTO_DREAM = env_var("AUTO_DREAM", "true").lower() == "true"
 DREAM_IDLE_MIN = float(env_var("DREAM_IDLE_MIN", "10"))  # minutos sin usar la memoria para soñar solo
@@ -43,7 +44,7 @@ mcp = FastMCP("StoneWave", instructions=(
     "distingue datos vigentes, archivados, historial y conclusiones. Si no hay evidencia, dilo."
     if READ_ONLY else INSTRUCTIONS
 ))
-engine = StoneWaveEngine(db_path=DB_PATH, read_only=READ_ONLY)
+engine = StoneWaveEngine(db_path=DB_PATH, read_only=READ_ONLY, existing_only=EXISTING_ONLY)
 # Calienta la cache de vectores en segundo plano para que la primera consulta no se sienta lenta
 if not READ_ONLY:
     threading.Thread(target=lambda: engine._load_vectors(NS, "facts"), daemon=True).start()
@@ -169,7 +170,7 @@ def conclusion_history(limit: int = 10, namespace: str | None = None) -> str:
         return "El historial de conclusiones está vacío."
     why = {"caducada": "caducó sin respaldo nuevo", "contradicha": "la contradijeron recuerdos nuevos", "reemplazada": "la reemplazó otra",
            "excedente": "salió por el tope de hipótesis", "sin_origen": "ya no existen sus recuerdos de origen",
-           "fuente_modificada": "cambio su evidencia de origen"}
+           "fuente_modificada": "cambio su evidencia de origen", "fuente_retirada": "se retiró su evidencia de origen"}
     out = []
     for h in hist[:max(1, limit)]:
         extra = f"; ahora: {live[h['replaced_by']]}" if h["replaced_by"] in live else ""
@@ -263,7 +264,7 @@ def update_memory(fact_id: int, new_content: str, namespace: str | None = None) 
 
 @mcp.tool()
 def forget_memory(fact_id: int | None = None, text: str | None = None, namespace: str | None = None) -> str:
-    """Olvida (borra para siempre) UN recuerdo. Úsala solo cuando el usuario pida olvidar o borrar algo concreto,
+    """Retira UN recuerdo de la biblioteca y lo conserva en la papelera. Úsala cuando el usuario pida retirar u olvidar algo concreto,
     o cuando un dato ya no sea cierto y no haya nada que lo reemplace (si hay un dato nuevo, usa update_memory).
     Lo preferible es pasar fact_id: el número [ID n] que muestran list_memories y query_memory.
     Si solo tienes el texto, pásalo en text: debe ser igual o casi igual al recuerdo guardado.
@@ -278,7 +279,11 @@ def forget_memory(fact_id: int | None = None, text: str | None = None, namespace
     if status == "deleted":
         where = " (estaba en el sótano)" if res.get("where") == "sotano" else ""
         ident = f"[ID {res['id']}] " if res.get("id") is not None else ""
-        return f"Olvidado{where}: {ident}{res['content']}"
+        return (
+            f"Olvidado{where}: {ident}{res['content']}\n"
+            "El recuerdo pasó a la papelera y ya no está vigente. Usa query_memory con el mismo namespace "
+            "para consultar su Historial (YA NO VIGENTE)."
+        )
     if status == "ambiguous":
         return f"{res['message']}\n{_candidates_text(res['candidates'])}"
     if status == "not_found":
@@ -411,8 +416,8 @@ if READ_ONLY:
 
 
 if __name__ == "__main__":
-    if not READ_ONLY and mem_engine.BACKUP_KEEP_DAYS > 0:
+    if not (READ_ONLY or EXISTING_ONLY) and mem_engine.BACKUP_KEEP_DAYS > 0:
         threading.Thread(target=_backup_loop, daemon=True).start()
-    if not READ_ONLY and AUTO_DREAM and mem_engine.DREAM_EVERY_HOURS > 0:
+    if not (READ_ONLY or EXISTING_ONLY) and AUTO_DREAM and mem_engine.DREAM_EVERY_HOURS > 0:
         threading.Thread(target=_dream_loop, daemon=True).start()
     mcp.run()

@@ -80,6 +80,28 @@ class HybridSearchTests(unittest.TestCase):
             reader.close()
         self.assertEqual(self.path.read_bytes(), before)
 
+    def test_existing_writer_does_not_change_bytes_on_open_or_create_missing_db(self):
+        before = self.path.read_bytes()
+        writer = StoneWaveEngine(self.path, embedder=self.embedder, existing_only=True)
+        writer.close()
+        self.assertEqual(self.path.read_bytes(), before)
+        missing = self.path.with_name("missing.db")
+        with self.assertRaises(sqlite3.OperationalError):
+            StoneWaveEngine(missing, embedder=self.embedder, existing_only=True)
+        self.assertFalse(missing.exists())
+
+    def test_retirement_invalidates_related_conclusions(self):
+        rid = self.add("El faro usa la batería LK-815.")
+        with closing(self.engine._connect()) as conn, conn:
+            cid = conn.execute(
+                "INSERT INTO conclusions(namespace, content, status) VALUES (?, ?, ?)",
+                ("default", "Se usa una LK-815.", "confirmada"),
+            ).lastrowid
+            conn.execute("INSERT INTO conclusion_sources VALUES (?, ?)", (cid, rid))
+        self.assertEqual(self.engine.forget(rid)["status"], "deleted")
+        self.assertEqual(self.engine.list_conclusions(), [])
+        self.assertEqual(self.engine.list_conclusion_history()[0]["reason"], "fuente_retirada")
+
     def test_mcp_abstains_instead_of_dumping_other_memories(self):
         self.add("El sensor térmico AX-314 tiene una calibración guardada.")
         self.engine.close()

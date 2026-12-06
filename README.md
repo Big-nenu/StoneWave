@@ -57,6 +57,8 @@ Los recuerdos archivados, la papelera y las conclusiones aparecen en secciones s
 
 Para abrir una biblioteca existente con SQLite en solo lectura, define `STONEWAVE_READ_ONLY=true` al iniciar `mcp_server.py`. En ese modo el servidor habilita la búsqueda híbrida, no migra la base, no ejecuta sueño ni respaldos automáticos y solo registra herramientas de consulta. El esquema de embeddings tiene que coincidir con el de la biblioteca. Esto permite que un agente consulte la misma base que usa otro cliente, sin crear una segunda biblioteca.
 
+Para un cliente que confirma cada escritura, `STONEWAVE_EXISTING_DB=true` abre una biblioteca existente con permisos de lectura y escritura. Valida el esquema de embeddings y arranca sin inicializar tablas, migrar datos, soñar ni generar respaldos automáticos. El cliente controla la autorización de las llamadas. Retirar un recuerdo activo lo pasa a la papelera e invalida las conclusiones que dependían de él.
+
 ### Sueño automático
 
 No hace falta que el agente llame a `force_dream`. El servidor revisa cada 5 minutos y sueña solo cuando:
@@ -302,6 +304,7 @@ Puedes borrar o mover el proyecto sin perder tus recuerdos.
 | `STONEWAVE_NOTES` | (apagado) | Carpeta de Obsidian donde el sueño escribe las conclusiones como notas con wikilinks (ver «Notas de Obsidian»). Debe existir; `off` lo apaga |
 | `STONEWAVE_STONES` | `5` | Piedras por consulta |
 | `STONEWAVE_HYBRID_SEARCH` | `true` | Selecciona búsqueda híbrida en el MCP. Con `false`, conserva la consulta por ondas fuera del modo de solo lectura. |
+| `STONEWAVE_EXISTING_DB` | `false` | Abre una biblioteca existente sin inicialización ni tareas automáticas. |
 | `STONEWAVE_READ_ONLY` | `false` | Abre una base existente sin escrituras y publica únicamente herramientas de consulta. |
 | `STONEWAVE_RESULTS` | `3` | Máximo de recuerdos que devuelve una consulta |
 | `STONEWAVE_CONFLICT_SIM` | `0.40` | Similitud mínima para que el sueño revise si dos recuerdos se contradicen (más bajo = revisa más pares, más lento) |

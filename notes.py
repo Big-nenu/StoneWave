@@ -85,13 +85,14 @@ def _state(status):
 
 
 _REASONS = {"caducada": "caducada", "contradicha": "contradicha", "reemplazada": "reemplazada", "excedente": "descartada por el tope",
-            "sin_origen": "sin recuerdos de origen", "fuente_modificada": "evidencia modificada"}
+            "sin_origen": "sin recuerdos de origen", "fuente_modificada": "evidencia modificada", "fuente_retirada": "evidencia retirada"}
 _HOW = {"caducada": "caducó: ningún recuerdo nuevo la respaldó y perdió su energía",
         "contradicha": "se descartó porque recuerdos nuevos la contradijeron",
         "reemplazada": "la reemplazó una conclusión nueva que la contradice",
         "excedente": "salió por el tope de hipótesis guardadas",
         "sin_origen": "se descartó porque ya no existen los recuerdos de donde salió",
-        "fuente_modificada": "se retiró porque cambió su evidencia de origen"}
+        "fuente_modificada": "se retiró porque cambió su evidencia de origen",
+        "fuente_retirada": "se retiró porque se olvidó un recuerdo de origen"}
 
 
 def _item_state(item):

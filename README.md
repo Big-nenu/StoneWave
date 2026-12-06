@@ -25,7 +25,7 @@ Cinco piezas:
 | **Ondas / piedras** | La forma de consultar (ver abajo). |
 | **Papelera** (`trash`) | Lo que se olvidó (`forget_memory`) o se reemplazó (`update_memory`). Solo informa, nunca resucita sola. Ver «Papelera». |
 
-### Consulta por ondas (las 5 piedras)
+### Consulta por ondas (motor original)
 
 En vez de buscar en todo el estanque con una sola onda:
 
@@ -43,11 +43,19 @@ El sueño es el que prepara el estanque (temas, enlaces entre recuerdos) para qu
 Cada recuerdo es un texto con su vector (embedding), una energía y, opcionalmente, un tema.
 
 - **Guardar (`inject_memory`):** es rápido y no usa modelos de lenguaje. Si ya existe un recuerdo casi idéntico (similitud ≥ 0.90) solo le sube la energía. Si no, guarda uno nuevo. **Nunca reescribe ni fusiona recuerdos.** Con `fijo=true` el recuerdo es de identidad: no decae y nunca se archiva.
-- **Consultar (`query_memory`):** lanza las **5 piedras** (la pregunta y hasta 4 ángulos sacados de ella) en una sola llamada de embeddings. Cada piedra trae su onda de recuerdos parecidos. Primera ronda: las crestas se suman y los valles se descartan. Los recuerdos enlazados por el sueño se agregan a los candidatos. Segunda ronda: los 3 mejores se vuelven las nuevas piedras y gana quien más se parece a ellos. Devuelve hasta 3 resultados.
-- **Sótano:** si la mejor coincidencia de la biblioteca es débil, las piedras también bajan al sótano y el Bibliotecario **resucita** el recuerdo. También baja si la pregunta pide algo del pasado ('antigua', 'anterior', 'antes', 'pasado'...), aunque haya un recuerdo actual parecido (ej. 'mi antigua jefa' frente a 'mi jefa actual').
+- **Consultar por ondas (`engine.query`):** lanza las **5 piedras** (la pregunta y hasta 4 ángulos sacados de ella) en una sola llamada de embeddings. Cada piedra trae su onda de recuerdos parecidos. Primera ronda: las crestas se suman y los valles se descartan. Los recuerdos enlazados por el sueño se agregan a los candidatos. Segunda ronda: los 3 mejores se vuelven las nuevas piedras y gana quien más se parece a ellos. Devuelve hasta 3 resultados.
+- **Sótano en la consulta por ondas:** si la mejor coincidencia de la biblioteca es débil, las piedras también bajan al sótano y el Bibliotecario **resucita** el recuerdo. También baja si la pregunta pide algo del pasado ('antigua', 'anterior', 'antes', 'pasado'...), aunque haya un recuerdo actual parecido (ej. 'mi antigua jefa' frente a 'mi jefa actual').
 - **Sueño (`force_dream`):** (1) baja al sótano lo que lleva tiempo sin usarse, (2) clasifica por tema los recuerdos nuevos, (3) enlaza los recuerdos parecidos sin modificarlos y (4) si dos recuerdos se contradicen, el más viejo baja al sótano (el modelo tiene que decirlo en los dos órdenes para que cuente). **"Más viejo" se decide por la fecha `created_at` de cada recuerdo, no por su ID**; si tienen exactamente la misma fecha, gana el guardado después (ID mayor) y los recuerdos fijos nunca se archivan por contradicción. Lo que baja por contradicción nunca se resucita solo.
 - **Reflexión:** `trigger_reflection` genera una intuición a partir de los recuerdos con más energía y la guarda como recuerdo nuevo.
 - **Puentes (`bridge_memory`):** dados dos temas distintos (ej. «café» y «física cuántica»), devuelve los recuerdos que se parecen a **los dos a la vez**: la puntuación de cada recuerdo es la menor de sus dos similitudes, así que uno que solo encaja con un tema no cuenta. No modifica nada. También `python mem_cli.py bridge "café" "física cuántica"` o `engine.bridge(a, b)`. El umbral (`BRIDGE_MIN_SIM`) aún no está calibrado con datos reales.
+
+### Búsqueda híbrida por MCP
+
+`query_memory` combina coincidencias textuales con la similitud de la pregunta completa. Da prioridad a coincidencias literales y a términos distintivos. Si la pregunta trae una referencia como `AB-123`, solo devuelve evidencia que contenga alguna referencia pedida. Si no encuentra evidencia vigente, lo dice sin volcar la biblioteca. Si Ollama no puede generar el embedding, todavía busca por texto y avisa de la limitación.
+
+Los recuerdos archivados, la papelera y las conclusiones aparecen en secciones separadas. Una consulta híbrida no refuerza la energía ni reactiva recuerdos del sótano. La búsqueda por ondas sigue disponible en la CLI y API originales, y por MCP con `STONEWAVE_HYBRID_SEARCH=false` fuera del modo de solo consulta.
+
+Para abrir una biblioteca existente con SQLite en solo lectura, define `STONEWAVE_READ_ONLY=true` al iniciar `mcp_server.py`. En ese modo el servidor habilita la búsqueda híbrida, no migra la base, no ejecuta sueño ni respaldos automáticos y solo registra herramientas de consulta. El esquema de embeddings tiene que coincidir con el de la biblioteca. Esto permite que un agente consulte la misma base que usa otro cliente, sin crear una segunda biblioteca.
 
 ### Sueño automático
 
@@ -293,6 +301,8 @@ Puedes borrar o mover el proyecto sin perder tus recuerdos.
 | `STONEWAVE_CONCLUSION_MODEL` | el de síntesis | Modelo **generativo** que propone las conclusiones (con uno de 4B o más salen mejor que con `qwen2.5:0.5b`) |
 | `STONEWAVE_NOTES` | (apagado) | Carpeta de Obsidian donde el sueño escribe las conclusiones como notas con wikilinks (ver «Notas de Obsidian»). Debe existir; `off` lo apaga |
 | `STONEWAVE_STONES` | `5` | Piedras por consulta |
+| `STONEWAVE_HYBRID_SEARCH` | `true` | Selecciona búsqueda híbrida en el MCP. Con `false`, conserva la consulta por ondas fuera del modo de solo lectura. |
+| `STONEWAVE_READ_ONLY` | `false` | Abre una base existente sin escrituras y publica únicamente herramientas de consulta. |
 | `STONEWAVE_RESULTS` | `3` | Máximo de recuerdos que devuelve una consulta |
 | `STONEWAVE_CONFLICT_SIM` | `0.40` | Similitud mínima para que el sueño revise si dos recuerdos se contradicen (más bajo = revisa más pares, más lento) |
 | `STONEWAVE_SYNC` | (vacío) | Carpeta o `.jsonl` compartido que usa `python mem_cli.py sync` si no das la ruta |
@@ -321,7 +331,7 @@ Se ponen dentro de `"env": { ... }` en la config del servidor.
 | `conclusion_history` | Conclusiones que ya no cuentan (caducaron, las contradijeron o las reemplazó otra); solo si preguntas qué pensaba antes o por qué cambió |
 | `recent_notes` | Lee las notas de Obsidian más recientes que StoneWave escribió (con su texto, hasta 10; filtro opcional `conclusiones`, `recuerdos` o `historial`). Solo lectura: no cambia notas ni memoria |
 | `export_notes` | Escribe o actualiza las notas de Obsidian con las conclusiones (el sueño ya lo hace solo si hay `STONEWAVE_NOTES`) |
-| `query_memory` | Busca recuerdos relacionados con un tema (y avisa, como historial, si el tema estaba en la papelera; también muestra aparte las conclusiones parecidas) |
+| `query_memory` | Busca evidencia vigente y muestra aparte el sótano, la papelera y las conclusiones. Si no encuentra evidencia vigente, lo indica. |
 | `inject_memory` | Guarda un dato duradero (`fijo=true` para identidad) |
 | `force_dream` | Sueño: archiva lo que no se usa, clasifica por tema y enlaza recuerdos parecidos |
 | `trigger_reflection` | Genera una intuición nueva |
@@ -673,6 +683,7 @@ python tests/test_benchmark.py
 python tests/test_notes.py
 python tests/test_historial.py
 python tests/test_mcp_namespace.py
+python tests/test_memory_search.py
 ```
 
 Con Ollama encendido también: `python tests/real_test.py` y `python scripts/benchmark_stones.py`.

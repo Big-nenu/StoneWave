@@ -32,3 +32,6 @@ jobs:
 
       - name: Pruebas del namespace por proyecto en el MCP (sin Ollama)
         run: python tests/test_mcp_namespace.py
+
+      - name: Pruebas de búsqueda híbrida y modo de solo consulta
+        run: python tests/test_memory_search.py

@@ -11,10 +11,13 @@ sys.path.insert(0, str(BASE_DIR))
 
 import mem_engine
 from mem_engine import StoneWaveEngine, env_var
+from memory_search import search
 
 # Configuración de Rutas Profesionales
 DB_PATH = env_var("DB")  # si no hay, el motor usa ~/.stonewave/memoria.db
 NS = env_var("NAMESPACE", "default")
+READ_ONLY = env_var("READ_ONLY", "false").lower() == "true"
+HYBRID_SEARCH = READ_ONLY or env_var("HYBRID_SEARCH", "true").lower() == "true"
 AUTO_DREAM = env_var("AUTO_DREAM", "true").lower() == "true"
 DREAM_IDLE_MIN = float(env_var("DREAM_IDLE_MIN", "10"))  # minutos sin usar la memoria para soñar solo
 _last_activity = time.time()
@@ -35,10 +38,15 @@ INSTRUCTIONS = (
     "Todas las herramientas aceptan un namespace opcional (la etiqueta de un proyecto, ej. proyecto-12): si el cliente o el usuario indica un proyecto activo, pásalo en cada llamada; si no hay proyecto, no lo mandes y se usa la etiqueta por defecto. "
 )
 
-mcp = FastMCP("StoneWave", instructions=INSTRUCTIONS)
-engine = StoneWaveEngine(db_path=DB_PATH)
+mcp = FastMCP("StoneWave", instructions=(
+    "Memoria StoneWave de solo consulta. Usa query_memory antes de responder sobre recuerdos; "
+    "distingue datos vigentes, archivados, historial y conclusiones. Si no hay evidencia, dilo."
+    if READ_ONLY else INSTRUCTIONS
+))
+engine = StoneWaveEngine(db_path=DB_PATH, read_only=READ_ONLY)
 # Calienta la cache de vectores en segundo plano para que la primera consulta no se sienta lenta
-threading.Thread(target=lambda: engine._load_vectors(NS, "facts"), daemon=True).start()
+if not READ_ONLY:
+    threading.Thread(target=lambda: engine._load_vectors(NS, "facts"), daemon=True).start()
 
 def _touch_activity():
     global _last_activity
@@ -178,12 +186,36 @@ def _conclusions_text(items) -> str:
 
 @mcp.tool()
 def query_memory(text: str, namespace: str | None = None) -> str:
-    """Busca recuerdos relacionados con un tema. Cada resultado trae su ID (sirve para update_memory / forget_memory).
-    También muestra, aparte, las conclusiones relacionadas que dedujo el sueño (con su [C n])."""
+    """Busca evidencia guardada sobre el usuario o sus proyectos. Cita el ID del recuerdo.
+    El sótano, la papelera y las conclusiones se muestran aparte. Si no hay evidencia,
+    dilo o reformula la consulta. No uses un dato histórico como vigente."""
     _touch_activity()
+    ns = _ns(namespace)
     with _quiet():
-        conclusions = engine.query_conclusions(text, namespace=_ns(namespace), limit=2)
-    return _query_text(text, namespace) + _conclusions_text(conclusions)
+        if HYBRID_SEARCH:
+            evidence = search(engine, text, ns)
+        else:
+            conclusions = engine.query_conclusions(text, namespace=ns, limit=2)
+    if not HYBRID_SEARCH:
+        return _query_text(text, namespace) + _conclusions_text(conclusions)
+    active = evidence["active"]
+    parts = ["Recuerdos vigentes:\n" + "\n".join(f"- [ID {row['id']}] {row['content']}" for row in active)
+             if active else "Sin evidencia vigente sobre esa consulta."]
+    if evidence["archived"]:
+        parts.append("Sótano (evidencia archivada, no vigente):\n" + "\n".join(
+            f"- [sótano {row['id']}] {row['content']}" for row in evidence["archived"]))
+    history = _history_text(evidence["history"]).strip()
+    if READ_ONLY:
+        history = history.replace("y ofrécele restaurarlo con restore_memory(trash_id):", "sin cambiar la memoria:")
+    if history:
+        parts.append(history)
+    conclusions = _conclusions_text(evidence["conclusions"]).strip()
+    if conclusions:
+        parts.append(conclusions)
+    if not evidence["semantic_available"]:
+        parts.append("Modelo de embeddings no disponible. Se buscaron solo coincidencias textuales.")
+    return "\n\n".join(parts)
+
 
 def _query_text(text: str, namespace: str | None = None) -> str:
     with _quiet():
@@ -371,9 +403,16 @@ def export_notes(namespace: str | None = None) -> str:
     return (f"Notas listas en {res['dir']}: {res['conclusions']} conclusión(es) y {res['memories']} recuerdo(s) de origen "
             f"({res['written']} escritas, {res['unchanged']} sin cambios, {res['deleted']} borradas).{extra} Falta que Obsidian Git las suba.")
 
+if READ_ONLY:
+    for name in ("forget_conclusion", "inject_memory", "update_memory", "forget_memory",
+                 "restore_memory", "empty_trash", "force_dream", "trigger_reflection",
+                 "clear_memory", "sync_memory", "export_notes"):
+        mcp.remove_tool(name)
+
+
 if __name__ == "__main__":
-    if mem_engine.BACKUP_KEEP_DAYS > 0:
+    if not READ_ONLY and mem_engine.BACKUP_KEEP_DAYS > 0:
         threading.Thread(target=_backup_loop, daemon=True).start()
-    if AUTO_DREAM and mem_engine.DREAM_EVERY_HOURS > 0:
+    if not READ_ONLY and AUTO_DREAM and mem_engine.DREAM_EVERY_HOURS > 0:
         threading.Thread(target=_dream_loop, daemon=True).start()
     mcp.run()

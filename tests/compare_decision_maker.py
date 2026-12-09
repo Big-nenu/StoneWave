@@ -31,6 +31,11 @@ CRIT_RESPALDO = {
     "contradice": "El Recuerdo va en contra de la Conclusión.",
     "neutro": "El Recuerdo no dice nada claro sobre la Conclusión.",
 }
+# Variante --corto: descripciones de 5 a 15 palabras (lo que recomienda la doc para cross-encoders como Laya) y sin normalize_prior
+CRIT_PAR_CORTO = {"contradictorio": "La Frase 2 anula a la Frase 1", "complementario": "Ambas frases pueden ser ciertas"}
+CRIT_RESPALDO_CORTO = {"respalda": "El Recuerdo apoya la Conclusión", "contradice": "El Recuerdo va contra la Conclusión",
+                       "neutro": "El Recuerdo no tiene relación con la Conclusión"}
+NORMALIZE = True
 
 
 def load(name):
@@ -41,7 +46,7 @@ def load(name):
 def ask(maker, ChoiceQuestion, context, criteria):
     """(clave elegida, confianza, ms)."""
     t = time.perf_counter()
-    res = maker.evaluate_choice(context, ChoiceQuestion(criteria=criteria, normalize_prior=True))
+    res = maker.evaluate_choice(context, ChoiceQuestion(criteria=criteria, normalize_prior=NORMALIZE))
     return res.selected_key, float(getattr(res, "confidence", 0.0)), (time.perf_counter() - t) * 1000
 
 
@@ -98,7 +103,12 @@ def main():
     ap = argparse.ArgumentParser(description="Prueba el MediaPipe Decision Maker con los casos de StoneWave")
     ap.add_argument("modelo", help="ruta al modelo (.task o .litertlm)")
     ap.add_argument("--json", help="guarda los resultados en este archivo")
+    ap.add_argument("--corto", action="store_true", help="descripciones cortas y sin normalize_prior (recomendado para Laya y GLiNER)")
     args = ap.parse_args()
+    global CRIT_PAR, CRIT_RESPALDO, NORMALIZE
+    if args.corto:
+        CRIT_PAR, CRIT_RESPALDO, NORMALIZE = CRIT_PAR_CORTO, CRIT_RESPALDO_CORTO, False
+        print("Variante --corto: descripciones cortas, sin normalize_prior")
     try:
         import mediapipe as mp
         decision = mp.tasks.decision

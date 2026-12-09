@@ -581,7 +581,11 @@ python tests/compare_models.py generativo nemotron-3.5-bolt:e4b  # conclusiones 
 python tests/compare_models.py todo --json resultados.json
 ```
 
-Los casos están en `tests/casos/` (`pares_decision.jsonl`, `respaldo_conclusiones.jsonl`, `casos_conclusiones.jsonl`) y se pueden editar. Los resultados del 8 de noviembre de 2026 están en [`docs/pruebas_modelos.md`](docs/pruebas_modelos.md): `d1:3b` se queda como modelo de decisión y, para las conclusiones, `nemotron-3.5-bolt:e4b` (`STONEWAVE_CONCLUSION_MODEL`) sale mucho mejor que `qwen2.5:0.5b`.
+Los casos están en `tests/casos/` (`pares_decision.jsonl`, `respaldo_conclusiones.jsonl`, `casos_conclusiones.jsonl`) y se pueden editar.
+
+**Decision Maker de Google (experimental):** `python tests/compare_decision_maker.py RUTA_AL_MODELO` prueba el [MediaPipe Decision Maker](https://developers.google.com/edge/mediapipe/solutions/decision/decision_maker) (`pip install mediapipe`; modelos `.task` o `.litertlm` de Hugging Face `litert-community`, por ejemplo `laya_s256.task`) con los mismos pares de contradicción y casos de respaldo, y muestra qué pasa al exigir una confianza mínima. Solo mide: no está conectado al motor (el `Decider` sigue usando Ollama).
+
+Los resultados del 8 de noviembre de 2026 (modelos de Ollama) están en [`docs/pruebas_modelos.md`](docs/pruebas_modelos.md): `d1:3b` se queda como modelo de decisión y, para las conclusiones, `nemotron-3.5-bolt:e4b` (`STONEWAVE_CONCLUSION_MODEL`) sale mucho mejor que `qwen2.5:0.5b`.
 
 ## Errores comunes
 
